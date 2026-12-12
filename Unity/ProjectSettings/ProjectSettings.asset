@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 26
+  productGUID: 00000000000000000000000000000000
+  AndroidProfiler: 0
+  AndroidFilterTouchesWhenObscured: 0
+  AndroidEnableSustainedPerformanceMode: 0
+  defaultScreenOrientation: 3
+  targetDevice: 2
+  useOnDemandResources: 0
+  accelerometerFrequency: 60
+  companyName: Mehmet Cengiz Akdağ
+  productName: Emir Ali'nin Keşif Dünyası
+  applicationIdentifier:
+    Android: com.mehmetcengizakdag.emiralikesifdunyasi
+  AndroidBundleVersionCode: 1
+  bundleVersion: 0.1.0
+  AndroidMinSdkVersion: 26
+  AndroidTargetSdkVersion: 35
+  scriptingBackend:
+    Android: 1
+  il2cppCompilerConfiguration:
+    Android: 0
+  managedStrippingLevel:
+    Android: 1
+  apiCompatibilityLevelPerPlatform:
+    Android: 6
+  graphicsJobs: 0
+  colorSpace: 0
+  activeColorSpace: 0
+  companyName: Mehmet Cengiz Akdağ
+  productName: Emir Ali'nin Keşif Dünyası
+  m_BuildTargetIcons: []
+  m_BuildTargetPlatformIcons: []
+  m_BuildTargetBatching:
+  - m_BuildTarget: Android
+    m_StaticBatching: 1
+    m_DynamicBatching: 0
+  m_BuildTargetGraphicsJobs:
+  - m_BuildTarget: Android
+    m_GraphicsJobs: 0
+  m_BuildTargetGraphicsJobMode:
+  - m_BuildTarget: Android
+    m_GraphicsJobMode: 0
+  m_BuildTargetVRSettings: []
+  m_BuildTargetShaderSettings: []
+  m_BuildTargetPlatformSettings: []
+  scriptingDefineSymbols:
+    Android: UNITY_POST_PROCESSING_STACK_V2
+  metroPackageName: EmirAliKesifDunyasi
