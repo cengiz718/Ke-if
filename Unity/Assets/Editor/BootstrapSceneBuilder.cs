@@ -157,8 +157,11 @@ namespace EmirAli.Kesif.Editor
 
         private static void CreateMaterial(string name, Color color)
         {
-            var material = new Material(Shader.Find("Universal Render Pipeline/Lit") ??
-                                        Shader.Find("Standard"));
+            Shader shader = GraphicsSettings.currentRenderPipeline != null
+                ? Shader.Find("Universal Render Pipeline/Lit")
+                : Shader.Find("Standard");
+            if (shader == null) shader = Shader.Find("Standard");
+            var material = new Material(shader);
             material.name = name;
             material.color = color;
             string path = "Assets/Materials/" + name.Replace(" ", "") + ".mat";
