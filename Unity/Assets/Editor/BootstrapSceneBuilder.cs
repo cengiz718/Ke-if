@@ -4,6 +4,7 @@ using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using System.IO;
 
 namespace EmirAli.Kesif.Editor
 {
@@ -20,6 +21,8 @@ namespace EmirAli.Kesif.Editor
         [MenuItem("Emir Ali/Build First Discovery World Scene")]
         public static void Build()
         {
+            Directory.CreateDirectory("Assets/Scenes");
+            Directory.CreateDirectory("Assets/Materials");
             var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
             var cameraObject = new GameObject("Main Camera");
             var camera = cameraObject.AddComponent<Camera>();
@@ -158,12 +161,15 @@ namespace EmirAli.Kesif.Editor
                                         Shader.Find("Standard"));
             material.name = name;
             material.color = color;
-            AssetDatabase.CreateAsset(material, "Assets/" + name.Replace(" ", "") + ".mat");
+            string path = "Assets/Materials/" + name.Replace(" ", "") + ".mat";
+            if (AssetDatabase.LoadAssetAtPath<Material>(path) != null)
+                AssetDatabase.DeleteAsset(path);
+            AssetDatabase.CreateAsset(material, path);
         }
 
         private static Material GetMaterial(string name)
         {
-            return AssetDatabase.LoadAssetAtPath<Material>("Assets/" + name.Replace(" ", "") + ".mat");
+            return AssetDatabase.LoadAssetAtPath<Material>("Assets/Materials/" + name.Replace(" ", "") + ".mat");
         }
     }
 }
