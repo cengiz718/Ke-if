@@ -210,5 +210,7 @@
         7
       ]
     }
-  ]
+  ],
+  "draftActivitiesPerModule": 50,
+  "note": "The 1000 module records are text drafts; linked visual/audio assets and gameplay validation are still pending."
 }
