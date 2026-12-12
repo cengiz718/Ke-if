@@ -44,13 +44,16 @@ Bu depo, çevrimdışı öncelikli okul öncesi eğitim uygulamasının kaynak i
 - `.github/workflows/`: içerik JSON doğrulaması
 
 ## İçerik sayısı
-Katalog 20 öğrenme dünyasını tanımlar. Etkinlikler aşamalı olarak eklenecektir. Hedef, her yaş seviyesine uygun en az 1.000 özgün ve oynanabilir etkinliktir. Katalogda tanımlı olmayan etkinlikler tamamlanmış gibi gösterilmez.
+Katalogda 20 öğrenme dünyası ve 1.000 adet metin tabanlı etkinlik taslağı (her dünyada 50) ile 20 örnek etkinlik kaydı bulunur. Bu kayıtlar içerik taslaklarıdır; görsel/ses varlıkları, yaşa göre pedagojik gözden geçirme ve gerçek oyun içi uygulama tamamlanmadan 1.000 oynanabilir etkinlik olarak sunulmaz.
 
 ## Unity projesini çalıştırma
-Bu depo henüz tam Unity Editor projesi veya derlenmiş APK değildir. Unity Hub'da LTS Unity sürümü ve Android Build Support (SDK/NDK/OpenJDK) kurulduktan sonra `Unity/` klasörüne Unity proje yapılandırması eklenecek ve Android APK derlemesi yapılacaktır. Gerçek cihaz testleri tamamlanmadan performans veya APK çalışırlığı garanti edilmez.
+Bu depo henüz Unity Editor'de açılıp test edilmiş tam bir ürün veya derlenmiş APK değildir. Unity proje başlangıç dosyaları, sahne üretici aracı ve prototip oyun denetleyicileri eklenmiştir. Unity Hub'da LTS Unity sürümü ve Android Build Support (SDK/NDK/OpenJDK) kurulduktan sonra `Unity/` klasörüne Unity proje yapılandırması eklenecek ve Android APK derlemesi yapılacaktır. Gerçek cihaz testleri tamamlanmadan performans veya APK çalışırlığı garanti edilmez.
 
 ## Çevrimdışı mimari
 Zorunlu eğitim metinleri, görseller, sesler ve modeller uygulama paketinde bulunmalıdır. Ağ erişimi yalnızca ebeveynin başlattığı güncelleme/yedekleme işlemlerinde kullanılmalıdır. Güncelleme yarıda kesilirse mevcut içerik korunmalı; veri şeması sürümlenmeli ve geri alma desteklenmelidir.
 
 ## Lisans ve içerik
 Üçüncü taraf görsel, ses, model ve metinler lisans kontrolünden geçirilmeden ürüne eklenmemelidir. Çocuklara yönelik tüm içerikler yaş uygunluğu ve güvenlik açısından gözden geçirilmelidir.
+
+## İlk prototip aşaması
+Unity Editor'de `Emir Ali/Build First Discovery World Scene` menüsü çalıştırılarak 20 adalı ilk sahne oluşturulabilir. Bu sahne geçici primitive şekiller ve kapsül karakter kullanır. Nihai Emir Ali 3D modeli, animasyonlar, özgün ses kayıtları, ebeveyn PIN akışı, SQLite entegrasyonu ve Android TV cihaz testleri sonraki geliştirme işleridir.
