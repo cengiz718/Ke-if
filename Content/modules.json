@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "app": "Emir Ali'nin Keşif Dünyası",
+  "targetAges": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "activityTarget": 1000,
+  "modules": [
+    {
+      "id": "language",
+      "title": "Konuşma ve Dil Gelişimi",
+      "description": "Sesleri, kelimeleri, cümleleri ve dinlediğini anlamayı destekler.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "self-care",
+      "title": "Tuvalet ve Özbakım",
+      "description": "Tuvalet rutini, el yıkama, diş fırçalama ve giyinme.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "animals",
+      "title": "Hayvanları Tanıma",
+      "description": "Hayvan türleri, sesleri, yaşam alanları ve yavruları.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "professions",
+      "title": "Meslekleri Tanıma",
+      "description": "Meslekler, görevler, araçlar ve çalışma ortamları.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "colors-shapes",
+      "title": "Renkler ve Şekiller",
+      "description": "Renkler, 2D/3D şekiller, boyut ve örüntüler.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "math",
+      "title": "Matematik ve Sayılar",
+      "description": "Sayma, karşılaştırma, sıralama ve basit işlemler.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "logic",
+      "title": "Zekâ ve Mantık",
+      "description": "Yapboz, hafıza, eşleştirme, labirent ve problem çözme.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "art",
+      "title": "Resim ve Sanat",
+      "description": "Boyama, desen, çizim ve yaratıcı üretim.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "music",
+      "title": "Müzik ve Ritim",
+      "description": "Ritim, enstrümanlar, sesleri ayırt etme ve müzik.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "english",
+      "title": "İngilizce",
+      "description": "Temel kelimeler, dinleme ve basit ifadeler.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "science-space",
+      "title": "Bilim ve Uzay",
+      "description": "Doğa gözlemi, basit bilim kavramları ve uzay.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Sağlıklı Yaşam ve Beslenme",
+      "description": "Besin grupları, su, hareket ve günlük sağlık alışkanlıkları.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "social-emotional",
+      "title": "Duygusal ve Sosyal Gelişim",
+      "description": "Duyguları tanıma, empati, paylaşma ve sıra bekleme.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "school-readiness",
+      "title": "Okula Hazırlık",
+      "description": "Kalem kontrolü, yönerge takibi ve sınıf becerileri.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "stories-values",
+      "title": "Masallar ve Değerler",
+      "description": "Özgün hikâyeler, dürüstlük, sabır ve sorumluluk.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "traffic-safety",
+      "title": "Trafik ve Güvenlik",
+      "description": "Yaya güvenliği, trafik işaretleri ve günlük güvenlik.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Çevre ve Doğa Bilinci",
+      "description": "Geri dönüşüm, su tasarrufu ve doğayı koruma.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "motor-skills",
+      "title": "Motor Beceriler",
+      "description": "El-göz koordinasyonu, parmak kontrolü ve hareket.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "family-life",
+      "title": "Aile ve Günlük Yaşam",
+      "description": "Aile, ev, rutinler, zaman ve sorumluluklar.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "reading-culture",
+      "title": "Kitap ve Okuma Kültürü",
+      "description": "Kitap sevgisi, görselden hikâye ve dinlediğini anlama.",
+      "offline": true,
+      "ageRange": [
+        3,
+        7
+      ]
+    }
+  ]
+}
