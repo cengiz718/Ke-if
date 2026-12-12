@@ -28,6 +28,8 @@ namespace EmirAli.Kesif
 
         private void Start()
         {
+            if (choices == null) choices = new string[0];
+            if (choiceButtons == null) choiceButtons = new Button[0];
             if (titleLabel != null) titleLabel.text = activityTitle;
             if (instructionLabel != null) instructionLabel.text = instruction;
             if (feedbackLabel != null) feedbackLabel.text = "Hazırsan başlayalım!";
@@ -68,8 +70,9 @@ namespace EmirAli.Kesif
                 if (feedbackLabel != null) feedbackLabel.text = "Harika! Doğru cevabı buldun!";
                 if (audioSource != null && positiveFeedback != null)
                     audioSource.PlayOneShot(positiveFeedback);
-                foreach (var button in choiceButtons)
-                    if (button != null) button.interactable = false;
+                if (choiceButtons != null)
+                    foreach (var button in choiceButtons)
+                        if (button != null) button.interactable = false;
             }
             else if (feedbackLabel != null)
             {
