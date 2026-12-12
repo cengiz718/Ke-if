@@ -1,6 +1,8 @@
 name: Build Android APK
 on:
   workflow_dispatch:
+  push:
+    branches: [ main ]
   # Intentionally manual: Unity license secret must be configured first.
 jobs:
   build:
