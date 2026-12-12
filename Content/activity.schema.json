@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Learning Activity",
+  "type": "object",
+  "required": [
+    "id",
+    "moduleId",
+    "title",
+    "ageMin",
+    "ageMax",
+    "learningObjective",
+    "instruction",
+    "gameType",
+    "difficulty",
+    "offline",
+    "estimatedSeconds"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "moduleId": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 2
+    },
+    "ageMin": {
+      "type": "integer",
+      "minimum": 3,
+      "maximum": 7
+    },
+    "ageMax": {
+      "type": "integer",
+      "minimum": 3,
+      "maximum": 7
+    },
+    "learningObjective": {
+      "type": "string",
+      "minLength": 5
+    },
+    "instruction": {
+      "type": "string",
+      "minLength": 3
+    },
+    "instructionAudioId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "gameType": {
+      "enum": [
+        "matching",
+        "puzzle",
+        "memory",
+        "maze",
+        "drag-drop",
+        "drawing",
+        "rhythm",
+        "story-choice",
+        "sorting",
+        "find-difference",
+        "simulation"
+      ]
+    },
+    "difficulty": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "offline": {
+      "const": true
+    },
+    "assetIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "hint": {
+      "type": "string"
+    },
+    "positiveFeedback": {
+      "type": "string"
+    },
+    "estimatedSeconds": {
+      "type": "integer",
+      "minimum": 10,
+      "maximum": 900
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "accessibility": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "voice-repeat",
+          "captions",
+          "reduced-motion",
+          "high-contrast",
+          "large-targets"
+        ]
+      }
+    }
+  },
+  "additionalProperties": false
+}
