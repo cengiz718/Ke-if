@@ -1,0 +1,29 @@
+name: Build Android APK
+on:
+  workflow_dispatch:
+  # Intentionally manual: Unity license secret must be configured first.
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Build Android APK with Unity
+        uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+        with:
+          projectPath: Unity
+          unityVersion: 2022.3.62f1
+          targetPlatform: Android
+          buildMethod: EmirAli.Kesif.Editor.AndroidBuildCommand.BuildAndroidApk
+          androidAppBundle: false
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Emir-Ali-Kesif-Dunyasi-APK
+          path: Build/EmirAliKesifDunyasi.apk
+          if-no-files-found: error
+          retention-days: 14
