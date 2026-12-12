@@ -133,7 +133,8 @@ namespace EmirAli.Kesif.Editor
 
             EditorSceneManager.SaveScene(scene, "Assets/Scenes/DiscoveryWorld.unity");
             AssetDatabase.SaveAssets();
-            EditorUtility.DisplayDialog("Emir Ali", "İlk keşif dünyası sahnesi oluşturuldu. Bu sahne prototip yer tutucular içerir; karakter ve sanat varlıkları daha sonra değiştirilecektir.", "Tamam");
+            if (!Application.isBatchMode)
+                EditorUtility.DisplayDialog("Emir Ali", "İlk keşif dünyası sahnesi oluşturuldu. Bu sahne prototip yer tutucular içerir; karakter ve sanat varlıkları daha sonra değiştirilecektir.", "Tamam");
         }
 
         private static Text CreateText(Transform parent, string name, string value, int size,
