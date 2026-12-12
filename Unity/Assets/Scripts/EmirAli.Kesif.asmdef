@@ -3,7 +3,7 @@
   "rootNamespace": "EmirAli.Kesif",
   "references": [
     "Unity.TextMeshPro",
-    "Unity.ugui"
+    "UnityEngine.UI"
   ],
   "includePlatforms": [],
   "excludePlatforms": [],
