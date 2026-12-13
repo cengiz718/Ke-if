@@ -121,6 +121,7 @@ namespace EmirAli.Kesif.Editor
                 var image = buttonObject.AddComponent<Image>();
                 image.color = new Color(1f, 1f, 1f, 0.92f);
                 var button = buttonObject.AddComponent<Button>();
+                button.navigation = new Navigation { mode = Navigation.Mode.Automatic };
                 var label = CreateText(buttonObject.transform, "Label", Names[i], 14,
                     Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
                 label.rectTransform.offsetMin = new Vector2(5f, 2f);
@@ -129,6 +130,8 @@ namespace EmirAli.Kesif.Editor
                 button.targetGraphic = image;
                 button.onClick.AddListener(() => controller.SelectIsland(
                     "world-" + (index + 1), Names[index]));
+                if (i == 0)
+                    UnityEngine.EventSystems.EventSystem.current.SetSelectedGameObject(buttonObject);
             }
 
             EditorSceneManager.SaveScene(scene, "Assets/Scenes/DiscoveryWorld.unity");
