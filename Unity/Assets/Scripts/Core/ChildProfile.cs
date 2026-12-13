@@ -16,8 +16,13 @@ namespace EmirAli.Kesif
         public void RecordCompletion(string activityId, int stars)
         {
             if (string.IsNullOrWhiteSpace(activityId)) return;
-            if (!completedActivityIds.Contains(activityId))
-                completedActivityIds.Add(activityId);
+            // Award stars only once per activity, even if the child replays it.
+            if (completedActivityIds.Contains(activityId))
+            {
+                lastActivityId = activityId;
+                return;
+            }
+            completedActivityIds.Add(activityId);
             totalStars += Math.Max(0, Math.Min(3, stars));
             lastActivityId = activityId;
         }
