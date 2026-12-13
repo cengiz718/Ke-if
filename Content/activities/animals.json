@@ -16,7 +16,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Miyav sesini hatırla.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -25,7 +25,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Evde beslenebilen ve miyavlayan hayvan hangisidir?",
+      "choices": [
+        "Aslan",
+        "Balina",
+        "Kedi"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-01-sort",
@@ -40,7 +48,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Miyav sesini hatırla.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -49,7 +57,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Evde beslenebilen ve miyavlayan hayvan hangisidir?",
+      "choices": [
+        "Balina",
+        "Kedi",
+        "Aslan"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-01-memory",
@@ -64,7 +80,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Miyav sesini hatırla.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -73,7 +89,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Evde beslenebilen ve miyavlayan hayvan hangisidir?",
+      "choices": [
+        "Kedi",
+        "Aslan",
+        "Balina"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-01-puzzle",
@@ -88,7 +112,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Miyav sesini hatırla.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -97,7 +121,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Evde beslenebilen ve miyavlayan hayvan hangisidir?",
+      "choices": [
+        "Aslan",
+        "Balina",
+        "Kedi"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-01-story",
@@ -112,7 +144,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Miyav sesini hatırla.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -121,7 +153,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Evde beslenebilen ve miyavlayan hayvan hangisidir?",
+      "choices": [
+        "Balina",
+        "Kedi",
+        "Aslan"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-02-match",
@@ -136,7 +176,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kümeste yaşayan hayvanı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -145,7 +185,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Çiftlikte yumurta veren hayvan hangisidir?",
+      "choices": [
+        "Kedi",
+        "Tavuk",
+        "At"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-02-sort",
@@ -160,7 +208,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kümeste yaşayan hayvanı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -169,7 +217,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Çiftlikte yumurta veren hayvan hangisidir?",
+      "choices": [
+        "Tavuk",
+        "At",
+        "Kedi"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-02-memory",
@@ -184,7 +240,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kümeste yaşayan hayvanı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -193,7 +249,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Çiftlikte yumurta veren hayvan hangisidir?",
+      "choices": [
+        "At",
+        "Kedi",
+        "Tavuk"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-02-puzzle",
@@ -208,7 +272,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kümeste yaşayan hayvanı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -217,7 +281,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Çiftlikte yumurta veren hayvan hangisidir?",
+      "choices": [
+        "Kedi",
+        "Tavuk",
+        "At"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-02-story",
@@ -232,7 +304,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kümeste yaşayan hayvanı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -241,7 +313,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Çiftlikte yumurta veren hayvan hangisidir?",
+      "choices": [
+        "Tavuk",
+        "At",
+        "Kedi"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-03-match",
@@ -256,7 +336,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Orman hayvanını bul.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -265,7 +345,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Ormanda yaşayan ve kışın kış uykusuna yatabilen hayvan hangisidir?",
+      "choices": [
+        "Ayı",
+        "Tavuk",
+        "Yunus"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-03-sort",
@@ -280,7 +368,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Orman hayvanını bul.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -289,7 +377,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Ormanda yaşayan ve kışın kış uykusuna yatabilen hayvan hangisidir?",
+      "choices": [
+        "Tavuk",
+        "Yunus",
+        "Ayı"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-03-memory",
@@ -304,7 +400,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Orman hayvanını bul.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -313,7 +409,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Ormanda yaşayan ve kışın kış uykusuna yatabilen hayvan hangisidir?",
+      "choices": [
+        "Yunus",
+        "Ayı",
+        "Tavuk"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-03-puzzle",
@@ -328,7 +432,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Orman hayvanını bul.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -337,7 +441,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Ormanda yaşayan ve kışın kış uykusuna yatabilen hayvan hangisidir?",
+      "choices": [
+        "Ayı",
+        "Tavuk",
+        "Yunus"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-03-story",
@@ -352,7 +464,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Orman hayvanını bul.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -361,7 +473,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Ormanda yaşayan ve kışın kış uykusuna yatabilen hayvan hangisidir?",
+      "choices": [
+        "Tavuk",
+        "Yunus",
+        "Ayı"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-04-match",
@@ -376,7 +496,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Suda yaşayan memeliyi seç.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -385,7 +505,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Denizde yaşayan memeli hangisidir?",
+      "choices": [
+        "Serçe",
+        "Tavşan",
+        "Yunus"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-04-sort",
@@ -400,7 +528,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Suda yaşayan memeliyi seç.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -409,7 +537,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Denizde yaşayan memeli hangisidir?",
+      "choices": [
+        "Tavşan",
+        "Yunus",
+        "Serçe"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-04-memory",
@@ -424,7 +560,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Suda yaşayan memeliyi seç.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -433,7 +569,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Denizde yaşayan memeli hangisidir?",
+      "choices": [
+        "Yunus",
+        "Serçe",
+        "Tavşan"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-04-puzzle",
@@ -448,7 +592,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Suda yaşayan memeliyi seç.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -457,7 +601,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Denizde yaşayan memeli hangisidir?",
+      "choices": [
+        "Serçe",
+        "Tavşan",
+        "Yunus"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-04-story",
@@ -472,7 +624,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Suda yaşayan memeliyi seç.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -481,7 +633,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Denizde yaşayan memeli hangisidir?",
+      "choices": [
+        "Tavşan",
+        "Yunus",
+        "Serçe"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-05-match",
@@ -496,7 +656,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kuşların uçuşunu düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -505,7 +665,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kuşların uçmasına çoğunlukla hangi organ yardım eder?",
+      "choices": [
+        "Pati",
+        "Kanat",
+        "Boynuz"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-05-sort",
@@ -520,7 +688,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kuşların uçuşunu düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -529,7 +697,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kuşların uçmasına çoğunlukla hangi organ yardım eder?",
+      "choices": [
+        "Kanat",
+        "Boynuz",
+        "Pati"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-05-memory",
@@ -544,7 +720,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kuşların uçuşunu düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -553,7 +729,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kuşların uçmasına çoğunlukla hangi organ yardım eder?",
+      "choices": [
+        "Boynuz",
+        "Pati",
+        "Kanat"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-05-puzzle",
@@ -568,7 +752,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kuşların uçuşunu düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -577,7 +761,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kuşların uçmasına çoğunlukla hangi organ yardım eder?",
+      "choices": [
+        "Pati",
+        "Kanat",
+        "Boynuz"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-05-story",
@@ -592,7 +784,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kuşların uçuşunu düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -601,7 +793,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kuşların uçmasına çoğunlukla hangi organ yardım eder?",
+      "choices": [
+        "Kanat",
+        "Boynuz",
+        "Pati"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-06-match",
@@ -616,7 +816,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Bal yapan canlıyı hatırla.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -625,7 +825,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Çiçeklerin üzerinde dolaşan ve bal yapan böcek hangisidir?",
+      "choices": [
+        "Arı",
+        "Karınca",
+        "Sinek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-06-sort",
@@ -640,7 +848,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Bal yapan canlıyı hatırla.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -649,7 +857,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Çiçeklerin üzerinde dolaşan ve bal yapan böcek hangisidir?",
+      "choices": [
+        "Karınca",
+        "Sinek",
+        "Arı"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-06-memory",
@@ -664,7 +880,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Bal yapan canlıyı hatırla.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -673,7 +889,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Çiçeklerin üzerinde dolaşan ve bal yapan böcek hangisidir?",
+      "choices": [
+        "Sinek",
+        "Arı",
+        "Karınca"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-06-puzzle",
@@ -688,7 +912,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Bal yapan canlıyı hatırla.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -697,7 +921,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Çiçeklerin üzerinde dolaşan ve bal yapan böcek hangisidir?",
+      "choices": [
+        "Arı",
+        "Karınca",
+        "Sinek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-06-story",
@@ -712,7 +944,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Bal yapan canlıyı hatırla.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -721,7 +953,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Çiçeklerin üzerinde dolaşan ve bal yapan böcek hangisidir?",
+      "choices": [
+        "Karınca",
+        "Sinek",
+        "Arı"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-07-match",
@@ -736,7 +976,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Hayvan sesini dinle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -745,7 +985,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Hangi hayvan havlar?",
+      "choices": [
+        "Kedi",
+        "İnek",
+        "Köpek"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-07-sort",
@@ -760,7 +1008,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Hayvan sesini dinle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -769,7 +1017,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Hangi hayvan havlar?",
+      "choices": [
+        "İnek",
+        "Köpek",
+        "Kedi"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-07-memory",
@@ -784,7 +1040,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Hayvan sesini dinle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -793,7 +1049,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Hangi hayvan havlar?",
+      "choices": [
+        "Köpek",
+        "Kedi",
+        "İnek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-07-puzzle",
@@ -808,7 +1072,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Hayvan sesini dinle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -817,7 +1081,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Hangi hayvan havlar?",
+      "choices": [
+        "Kedi",
+        "İnek",
+        "Köpek"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-07-story",
@@ -832,7 +1104,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Hayvan sesini dinle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -841,7 +1113,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Hangi hayvan havlar?",
+      "choices": [
+        "İnek",
+        "Köpek",
+        "Kedi"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-08-match",
@@ -856,7 +1136,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yavru ile yetişkinini eşleştir.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -865,7 +1145,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kuzu hangi hayvanın yavrusudur?",
+      "choices": [
+        "Tavuk",
+        "Koyun",
+        "At"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-08-sort",
@@ -880,7 +1168,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yavru ile yetişkinini eşleştir.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -889,7 +1177,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kuzu hangi hayvanın yavrusudur?",
+      "choices": [
+        "Koyun",
+        "At",
+        "Tavuk"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-08-memory",
@@ -904,7 +1200,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yavru ile yetişkinini eşleştir.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -913,7 +1209,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kuzu hangi hayvanın yavrusudur?",
+      "choices": [
+        "At",
+        "Tavuk",
+        "Koyun"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-08-puzzle",
@@ -928,7 +1232,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yavru ile yetişkinini eşleştir.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -937,7 +1241,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kuzu hangi hayvanın yavrusudur?",
+      "choices": [
+        "Tavuk",
+        "Koyun",
+        "At"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-08-story",
@@ -952,7 +1264,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yavru ile yetişkinini eşleştir.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -961,7 +1273,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kuzu hangi hayvanın yavrusudur?",
+      "choices": [
+        "Koyun",
+        "At",
+        "Tavuk"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-09-match",
@@ -976,7 +1296,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Otla beslenen çiftlik hayvanını düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -985,7 +1305,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "İnek en çok hangi besinle tanınır?",
+      "choices": [
+        "Ot",
+        "Balık",
+        "Etçil av"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-09-sort",
@@ -1000,7 +1328,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Otla beslenen çiftlik hayvanını düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1009,7 +1337,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "İnek en çok hangi besinle tanınır?",
+      "choices": [
+        "Balık",
+        "Etçil av",
+        "Ot"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-09-memory",
@@ -1024,7 +1360,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Otla beslenen çiftlik hayvanını düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1033,7 +1369,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "İnek en çok hangi besinle tanınır?",
+      "choices": [
+        "Etçil av",
+        "Ot",
+        "Balık"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-09-puzzle",
@@ -1048,7 +1392,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Otla beslenen çiftlik hayvanını düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1057,7 +1401,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "İnek en çok hangi besinle tanınır?",
+      "choices": [
+        "Ot",
+        "Balık",
+        "Etçil av"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-09-story",
@@ -1072,7 +1424,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Otla beslenen çiftlik hayvanını düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1081,7 +1433,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "İnek en çok hangi besinle tanınır?",
+      "choices": [
+        "Balık",
+        "Etçil av",
+        "Ot"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-10-match",
@@ -1096,7 +1456,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yaşam alanını seç.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1105,7 +1465,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Balıklar nerede yaşar?",
+      "choices": [
+        "Ağaçta",
+        "Çölde",
+        "Suda"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-10-sort",
@@ -1120,7 +1488,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yaşam alanını seç.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1129,7 +1497,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Balıklar nerede yaşar?",
+      "choices": [
+        "Çölde",
+        "Suda",
+        "Ağaçta"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-10-memory",
@@ -1144,7 +1520,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yaşam alanını seç.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1153,7 +1529,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Balıklar nerede yaşar?",
+      "choices": [
+        "Suda",
+        "Ağaçta",
+        "Çölde"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-10-puzzle",
@@ -1168,7 +1552,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yaşam alanını seç.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1177,7 +1561,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Balıklar nerede yaşar?",
+      "choices": [
+        "Ağaçta",
+        "Çölde",
+        "Suda"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "animals-10-story",
@@ -1192,7 +1584,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yaşam alanını seç.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1201,7 +1593,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Balıklar nerede yaşar?",
+      "choices": [
+        "Çölde",
+        "Suda",
+        "Ağaçta"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     }
   ]
 }
