@@ -109,6 +109,9 @@ namespace EmirAli.Kesif.Editor
                 new Vector2(0.5f, 1f), new Vector2(0.5f, 1f), new Vector2(0f, -35f), new Vector2(1100f, 70f));
             header.color = new Color(0.08f, 0.16f, 0.22f);
             header.fontStyle = FontStyle.Bold;
+            var profileSummary = CreateText(safeRoot, "Profile Summary", "Kaşif • 4 yaş • 0 yıldız", 19,
+                new Vector2(0.5f, 1f), new Vector2(0.5f, 1f), new Vector2(0f, -105f), new Vector2(850f, 44f));
+            profileSummary.color = new Color(0.12f, 0.24f, 0.30f);
 
             var selected = CreateText(safeRoot, "Selected World", "Bir keşif adası seç!", 28,
                 new Vector2(0.27f, 0f), new Vector2(0.27f, 0f), new Vector2(0f, 140f), new Vector2(650f, 58f));
@@ -211,6 +214,7 @@ namespace EmirAli.Kesif.Editor
             var controllerSerialized = new SerializedObject(controller);
             controllerSerialized.FindProperty("statusLabel").objectReferenceValue = status;
             controllerSerialized.FindProperty("selectedWorldLabel").objectReferenceValue = selected;
+            controllerSerialized.FindProperty("profileSummaryLabel").objectReferenceValue = profileSummary;
             controllerSerialized.FindProperty("activityPanel").objectReferenceValue = activityPanel;
             controllerSerialized.FindProperty("activityController").objectReferenceValue = game;
             controllerSerialized.FindProperty("narrator").objectReferenceValue = narrator;
