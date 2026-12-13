@@ -105,6 +105,12 @@ namespace EmirAli.Kesif.Editor
                         activity.interactionMode != "multiple-choice" ||
                         activity.contentStatus != "playable-quiz" ||
                         activity.choices == null || activity.choices.Length != 3 ||
+                        activity.choices[0] == activity.choices[1] ||
+                        activity.choices[0] == activity.choices[2] ||
+                        activity.choices[1] == activity.choices[2] ||
+                        string.IsNullOrWhiteSpace(activity.choices[0]) ||
+                        string.IsNullOrWhiteSpace(activity.choices[1]) ||
+                        string.IsNullOrWhiteSpace(activity.choices[2]) ||
                         activity.correctChoiceIndex < 0 || activity.correctChoiceIndex >= activity.choices.Length ||
                         string.IsNullOrWhiteSpace(activity.hint) ||
                         !supportedGameTypes.Contains(activity.gameType))
