@@ -8,6 +8,7 @@ namespace EmirAli.Kesif
 #if UNITY_ANDROID && !UNITY_EDITOR
         private AndroidJavaObject tts;
         private bool ready;
+        private string pendingText;
         private sealed class InitListener : AndroidJavaProxy
         {
             private readonly OfflineNarrator owner;
@@ -42,17 +43,29 @@ namespace EmirAli.Kesif
                 }
             }
             catch { ready = false; }
+            if (ready && !string.IsNullOrWhiteSpace(pendingText))
+            {
+                string queued = pendingText;
+                pendingText = null;
+                Speak(queued);
+            }
         }
 
         public void Speak(string text)
         {
-            if (string.IsNullOrWhiteSpace(text) || !ready || tts == null) return;
+            if (string.IsNullOrWhiteSpace(text)) return;
+            if (!ready || tts == null)
+            {
+                pendingText = text;
+                return;
+            }
             try { tts.Call<int>("speak", text, 0, null, "emir-ali-prompt"); }
             catch (System.Exception e) { Debug.LogWarning("TTS speak failed: " + e.Message); }
         }
 
         public void Stop()
         {
+            pendingText = null;
             if (tts != null) tts.Call<int>("stop");
         }
 
