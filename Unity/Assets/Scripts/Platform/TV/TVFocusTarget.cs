@@ -14,6 +14,8 @@ namespace EmirAli.Kesif
         {
             selectable = GetComponent<Selectable>();
             if (focusVisual != null) focusVisual.SetActive(false);
+            if (selectable != null)
+                selectable.navigation = new Navigation { mode = Navigation.Mode.Automatic };
         }
 
         public void OnSelect(BaseEventData eventData)
