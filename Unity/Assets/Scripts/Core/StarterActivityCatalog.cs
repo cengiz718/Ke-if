@@ -65,7 +65,7 @@ namespace EmirAli.Kesif
         public static StarterActivityData Get(string moduleId)
         {
             foreach (var item in Items)
-                if (item.id == moduleId) return Clone(item);
+                if (item.id == "starter-" + moduleId) return Clone(item);
             return Clone(Items[0]);
         }
 
