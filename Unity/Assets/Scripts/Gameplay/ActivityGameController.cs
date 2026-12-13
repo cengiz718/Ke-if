@@ -1,5 +1,7 @@
+using System;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.EventSystems;
 
 namespace EmirAli.Kesif
 {
@@ -22,6 +24,7 @@ namespace EmirAli.Kesif
         [SerializeField] private Text[] choiceLabels;
         [SerializeField] private Button hintButton;
         [SerializeField] private Button repeatButton;
+        [SerializeField] private Button nextButton;
 
         [Header("Offline services")]
         [SerializeField] private OfflineNarrator narrator;
@@ -32,12 +35,35 @@ namespace EmirAli.Kesif
         private ChildProfile activeProfile;
         private readonly ChildProfileService profileService = new ChildProfileService();
 
+        public event Action NextRequested;
+
         private void Start()
         {
             activeProfile = profileService.GetActiveOrCreate();
-
             if (hintButton != null) hintButton.onClick.AddListener(ShowHint);
             if (repeatButton != null) repeatButton.onClick.AddListener(ReplayInstruction);
+            if (nextButton != null) nextButton.onClick.AddListener(RequestNext);
+            Render();
+        }
+
+        private void OnDestroy()
+        {
+            if (hintButton != null) hintButton.onClick.RemoveListener(ShowHint);
+            if (repeatButton != null) repeatButton.onClick.RemoveListener(ReplayInstruction);
+            if (nextButton != null) nextButton.onClick.RemoveListener(RequestNext);
+        }
+
+        public void Configure(ActivityDefinition data)
+        {
+            if (data == null || !data.IsPlayableOffline()) return;
+            activityId = data.id;
+            activityTitle = data.title;
+            instruction = data.prompt;
+            hint = data.hint;
+            choices = (string[])data.choices.Clone();
+            correctChoiceIndex = data.correctChoiceIndex;
+            rewardStars = 1;
+            completed = false;
             Render();
         }
 
@@ -80,22 +106,27 @@ namespace EmirAli.Kesif
                 choiceButtons[i].interactable = i < choices.Length;
                 choiceButtons[i].onClick.AddListener(() => Choose(index));
             }
+            if (nextButton != null) nextButton.interactable = false;
         }
 
         public void ReplayInstruction()
         {
-            if (narrator != null) narrator.Speak(instruction);
-            else if (feedbackLabel != null) feedbackLabel.text = instruction;
             if (audioSource != null && audioSource.isPlaying) audioSource.Stop();
+            if (narrator != null)
+            {
+                narrator.Stop();
+                narrator.Speak(instruction);
+            }
+            else if (feedbackLabel != null) feedbackLabel.text = instruction;
         }
 
         public void ShowHint()
         {
-            if (feedbackLabel != null)
-                feedbackLabel.text = string.IsNullOrWhiteSpace(hint)
-                    ? "Bir kez daha düşün ve seçenekleri dikkatle incele."
-                    : hint;
-            if (narrator != null) narrator.Speak(hint);
+            string message = string.IsNullOrWhiteSpace(hint)
+                ? "Bir kez daha düşün ve seçenekleri dikkatle incele."
+                : hint;
+            if (feedbackLabel != null) feedbackLabel.text = message;
+            if (narrator != null) narrator.Speak(message);
         }
 
         public void Choose(int index)
@@ -108,24 +139,41 @@ namespace EmirAli.Kesif
                 bool alreadyCompleted = activeProfile.completedActivityIds != null &&
                     activeProfile.completedActivityIds.Contains(activityId);
                 activeProfile.RecordCompletion(activityId, rewardStars);
-                if (!profileService.Save(activeProfile))
-                    Debug.LogWarning("İlerleme kaydedilemedi; etkinlik tamamlandı ancak yerel kayıt başarısız.");
-                string successMessage = alreadyCompleted
-                    ? "Harika tekrar! Bu etkinliği daha önce tamamlamıştın."
-                    : "Harika! Doğru cevabı buldun. Bir yıldız kazandın!";
+                bool saved = profileService.Save(activeProfile);
+                string successMessage = !saved
+                    ? "Doğru cevap! Ancak ilerleme kaydedilemedi. Bir yetişkine haber ver."
+                    : alreadyCompleted
+                        ? "Harika tekrar! Bu etkinliği daha önce tamamlamıştın."
+                        : "Harika! Doğru cevabı buldun. Bir yıldız kazandın!";
                 if (feedbackLabel != null) feedbackLabel.text = successMessage;
                 if (narrator != null) narrator.Speak(successMessage);
-                if (audioSource != null && positiveFeedback != null)
-                    audioSource.PlayOneShot(positiveFeedback);
+                if (audioSource != null && positiveFeedback != null) audioSource.PlayOneShot(positiveFeedback);
                 if (choiceButtons != null)
                     foreach (var button in choiceButtons)
                         if (button != null) button.interactable = false;
+                if (nextButton != null)
+                {
+                    nextButton.interactable = true;
+                    EventSystem.current?.SetSelectedGameObject(nextButton.gameObject);
+                }
             }
             else
             {
                 if (feedbackLabel != null) feedbackLabel.text = "Güzel deneme. İpucunu kullanıp tekrar deneyebilirsin.";
                 if (narrator != null) narrator.Speak("Güzel deneme. Tekrar deneyebilirsin.");
             }
+        }
+
+        public void SetNextButtonLabel(string label)
+        {
+            if (nextButton == null) return;
+            Text text = nextButton.GetComponentInChildren<Text>();
+            if (text != null) text.text = label;
+        }
+
+        private void RequestNext()
+        {
+            if (completed) NextRequested?.Invoke();
         }
     }
 }
