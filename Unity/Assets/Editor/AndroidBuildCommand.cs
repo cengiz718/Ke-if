@@ -21,9 +21,6 @@ namespace EmirAli.Kesif.Editor
             PlayerSettings.SetScriptingBackend(BuildTargetGroup.Android, ScriptingImplementation.IL2CPP);
             PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARM64;
             PlayerSettings.Android.minSdkVersion = AndroidSdkVersions.AndroidApiLevel26;
-            PlayerSettings.defaultInterfaceOrientation = UIOrientation.LandscapeLeft;
-            PlayerSettings.runInBackground = false;
-            PlayerSettings.stripEngineCode = true;
 
             string outputDirectory = Path.GetFullPath(Path.Combine(Application.dataPath, "../../Build"));
             Directory.CreateDirectory(outputDirectory);
