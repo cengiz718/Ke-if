@@ -1,9 +1,7 @@
 name: Build Android APK
 on:
+  # APK build is deliberately manual. Source commits must not trigger builds.
   workflow_dispatch:
-  push:
-    branches: [ main ]
-  # Intentionally manual: Unity license secret must be configured first.
 jobs:
   build:
     runs-on: ubuntu-latest
