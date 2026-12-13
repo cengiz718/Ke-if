@@ -1,6 +1,7 @@
 #if UNITY_EDITOR
 using System;
 using System.IO;
+using System.Collections.Generic;
 using UnityEditor;
 using UnityEditor.Build.Reporting;
 using UnityEngine;
@@ -67,14 +68,37 @@ namespace EmirAli.Kesif.Editor
             if (files.Length != 20)
                 throw new InvalidOperationException("Expected 20 activity modules; found " + files.Length);
 
+            var ids = new HashSet<string>();
+            int totalActivities = 0;
             foreach (string file in files)
             {
+                string json = File.ReadAllText(file);
+                ActivityFile activityFile = JsonUtility.FromJson<ActivityFile>(json);
+                string expectedModuleId = Path.GetFileNameWithoutExtension(file);
+                if (activityFile == null || activityFile.moduleId != expectedModuleId ||
+                    activityFile.activities == null || activityFile.activities.Count != 50)
+                    throw new InvalidOperationException("Invalid 50-activity module file: " + file);
+
+                foreach (ActivityDefinition activity in activityFile.activities)
+                {
+                    if (activity == null || string.IsNullOrWhiteSpace(activity.id) ||
+                        !ids.Add(activity.id) || activity.moduleId != expectedModuleId ||
+                        !activity.offline || activity.ageMin < 3 || activity.ageMax > 7 ||
+                        activity.ageMin > activity.ageMax)
+                        throw new InvalidOperationException("Invalid or duplicate activity record in " + file);
+                }
+
+                totalActivities += activityFile.activities.Count;
                 string destination = Path.Combine(activitiesDestination, Path.GetFileName(file));
                 File.Copy(file, destination, true);
             }
 
+            if (totalActivities != 1000)
+                throw new InvalidOperationException("Expected 1,000 activity drafts; found " + totalActivities);
+
             AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
-            Debug.Log("Bundled offline content copied: 20 modules, " + files.Length + " module files.");
+            Debug.Log("Bundled and validated offline content: 20 modules, " +
+                totalActivities + " text-draft records, plus 20 authored starter games.");
         }
     }
 }
