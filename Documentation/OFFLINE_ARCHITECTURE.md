@@ -15,7 +15,7 @@ Her modülde 50 kayıt vardır. 10 konu başlığı için 5 varyant hazırlanır
 - Yıldızlar aynı etkinlik için ikinci kez artırılmaz.
 
 ## Ebeveyn PIN'i
-PIN düz metin saklanmaz. Rastgele salt ve PBKDF2-SHA256 (100.000 iterasyon) ile hash saklanır. Eski prototipteki PBKDF2-SHA1 kaydı başarılı doğrulamada yeni biçime yükseltilir. Beş hatalı denemeden sonra oturum içinde 30 saniye bekleme uygulanır.
+PIN düz metin saklanmaz. Rastgele salt ve PBKDF2-SHA256 (100.000 iterasyon) ile hash saklanır. Eski prototipteki PBKDF2-SHA1 ve salt+SHA256 kayıtları başarılı doğrulamada yeni biçime yükseltilir. Beş hatalı denemeden sonra oturum içinde 30 saniye bekleme uygulanır.
 
 ## Ses
 Android cihazda kurulu sistem TextToSpeech motoru üzerinden Türkçe seslendirme denenir. Türkçe ses paketi yoksa yönerge metni görünür kalır. Profesyonel önceden kaydedilmiş ses varlıkları henüz pakete eklenmemiştir.
