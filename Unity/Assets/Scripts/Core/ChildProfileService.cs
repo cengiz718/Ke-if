@@ -71,9 +71,15 @@ namespace EmirAli.Kesif
             };
             profiles.Add(created);
             if (!repository.SaveAll(profiles)) { created = null; return false; }
+            if (!progressStore.Save(created))
+            {
+                profiles.Remove(created);
+                repository.SaveAll(profiles);
+                created = null;
+                return false;
+            }
             PlayerPrefs.SetString(ActiveProfileKey, created.profileId);
             PlayerPrefs.Save();
-            progressStore.Save(created);
             return true;
         }
 
