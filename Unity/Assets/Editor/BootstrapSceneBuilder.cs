@@ -374,7 +374,10 @@ namespace EmirAli.Kesif.Editor
             part.transform.localPosition = position;
             part.transform.localScale = scale;
             Renderer renderer = part.GetComponent<Renderer>();
-            if (renderer != null) renderer.sharedMaterial = GetMaterial(materialName);
+            Material material = GetMaterial(materialName);
+            if (renderer == null || material == null)
+                throw new System.InvalidOperationException("Missing character renderer or material: " + materialName);
+            renderer.sharedMaterial = material;
             Collider collider = part.GetComponent<Collider>();
             if (collider != null) UnityEngine.Object.DestroyImmediate(collider);
             return part.transform;
@@ -491,6 +494,8 @@ namespace EmirAli.Kesif.Editor
                 ? Shader.Find("Universal Render Pipeline/Lit")
                 : Shader.Find("Standard");
             if (shader == null) shader = Shader.Find("Standard");
+            if (shader == null) shader = Shader.Find("Sprites/Default");
+            if (shader == null) throw new System.InvalidOperationException("No supported shader was found for the discovery scene.");
             var material = new Material(shader);
             material.name = name;
             material.color = color;
