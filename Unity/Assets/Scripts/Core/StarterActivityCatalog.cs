@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 
 namespace EmirAli.Kesif
 {
@@ -41,6 +42,25 @@ namespace EmirAli.Kesif
             Make("family-life", "Aile ve günlük yaşam", "Yatmadan önce hangi alışkanlık faydalıdır?", "Dişlerimizi temiz tutmayı hatırla.", new[]{"Diş fırçalamak", "Şeker yemek", "Koşmak"}, 0),
             Make("reading-culture", "Kitap dünyası", "Kitap okurken sayfaları nasıl çevirmeliyiz?", "Kitapları özenle kullanırız.", new[]{"Nazikçe", "Yırtarak", "Islatarak"}, 0)
         };
+
+        public static bool Validate(out string error)
+        {
+            var ids = new HashSet<string>();
+            if (Items.Length != 20) { error = "Exactly 20 starter activities are required."; return false; }
+            foreach (var item in Items)
+            {
+                if (item == null || string.IsNullOrWhiteSpace(item.id) || !ids.Add(item.id) ||
+                    string.IsNullOrWhiteSpace(item.title) || string.IsNullOrWhiteSpace(item.instruction) ||
+                    item.choices == null || item.choices.Length < 2 ||
+                    item.correctIndex < 0 || item.correctIndex >= item.choices.Length)
+                {
+                    error = "Invalid starter activity: " + (item == null ? "null" : item.id);
+                    return false;
+                }
+            }
+            error = null;
+            return true;
+        }
 
         public static StarterActivityData Get(string moduleId)
         {
