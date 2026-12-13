@@ -31,6 +31,7 @@ namespace EmirAli.Kesif
                     ? "Ebeveyn alanı için PIN kodunu gir."
                     : "İlk kullanım: 4-8 rakamlı bir ebeveyn PIN'i oluştur.";
             RefreshProfiles();
+            UnityEngine.EventSystems.EventSystem.current?.SetSelectedGameObject(pinInput == null ? null : pinInput.gameObject);
         }
 
         public void Submit()
@@ -134,6 +135,14 @@ namespace EmirAli.Kesif
         {
             if (panel != null) panel.SetActive(false);
             if (parentContent != null) parentContent.SetActive(false);
+        }
+
+        private void Update()
+        {
+            if (panel != null && panel.activeSelf &&
+                (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.Backspace) ||
+                 Input.GetKeyDown(KeyCode.JoystickButton1)))
+                Close();
         }
     }
 }
