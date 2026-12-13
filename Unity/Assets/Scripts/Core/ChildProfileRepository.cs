@@ -12,7 +12,7 @@ namespace EmirAli.Kesif
         public List<ChildProfile> profiles = new List<ChildProfile>();
     }
 
-    // Local-first profile repository. No network dependency.
+    // Local-first profile metadata repository. The active profile is stored separately.
     public sealed class ChildProfileRepository
     {
         private readonly string indexPath =
@@ -22,8 +22,8 @@ namespace EmirAli.Kesif
         {
             try
             {
-                if (!File.Exists(indexPath)) return new List<ChildProfile>();
-                var index = JsonUtility.FromJson<ProfileIndex>(File.ReadAllText(indexPath));
+                ProfileIndex index = Read(indexPath);
+                if (index == null) index = Read(indexPath + ".bak");
                 return index != null && index.schemaVersion == 1 && index.profiles != null
                     ? index.profiles : new List<ChildProfile>();
             }
@@ -37,22 +37,44 @@ namespace EmirAli.Kesif
         public bool SaveAll(List<ChildProfile> profiles)
         {
             if (profiles == null) return false;
+            string temporary = indexPath + ".tmp";
+            string backup = indexPath + ".bak";
             try
             {
-                var directory = Path.GetDirectoryName(indexPath);
+                string directory = Path.GetDirectoryName(indexPath);
                 if (!Directory.Exists(directory)) Directory.CreateDirectory(directory);
-                var temp = indexPath + ".tmp";
-                File.WriteAllText(temp, JsonUtility.ToJson(
+                File.WriteAllText(temporary, JsonUtility.ToJson(
                     new ProfileIndex { profiles = profiles }, true));
-                if (File.Exists(indexPath)) File.Delete(indexPath);
-                File.Move(temp, indexPath);
+
+                if (File.Exists(indexPath))
+                {
+                    if (File.Exists(backup)) File.Delete(backup);
+                    File.Move(indexPath, backup);
+                }
+                File.Move(temporary, indexPath);
                 return true;
             }
             catch (Exception e)
             {
                 Debug.LogError("Profile index could not be saved: " + e.Message);
+                try
+                {
+                    if (!File.Exists(indexPath) && File.Exists(backup)) File.Move(backup, indexPath);
+                    if (File.Exists(temporary)) File.Delete(temporary);
+                }
+                catch { }
                 return false;
             }
+        }
+
+        private static ProfileIndex Read(string path)
+        {
+            try
+            {
+                if (!File.Exists(path)) return null;
+                return JsonUtility.FromJson<ProfileIndex>(File.ReadAllText(path));
+            }
+            catch { return null; }
         }
     }
 }
