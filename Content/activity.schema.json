@@ -81,7 +81,8 @@
       }
     },
     "hint": {
-      "type": "string"
+      "type": "string",
+      "minLength": 3
     },
     "positiveFeedback": {
       "type": "string"
@@ -106,6 +107,33 @@
           "large-targets"
         ]
       }
+    },
+    "prompt": {
+      "type": "string",
+      "minLength": 5
+    },
+    "choices": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "correctChoiceIndex": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2
+    },
+    "interactionMode": {
+      "const": "multiple-choice"
+    },
+    "contentStatus": {
+      "enum": [
+        "playable-quiz",
+        "text-draft"
+      ]
     }
   },
   "additionalProperties": false
