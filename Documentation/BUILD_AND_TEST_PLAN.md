@@ -1,27 +1,36 @@
 # Android derleme ve test planı
 
-## Şu anki durum
-Depoda Unity proje yapılandırma başlangıcı, C# model/repository kodları ve içerik kataloğu bulunur. Henüz Unity Editor ile açılıp derlenmiş bir proje, tamamlanmış 3D sahne veya doğrulanmış APK yoktur.
+## Mevcut kaynak durumu
 
-## Editör kurulumu
-1. Unity Hub üzerinden Unity 2022.3 LTS uyumlu sürümü kur.
-2. Android Build Support, Android SDK & NDK Tools ve OpenJDK modüllerini ekle.
-3. Bu depodaki `Unity/` klasörünü projeye aç.
-4. Unity Console'daki paket/derleme hatalarını gider.
-5. Android Player Settings içinde package identifier, minimum API, ARM64 ve IL2CPP ayarlarını belirle.
-6. Android APK oluştur.
+- Unity 2022.3.62f1 proje yapılandırması ve Android ARM64/IL2CPP ayarları.
+- Otomatik üretilen 20 adalı sahne; örnek etkinlik paneli; ebeveyn PIN paneli.
+- 20 modüle dağıtılmış 1.000 metin taslağı, ayrıca 20 cevap anahtarlı örnek mini oyun.
+- Profil bazlı yerel kayıt ve Android sistem TTS entegrasyonu.
+- Android TV için D-pad gezinmesi ve odak çerçevesi.
 
-## Kabul testleri
-- Uçak modunda uygulama açılır ve profil oluşturulur.
-- Profil/ilerleme uygulama kapatılıp açıldıktan sonra korunur.
-- Her profilin ilerlemesi birbirinden ayrıdır.
-- Tüm temel etkinliklerin yönergesi ve ses yedeği çevrimdışıdır.
-- TTS dil paketi yoksa kayıtlı ses veya metin yönergesi gösterilir.
-- Android TV'de D-pad, OK ve Back çalışır; odak göstergesi görünürdür.
-- Dokunmatik hedefler küçük ekranlarda rahat kullanılabilir.
-- Ebeveyn alanı PIN olmadan açılamaz.
-- Uygulama kesintili güncellemede mevcut yerel veriyi kaybetmez.
-- En az bir düşük donanımlı telefon, bir tablet ve bir Android TV cihazında test edilir.
+## GitHub Actions APK derlemesi
 
-## APK teslim şartı
-APK yalnızca gerçek Unity/Android derlemesi başarılı olduktan, kurulup açıldıktan ve temel testler tamamlandıktan sonra yayımlanmış sayılır. GitHub Actions içerik JSON kontrolü APK derlemesinin yerine geçmez.
+1. GitHub deposunu aç: Actions → **Build Android APK**.
+2. **Run workflow** seç.
+3. Unity lisans secret'ları mevcut olmalıdır: `UNITY_LICENSE`, `UNITY_EMAIL`, `UNITY_PASSWORD`.
+4. Derleme öncesinde `AndroidBuildCommand` Content klasörünü Unity Resources'a kopyalar.
+5. Her modül dosyasının 50 kayıt içerdiği, toplam 1.000 benzersiz kayıt bulunduğu, tüm kayıtların çevrimdışı işaretli ve yaş aralığının geçerli olduğu doğrulanır.
+6. Unity sahneyi üretir, Android ARM64 APK oluşturur ve artifact yükler.
+
+Kaynak kod commit'leri artık otomatik APK derlemesi başlatmaz; son derleme yalnızca açıkça istendiğinde çalıştırılır.
+
+## Gerçek cihaz kabul testleri
+
+- Uçak modunda açılış, 20 ada ve 20 örnek mini oyunun çalışması.
+- Doğru/yanlış cevap, ipucu, yönerge tekrarı ve yıldız davranışı.
+- Uygulama kapatılıp açıldığında profil ve ilerlemenin korunması.
+- En fazla 8 çocuk profili oluşturma ve profil değiştirme.
+- Ebeveyn PIN'i oluşturma, doğrulama ve hatalı deneme kilidi.
+- Android cihazında Türkçe sistem TTS varsa sesli yönerge; yoksa ekranda metin.
+- Android TV D-pad, OK, odak görünürlüğü ve Back.
+- Küçük ekran, yatay yön, güvenli alan ve dokunma hedefleri.
+- En az bir telefon, tablet ve Android TV cihazında test.
+
+## Teslim şartı
+
+GitHub Actions'ın başarılı olması yalnızca APK'nın derlendiğini doğrular. Uygulamanın kullanıcı cihazında sorunsuz çalıştığı, gerçek cihaz testleri yapılmadan iddia edilmez.
