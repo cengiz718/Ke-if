@@ -19,6 +19,7 @@ namespace EmirAli.Kesif
         [SerializeField] private string gameType = "multiple-choice";
         [SerializeField] private float memoryPreviewSeconds = 3f;
         private bool memoryCovered;
+        private Coroutine memoryRoutine;
 
         [Header("UI")]
         [SerializeField] private Text titleLabel;
@@ -52,6 +53,7 @@ namespace EmirAli.Kesif
 
         private void OnDestroy()
         {
+            if (memoryRoutine != null) StopCoroutine(memoryRoutine);
             if (hintButton != null) hintButton.onClick.RemoveListener(ShowHint);
             if (repeatButton != null) repeatButton.onClick.RemoveListener(ReplayInstruction);
             if (nextButton != null) nextButton.onClick.RemoveListener(RequestNext);
@@ -59,6 +61,7 @@ namespace EmirAli.Kesif
 
         public void Configure(ActivityDefinition data)
         {
+            if (memoryRoutine != null) { StopCoroutine(memoryRoutine); memoryRoutine = null; }
             if (data == null || !data.IsPlayableOffline()) return;
             activityId = data.id;
             gameType = string.IsNullOrWhiteSpace(data.gameType) ? "multiple-choice" : data.gameType;
@@ -75,6 +78,7 @@ namespace EmirAli.Kesif
 
         public void Configure(StarterActivityData data)
         {
+            if (memoryRoutine != null) { StopCoroutine(memoryRoutine); memoryRoutine = null; }
             if (data == null) return;
             activityId = data.id;
             gameType = "multiple-choice";
@@ -96,7 +100,8 @@ namespace EmirAli.Kesif
             Render();
             FocusFirstChoice();
             ReplayInstruction();
-            if (gameType == "memory") StartCoroutine(MemoryPreview());
+            if (memoryRoutine != null) StopCoroutine(memoryRoutine);
+            memoryRoutine = gameType == "memory" ? StartCoroutine(MemoryPreview()) : null;
         }
 
         private void FocusFirstChoice()
@@ -218,8 +223,9 @@ namespace EmirAli.Kesif
             }
             else
             {
-                if (gameType == "memory") RevealMemoryCards();
-                if (feedbackLabel != null) feedbackLabel.text = "Güzel deneme. İpucunu kullanıp tekrar deneyebilirsin.";
+                if (feedbackLabel != null) feedbackLabel.text = gameType == "memory"
+                    ? "Güzel deneme. Kartların yerini hatırlamaya çalış ve tekrar dene."
+                    : "Güzel deneme. İpucunu kullanıp tekrar deneyebilirsin.";
                 if (narrator != null) narrator.Speak("Güzel deneme. Tekrar deneyebilirsin.");
             }
         }
