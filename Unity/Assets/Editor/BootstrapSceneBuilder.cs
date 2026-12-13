@@ -182,12 +182,17 @@ namespace EmirAli.Kesif.Editor
 
             var hintButton = CreateButton(activityPanel.transform, "Hint Button", "İPUCU", 21);
             SetRect(hintButton.GetComponent<RectTransform>(),
-                new Vector2(0.28f, 0f), new Vector2(0.28f, 0f),
-                new Vector2(0f, 55f), new Vector2(260f, 68f));
-            var repeatButton = CreateButton(activityPanel.transform, "Repeat Button", "YÖNERGEYİ TEKRARLA", 19);
+                new Vector2(0.16f, 0f), new Vector2(0.16f, 0f),
+                new Vector2(0f, 55f), new Vector2(190f, 68f));
+            var repeatButton = CreateButton(activityPanel.transform, "Repeat Button", "YÖNERGEYİ TEKRARLA", 17);
             SetRect(repeatButton.GetComponent<RectTransform>(),
-                new Vector2(0.72f, 0f), new Vector2(0.72f, 0f),
-                new Vector2(0f, 55f), new Vector2(360f, 68f));
+                new Vector2(0.48f, 0f), new Vector2(0.48f, 0f),
+                new Vector2(0f, 55f), new Vector2(300f, 68f));
+            var nextButton = CreateButton(activityPanel.transform, "Next Activity Button", "SONRAKİ ETKİNLİK", 17);
+            SetRect(nextButton.GetComponent<RectTransform>(),
+                new Vector2(0.82f, 0f), new Vector2(0.82f, 0f),
+                new Vector2(0f, 55f), new Vector2(250f, 68f));
+            nextButton.interactable = false;
             var closeActivity = CreateButton(activityPanel.transform, "Close Activity", "KAPAT", 20);
             SetRect(closeActivity.GetComponent<RectTransform>(),
                 new Vector2(1f, 1f), new Vector2(1f, 1f),
@@ -208,6 +213,7 @@ namespace EmirAli.Kesif.Editor
             }
             gameSerialized.FindProperty("hintButton").objectReferenceValue = hintButton;
             gameSerialized.FindProperty("repeatButton").objectReferenceValue = repeatButton;
+            gameSerialized.FindProperty("nextButton").objectReferenceValue = nextButton;
             gameSerialized.FindProperty("narrator").objectReferenceValue = narrator;
             gameSerialized.ApplyModifiedPropertiesWithoutUndo();
             activityPanel.SetActive(false);
