@@ -9,6 +9,7 @@ namespace EmirAli.Kesif
     {
         [SerializeField] private GameObject panel;
         [SerializeField] private InputField pinInput;
+        [SerializeField] private Button pinSubmitButton;
         [SerializeField] private Text statusLabel;
         [SerializeField] private GameObject parentContent;
         [SerializeField] private InputField childNameInput;
@@ -25,7 +26,8 @@ namespace EmirAli.Kesif
         {
             if (panel != null) panel.SetActive(true);
             if (parentContent != null) parentContent.SetActive(false);
-            if (pinInput != null) pinInput.text = "";
+            if (pinInput != null) { pinInput.text = ""; pinInput.gameObject.SetActive(true); }
+            if (pinSubmitButton != null) pinSubmitButton.gameObject.SetActive(true);
             if (statusLabel != null)
                 statusLabel.text = pinService.IsConfigured()
                     ? "Ebeveyn alanı için PIN kodunu gir."
@@ -128,6 +130,8 @@ namespace EmirAli.Kesif
         private void Unlock()
         {
             if (parentContent != null) parentContent.SetActive(true);
+            if (pinInput != null) pinInput.gameObject.SetActive(false);
+            if (pinSubmitButton != null) pinSubmitButton.gameObject.SetActive(false);
             RefreshProfiles();
         }
 
