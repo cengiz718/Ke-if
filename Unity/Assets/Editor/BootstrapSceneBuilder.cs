@@ -36,6 +36,7 @@ namespace EmirAli.Kesif.Editor
             camera.orthographic = true;
             camera.orthographicSize = 16f;
             cameraObject.AddComponent<AudioListener>();
+            // Required for IPointerClickHandler on 3D colliders (touch and mouse).\n            cameraObject.AddComponent<PhysicsRaycaster>();
 
             var lightObject = new GameObject("Warm Sun");
             var light = lightObject.AddComponent<Light>();
@@ -62,7 +63,7 @@ namespace EmirAli.Kesif.Editor
                 float x = (col - 2) * 5.0f;
                 float z = (1.5f - row) * 4.5f;
                 var island = GameObject.CreatePrimitive(PrimitiveType.Sphere);
-                island.name = "Island_" + (i + 1).ToString("00") + "_" + Names[i];
+                island.name = "Island_" + (i + 1).ToString("00") + "_" + Names[i];\n                islandObjects[i] = island;
                 island.transform.position = new Vector3(x, 0f, z);
                 island.transform.localScale = new Vector3(4.1f, 0.75f, 3.5f);
                 island.GetComponent<Renderer>().sharedMaterial =
@@ -107,7 +108,7 @@ namespace EmirAli.Kesif.Editor
             var narrator = narratorObject.AddComponent<OfflineNarrator>();
 
             var controllerObject = new GameObject("Discovery World Controller");
-            var controller = controllerObject.AddComponent<DiscoveryWorldController>();
+            var controller = controllerObject.AddComponent<DiscoveryWorldController>();\n            for (int i = 0; i < islandObjects.Length; i++)\n            {\n                var touchHandler = islandObjects[i].AddComponent<IslandTouchHandler>();\n                touchHandler.Configure(controller, "world-" + (i + 1), Names[i]);\n            }
 
             var header = CreateText(safeRoot, "Title", "EMİR ALİ'NİN KEŞİF DÜNYASI", 38,
                 new Vector2(0.5f, 1f), new Vector2(0.5f, 1f), new Vector2(0f, -35f), new Vector2(1100f, 70f));
