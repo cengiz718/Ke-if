@@ -319,7 +319,24 @@ namespace EmirAli.Kesif.Editor
             text.rectTransform.offsetMax = new Vector2(-10f, -6f);
             text.color = new Color(0.08f, 0.16f, 0.22f);
             text.fontStyle = FontStyle.Bold;
-            go.AddComponent<TVFocusTarget>();
+            var focusObject = new GameObject("Focus Outline");
+            focusObject.transform.SetParent(go.transform, false);
+            var focusRect = focusObject.AddComponent<RectTransform>();
+            focusRect.anchorMin = Vector2.zero;
+            focusRect.anchorMax = Vector2.one;
+            focusRect.offsetMin = new Vector2(-5f, -5f);
+            focusRect.offsetMax = new Vector2(5f, 5f);
+            var focusImage = focusObject.AddComponent<Image>();
+            focusImage.color = new Color(1f, 0.72f, 0.18f, 0.08f);
+            focusImage.raycastTarget = false;
+            var outline = focusObject.AddComponent<Outline>();
+            outline.effectColor = new Color(1f, 0.62f, 0.08f, 1f);
+            outline.effectDistance = new Vector2(5f, 5f);
+            focusObject.SetActive(false);
+            var focusTarget = go.AddComponent<TVFocusTarget>();
+            var focusSerialized = new SerializedObject(focusTarget);
+            focusSerialized.FindProperty("focusVisual").objectReferenceValue = focusObject;
+            focusSerialized.ApplyModifiedPropertiesWithoutUndo();
             return button;
         }
 
