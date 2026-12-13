@@ -89,10 +89,9 @@ namespace EmirAli.Kesif
                     ? HashLegacy(salt, pin)
                     : Hash(salt, pin, record.iterations));
                 byte[] expected = Convert.FromBase64String(record.hash);
-                if (actual.Length != expected.Length) return false;
-                int diff = 0;
-                for (int i = 0; i < actual.Length; i++) diff |= actual[i] ^ expected[i];
-                bool valid = diff == 0;
+                bool valid = Matches(actual, expected);
+                if (!valid && legacy)
+                    valid = Matches(Convert.FromBase64String(HashLegacySha256(salt, pin)), expected);
                 if (valid && legacy) SetPin(pin); // Upgrade legacy records after successful authentication.
                 return valid;
             }
@@ -108,6 +107,24 @@ namespace EmirAli.Kesif
             if (string.IsNullOrEmpty(pin) || pin.Length < 4 || pin.Length > 8) return false;
             foreach (char c in pin) if (c < '0' || c > '9') return false;
             return true;
+        }
+
+        private static bool Matches(byte[] actual, byte[] expected)
+        {
+            if (actual == null || expected == null || actual.Length != expected.Length) return false;
+            int diff = 0;
+            for (int i = 0; i < actual.Length; i++) diff |= actual[i] ^ expected[i];
+            return diff == 0;
+        }
+
+        private static string HashLegacySha256(byte[] salt, string pin)
+        {
+            byte[] pinBytes = Encoding.UTF8.GetBytes(pin ?? "");
+            byte[] input = new byte[salt.Length + pinBytes.Length];
+            Buffer.BlockCopy(salt, 0, input, 0, salt.Length);
+            Buffer.BlockCopy(pinBytes, 0, input, salt.Length, pinBytes.Length);
+            using (var sha = SHA256.Create())
+                return Convert.ToBase64String(sha.ComputeHash(input));
         }
 
         private static string HashLegacy(byte[] salt, string pin)
