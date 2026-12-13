@@ -16,6 +16,8 @@ for activity in sample_doc["activities"]:
 
 all_activities = []
 all_prompts = set()
+variant_counts = {}
+prompt_by_topic = {}
 for module_id in sorted(module_ids):
     path = root / "Content" / "activities" / f"{module_id}.json"
     assert path.exists(), f"Missing activity file: {path}"
@@ -30,6 +32,7 @@ for module_id in sorted(module_ids):
         assert activity["moduleId"] == module_id, f"{activity_id}: wrong module"
         assert activity["offline"] is True, f"{activity_id}: offline flag must be true"
         assert 3 <= activity["ageMin"] <= activity["ageMax"] <= 7, f"{activity_id}: invalid age range"
+        assert activity["ageMin"] == max(3, activity["difficulty"] + 2), f"{activity_id}: age gate does not match difficulty"
         assert activity["gameType"] in schema["properties"]["gameType"]["enum"], f"{activity_id}: invalid game type"
         assert isinstance(activity["assetIds"], list), f"{activity_id}: assetIds must be a list"
 
@@ -46,6 +49,10 @@ for module_id in sorted(module_ids):
         assert isinstance(activity.get("hint"), str) and activity["hint"].strip(), f"{activity_id}: missing hint"
         assert activity["learningObjective"].strip(), f"{activity_id}: missing learning objective"
         assert activity["instruction"].strip(), f"{activity_id}: missing instruction"
+        topic_id = activity_id.rsplit("-", 1)[0]
+        variant_counts[topic_id] = variant_counts.get(topic_id, 0) + 1
+        prior_prompt = prompt_by_topic.setdefault(topic_id, activity["prompt"].strip())
+        assert prior_prompt == activity["prompt"].strip(), f"{topic_id}: variants must share the authored topic question"
         all_prompts.add(activity["prompt"].strip())
         all_activities.append(activity)
 
@@ -58,7 +65,9 @@ for activity in all_activities:
 target = modules_doc["activityTarget"]
 assert len(all_activities) == target == 1000, f"Activity target mismatch: {len(all_activities)}/{target}"
 assert len(all_prompts) == 200, f"Expected 200 distinct topic questions, found {len(all_prompts)}"
+assert len(variant_counts) == 200, f"Expected 200 topic groups, found {len(variant_counts)}"
+assert all(count == 5 for count in variant_counts.values()), "Each topic must have exactly five activity variants"
 
 print(f"OK: {len(module_ids)} modules, {len(all_activities)} playable offline quiz activities")
-print(f"OK: {len(all_prompts)} distinct topic questions, 3 answer choices and answer key per activity")
+print(f"OK: {len(all_prompts)} distinct topic questions, 5 variants each, 3 answer choices and answer key per activity")
 print("NOTE: all 1,000 activities use the shared multiple-choice engine; 11 game-type labels are curriculum themes, not separate mechanics yet.")
