@@ -27,3 +27,12 @@ D-pad odak sırası, OK seçimi, Back ile güvenli geri dönüş, görünür oda
 
 ## Performans ve kalite
 Alt seviye desteklenen cihazlarda hedef en az 30 FPS; orta/üst cihazlarda 60 FPS hedeflenir. Sonuç cihaz testleriyle doğrulanır. Düşük grafik modu, otomatik kayıt, çökme sonrası devam ve veri şeması geçiş testleri gerekir.
+
+
+## Uygulama durumu (prototip)
+
+**Kodlanmış:** 20 ada seçimi, her ada için 1 cevap anahtarlı mini oyun örneği, doğru/yanlış geri bildirimi, ipucu ve yönerge tekrarı, yıldız kaydı, 8'e kadar çocuk profili, ebeveyn PIN doğrulaması, yerel TTS denemesi, TV odak gezinmesi ve çevrimdışı JSON katalog yükleme.
+
+**Katalogda mevcut fakat henüz tam oyuna dönüşmemiş:** 1.000 metin taslağı. Taslaklarda her etkinlik için bağımsız cevap anahtarı ve lisanslı görsel/ses varlıkları bulunmadığından tamamlanmış oynanabilir oyun olarak gösterilmez.
+
+**Yayın öncesi tamamlanacak:** Nihai Emir Ali karakteri ve animasyonları, profesyonel ses kayıtları, farklı oyun türlerinin gerçek mekanikleri (hafıza, yapboz, labirent, çizim, ritim, sürükle-bırak vb.), yaşa göre uyarlama, ebeveyn raporları/ayarları ve telefon-tablet-TV cihaz testleri.
