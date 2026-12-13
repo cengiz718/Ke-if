@@ -1,28 +1,21 @@
 # Çevrimdışı öncelikli mimari
 
 ## Çalışma ilkesi
+Uygulama açılışı, 20 ada seçimi, 1.000 cevap anahtarlı çoktan seçmeli etkinlik, ebeveyn paneli, çocuk profilleri ve ilerleme için ağ bağlantısı istemez. 20 modül JSON dosyası derleme sırasında APK içindeki Resources kataloglarına kopyalanır.
 
-Uygulama açılışı, ada seçimi, 20 örnek mini oyun, ebeveyn paneli, çocuk profilleri ve ilerleme için ağ bağlantısı istemez. 20 modülün 1.000 metin taslağı APK içindeki Resources kataloglarına derleme sırasında kopyalanır.
+## Etkinlik içeriği
+Her modülde 50 kayıt vardır. 10 konu başlığı için 5 varyant hazırlanır; toplam 200 farklı konu sorusu ve 1.000 cevap anahtarlı etkinlik kaydı bulunur. Her kayıt soru metni, üç cevap, doğru cevap indeksi ve ipucu taşır. Mevcut oyun motoru tümünü çoktan seçmeli biçimde oynatır. Oyun türü etiketleri ayrı mekaniklerin tamamlandığı anlamına gelmez.
 
 ## Yerel veri
-
 - Çocuk profili indeksi: `Application.persistentDataPath/profiles/index.json`.
 - Etkinlik ilerlemesi: profile özel JSON dosyası.
-- Yazma: geçici dosyaya yazma, önceki dosyayı yedekleme, geri yükleme.
+- Yazma: geçici dosya, yedek ve geri yükleme.
 - Aktif profil kimliği PlayerPrefs'te tutulur.
-- En fazla 8 profil desteklenir; 3–7 yaş aralığı kontrol edilir.
+- En fazla 8 profil; yaş 3–7.
 - Yıldızlar aynı etkinlik için ikinci kez artırılmaz.
 
-Bu sürümde SQLite yerine sürümlü JSON kayıt sistemi kullanılır. Üretim öncesi veri göçü ve daha kapsamlı bozulma testleri gerekir.
+## Ebeveyn PIN'i
+PIN düz metin saklanmaz. Rastgele salt ve PBKDF2-SHA256 (100.000 iterasyon) ile hash saklanır. Eski prototipteki PBKDF2-SHA1 kaydı başarılı doğrulamada yeni biçime yükseltilir. Beş hatalı denemeden sonra oturum içinde 30 saniye bekleme uygulanır.
 
 ## Ses
-
-Android cihazda kurulu sistem TextToSpeech motoru üzerinden Türkçe seslendirme denenir. Türkçe ses paketi yoksa yönerge metni görünür kalır. Profesyonel, önceden kaydedilmiş ses varlıkları henüz pakete eklenmemiştir.
-
-## Ebeveyn güvenliği
-
-PIN düz metin saklanmaz; rastgele salt ve PBKDF2 türetilmiş hash saklanır. PIN 4–8 rakamdır. Beş hatalı denemeden sonra oturum içinde 30 saniye bekleme uygulanır. PIN kurtarma/değiştirme ve gelişmiş ebeveyn raporları sonraki sürüm gereksinimidir.
-
-## İçerik
-
-20 modüldeki 1.000 metin taslağı çevrimdışı katalogda bulunur. Cevap anahtarı ve varlık bağları olmayan taslaklar oynanabilir etkinlik olarak gösterilmez. İlk oynanabilir kapsam 20 el yazımı mini oyundur.
+Android cihazda kurulu sistem TextToSpeech motoru üzerinden Türkçe seslendirme denenir. Türkçe ses paketi yoksa yönerge metni görünür kalır. Profesyonel önceden kaydedilmiş ses varlıkları henüz pakete eklenmemiştir.
