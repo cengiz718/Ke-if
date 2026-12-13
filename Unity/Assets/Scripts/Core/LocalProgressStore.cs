@@ -39,15 +39,20 @@ namespace EmirAli.Kesif
                 {
                     string backup = path + ".bak";
                     if (File.Exists(backup)) File.Delete(backup);
-                    File.Replace(temporary, path, backup);
+                    File.Move(path, backup);
                 }
-                else File.Move(temporary, path);
+                File.Move(temporary, path);
                 return true;
             }
             catch (Exception exception)
             {
                 Debug.LogError("Offline progress save failed: " + exception.Message);
-                try { if (path != null && File.Exists(path + ".tmp")) File.Delete(path + ".tmp"); }
+                try
+                {
+                    if (path != null && !File.Exists(path) && File.Exists(path + ".bak"))
+                        File.Move(path + ".bak", path);
+                    if (path != null && File.Exists(path + ".tmp")) File.Delete(path + ".tmp");
+                }
                 catch { }
                 return false;
             }
