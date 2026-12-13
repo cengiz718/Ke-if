@@ -47,6 +47,13 @@ namespace EmirAli.Kesif.Editor
             CreateMaterial("Island Blue", new Color(0.35f, 0.62f, 0.86f));
             CreateMaterial("Island Gold", new Color(0.96f, 0.72f, 0.30f));
             CreateMaterial("Hero Teal", new Color(0.12f, 0.42f, 0.48f));
+            CreateMaterial("Hero Skin", new Color(0.93f, 0.68f, 0.49f));
+            CreateMaterial("Hero Hair", new Color(0.20f, 0.13f, 0.09f));
+            CreateMaterial("Hero Pants", new Color(0.12f, 0.25f, 0.48f));
+            CreateMaterial("Hero Shoes", new Color(0.12f, 0.13f, 0.16f));
+            CreateMaterial("Hero White", new Color(0.98f, 0.98f, 0.94f));
+            CreateMaterial("Hero Pupil", new Color(0.05f, 0.06f, 0.08f));
+            CreateMaterial("Hero Backpack", new Color(0.95f, 0.58f, 0.16f));
 
             for (int i = 0; i < Names.Length; i++)
             {
@@ -72,11 +79,7 @@ namespace EmirAli.Kesif.Editor
                 mesh.color = new Color(0.08f, 0.16f, 0.22f);
             }
 
-            var hero = GameObject.CreatePrimitive(PrimitiveType.Capsule);
-            hero.name = "Emir Ali - Temporary Character Placeholder";
-            hero.transform.position = new Vector3(-2f, 1.25f, -1.5f);
-            hero.transform.localScale = new Vector3(0.7f, 1.1f, 0.7f);
-            hero.GetComponent<Renderer>().sharedMaterial = GetMaterial("Hero Teal");
+            CreateHero();
 
             var eventSystemObject = new GameObject("EventSystem");
             var eventSystem = eventSystemObject.AddComponent<EventSystem>();
@@ -312,6 +315,69 @@ namespace EmirAli.Kesif.Editor
             AssetDatabase.SaveAssets();
             if (!Application.isBatchMode)
                 EditorUtility.DisplayDialog("Emir Ali", "20 eğitim adası, 20 örnek mini etkinlik, çevrimdışı ilerleme, sistem seslendirme yedeği ve PIN korumalı ebeveyn girişi oluşturuldu. Karakter ve görsel varlıklar prototip yer tutucudur.", "Tamam");
+        }
+
+        private static void CreateHero()
+        {
+            var root = new GameObject("Emir Ali - Procedural 3D Explorer");
+            root.transform.position = new Vector3(-2f, 0f, -1.5f);
+            root.AddComponent<HeroIdleAnimator>();
+
+            CreateHeroPart(root.transform, PrimitiveType.Capsule, "Body",
+                new Vector3(0f, 1.18f, 0f), new Vector3(0.66f, 0.78f, 0.40f), "Hero Teal");
+            CreateHeroPart(root.transform, PrimitiveType.Sphere, "Head",
+                new Vector3(0f, 2.18f, 0f), new Vector3(0.72f, 0.76f, 0.68f), "Hero Skin");
+            CreateHeroPart(root.transform, PrimitiveType.Sphere, "Hair",
+                new Vector3(0f, 2.48f, -0.01f), new Vector3(0.75f, 0.38f, 0.70f), "Hero Hair");
+            CreateHeroPart(root.transform, PrimitiveType.Sphere, "Left Eye",
+                new Vector3(-0.19f, 2.23f, 0.305f), new Vector3(0.14f, 0.16f, 0.08f), "Hero White");
+            CreateHeroPart(root.transform, PrimitiveType.Sphere, "Right Eye",
+                new Vector3(0.19f, 2.23f, 0.305f), new Vector3(0.14f, 0.16f, 0.08f), "Hero White");
+            CreateHeroPart(root.transform, PrimitiveType.Sphere, "Left Pupil",
+                new Vector3(-0.19f, 2.22f, 0.36f), new Vector3(0.065f, 0.085f, 0.045f), "Hero Pupil");
+            CreateHeroPart(root.transform, PrimitiveType.Sphere, "Right Pupil",
+                new Vector3(0.19f, 2.22f, 0.36f), new Vector3(0.065f, 0.085f, 0.045f), "Hero Pupil");
+            CreateHeroPart(root.transform, PrimitiveType.Sphere, "Nose",
+                new Vector3(0f, 2.08f, 0.36f), new Vector3(0.09f, 0.09f, 0.07f), "Hero Skin");
+            CreateHeroPart(root.transform, PrimitiveType.Sphere, "Smile",
+                new Vector3(0f, 1.98f, 0.345f), new Vector3(0.13f, 0.035f, 0.025f), "Hero Hair");
+
+            var leftArm = CreateHeroPart(root.transform, PrimitiveType.Capsule, "Left Arm",
+                new Vector3(-0.52f, 1.20f, 0f), new Vector3(0.22f, 0.58f, 0.22f), "Hero Skin");
+            leftArm.localRotation = Quaternion.Euler(0f, 0f, 18f);
+            var rightArm = CreateHeroPart(root.transform, PrimitiveType.Capsule, "Right Arm",
+                new Vector3(0.52f, 1.20f, 0f), new Vector3(0.22f, 0.58f, 0.22f), "Hero Skin");
+            rightArm.localRotation = Quaternion.Euler(0f, 0f, -18f);
+            CreateHeroPart(root.transform, PrimitiveType.Sphere, "Left Hand",
+                new Vector3(-0.62f, 0.68f, 0.02f), new Vector3(0.18f, 0.18f, 0.18f), "Hero Skin");
+            CreateHeroPart(root.transform, PrimitiveType.Sphere, "Right Hand",
+                new Vector3(0.62f, 0.68f, 0.02f), new Vector3(0.18f, 0.18f, 0.18f), "Hero Skin");
+
+            CreateHeroPart(root.transform, PrimitiveType.Capsule, "Left Leg",
+                new Vector3(-0.20f, 0.38f, 0f), new Vector3(0.25f, 0.52f, 0.25f), "Hero Pants");
+            CreateHeroPart(root.transform, PrimitiveType.Capsule, "Right Leg",
+                new Vector3(0.20f, 0.38f, 0f), new Vector3(0.25f, 0.52f, 0.25f), "Hero Pants");
+            CreateHeroPart(root.transform, PrimitiveType.Sphere, "Left Shoe",
+                new Vector3(-0.20f, 0.09f, 0.10f), new Vector3(0.30f, 0.16f, 0.42f), "Hero Shoes");
+            CreateHeroPart(root.transform, PrimitiveType.Sphere, "Right Shoe",
+                new Vector3(0.20f, 0.09f, 0.10f), new Vector3(0.30f, 0.16f, 0.42f), "Hero Shoes");
+            CreateHeroPart(root.transform, PrimitiveType.Cube, "Backpack",
+                new Vector3(0f, 1.25f, -0.32f), new Vector3(0.48f, 0.58f, 0.20f), "Hero Backpack");
+        }
+
+        private static Transform CreateHeroPart(Transform parent, PrimitiveType type,
+            string name, Vector3 position, Vector3 scale, string materialName)
+        {
+            GameObject part = GameObject.CreatePrimitive(type);
+            part.name = name;
+            part.transform.SetParent(parent, false);
+            part.transform.localPosition = position;
+            part.transform.localScale = scale;
+            Renderer renderer = part.GetComponent<Renderer>();
+            if (renderer != null) renderer.sharedMaterial = GetMaterial(materialName);
+            Collider collider = part.GetComponent<Collider>();
+            if (collider != null) UnityEngine.Object.DestroyImmediate(collider);
+            return part.transform;
         }
 
         private static Button CreateButton(Transform parent, string name, string label, int fontSize)
