@@ -58,6 +58,18 @@ namespace EmirAli.Kesif
                     return false;
                 }
             }
+            string[] expectedModules = {
+                "language", "self-care", "animals", "professions", "colors-shapes",
+                "math", "logic", "art", "music", "english", "science-space", "health",
+                "social-emotional", "school-readiness", "stories-values", "traffic-safety",
+                "environment", "motor-skills", "family-life", "reading-culture"
+            };
+            foreach (string moduleId in expectedModules)
+                if (!ids.Contains("starter-" + moduleId))
+                {
+                    error = "Missing starter game for module: " + moduleId;
+                    return false;
+                }
             error = null;
             return true;
         }
