@@ -101,6 +101,12 @@ namespace EmirAli.Kesif.Editor
                         activity.difficulty > 5 || string.IsNullOrWhiteSpace(activity.title) ||
                         string.IsNullOrWhiteSpace(activity.instruction) ||
                         string.IsNullOrWhiteSpace(activity.learningObjective) ||
+                        string.IsNullOrWhiteSpace(activity.prompt) ||
+                        activity.interactionMode != "multiple-choice" ||
+                        activity.contentStatus != "playable-quiz" ||
+                        activity.choices == null || activity.choices.Length != 3 ||
+                        activity.correctChoiceIndex < 0 || activity.correctChoiceIndex >= activity.choices.Length ||
+                        string.IsNullOrWhiteSpace(activity.hint) ||
                         !supportedGameTypes.Contains(activity.gameType))
                         throw new InvalidOperationException("Invalid or duplicate activity record in " + file);
                 }
