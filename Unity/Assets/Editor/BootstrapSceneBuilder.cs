@@ -111,7 +111,7 @@ namespace EmirAli.Kesif.Editor
             header.color = new Color(0.08f, 0.16f, 0.22f);
             header.fontStyle = FontStyle.Bold;
             var profileSummary = CreateText(safeRoot, "Profile Summary", "Kaşif • 4 yaş • 0 yıldız", 19,
-                new Vector2(0.5f, 1f), new Vector2(0.5f, 1f), new Vector2(0f, -105f), new Vector2(850f, 44f));
+                new Vector2(0.25f, 1f), new Vector2(0.25f, 1f), new Vector2(0f, -125f), new Vector2(700f, 40f));
             profileSummary.color = new Color(0.12f, 0.24f, 0.30f);
 
             var selected = CreateText(safeRoot, "Selected World", "Bir keşif adası seç!", 28,
