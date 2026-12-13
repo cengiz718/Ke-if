@@ -8,6 +8,7 @@ namespace EmirAli.Kesif
     {
         [SerializeField] private Text statusLabel;
         [SerializeField] private Text selectedWorldLabel;
+        [SerializeField] private Text profileSummaryLabel;
         [SerializeField] private GameObject activityPanel;
         [SerializeField] private ActivityGameController activityController;
         [SerializeField] private OfflineNarrator narrator;
@@ -22,6 +23,8 @@ namespace EmirAli.Kesif
 
         private string selectedModuleId = "animals";
         private GameObject returnFocus;
+        private string lastProfileId;
+        private readonly ChildProfileService profileService = new ChildProfileService();
 
         private void Start()
         {
@@ -37,6 +40,7 @@ namespace EmirAli.Kesif
                 }
             }
             int moduleCount = modules != null && modules.modules != null ? modules.modules.Count : 0;
+            RefreshProfileSummary();
             if (statusLabel != null)
                 statusLabel.text = moduleCount + " eğitim dünyası hazır. " + drafts +
                     " içerik taslağı ve 20 oynanabilir örnek mini etkinlik bulunuyor.";
@@ -73,6 +77,7 @@ namespace EmirAli.Kesif
         {
             if (activityPanel != null) activityPanel.SetActive(false);
             if (returnFocus != null) EventSystem.current?.SetSelectedGameObject(returnFocus);
+            RefreshProfileSummary();
             if (statusLabel != null)
                 statusLabel.text = "Başka bir ada seçebilir veya yeniden keşfedebilirsin.";
         }
@@ -82,8 +87,20 @@ namespace EmirAli.Kesif
             if (statusLabel != null) statusLabel.text = message;
         }
 
+        private void RefreshProfileSummary()
+        {
+            ChildProfile profile = profileService.GetActiveOrCreate();
+            lastProfileId = profile.profileId;
+            if (profileSummaryLabel != null)
+                profileSummaryLabel.text = profile.displayName + " • " + profile.age +
+                    " yaş • " + profile.totalStars + " yıldız • " +
+                    (profile.completedActivityIds == null ? 0 : profile.completedActivityIds.Count) + " etkinlik";
+        }
+
         private void Update()
         {
+            string activeId = PlayerPrefs.GetString("emir-ali-active-profile", "");
+            if (activeId != lastProfileId) RefreshProfileSummary();
             if (activityPanel != null && activityPanel.activeSelf &&
                 (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.Backspace) || Input.GetKeyDown(KeyCode.JoystickButton1)))
                 CloseActivity();
