@@ -30,7 +30,7 @@
       "choices": [
         "Amca",
         "Kuzen",
-        "Anneanne veya babaanne"
+        "Anneanne"
       ],
       "correctChoiceIndex": 2,
       "interactionMode": "multiple-choice"
@@ -61,7 +61,7 @@
       "prompt": "Annemizin annesine ne deriz?",
       "choices": [
         "Kuzen",
-        "Anneanne veya babaanne",
+        "Anneanne",
         "Amca"
       ],
       "correctChoiceIndex": 1,
@@ -92,7 +92,7 @@
       "contentStatus": "playable-quiz",
       "prompt": "Annemizin annesine ne deriz?",
       "choices": [
-        "Anneanne veya babaanne",
+        "Anneanne",
         "Amca",
         "Kuzen"
       ],
@@ -126,7 +126,7 @@
       "choices": [
         "Amca",
         "Kuzen",
-        "Anneanne veya babaanne"
+        "Anneanne"
       ],
       "correctChoiceIndex": 2,
       "interactionMode": "multiple-choice"
@@ -157,7 +157,7 @@
       "prompt": "Annemizin annesine ne deriz?",
       "choices": [
         "Kuzen",
-        "Anneanne veya babaanne",
+        "Anneanne",
         "Amca"
       ],
       "correctChoiceIndex": 1,
