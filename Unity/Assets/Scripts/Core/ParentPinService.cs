@@ -6,15 +6,18 @@ using UnityEngine;
 
 namespace EmirAli.Kesif
 {
-    // PIN material is salted and hashed; the PIN itself is never written to disk.
+    // Salted PBKDF2-SHA256 parent PIN storage. The PIN is never stored in plain text.
     public sealed class ParentPinService
     {
+        private const int Iterations = 100000;
+
         [Serializable]
         private sealed class PinRecord
         {
             public int schemaVersion = 1;
             public string salt;
             public string hash;
+            public int iterations = Iterations;
         }
 
         private string FilePath => Path.Combine(
@@ -28,11 +31,10 @@ namespace EmirAli.Kesif
 
         public bool SetPin(string pin)
         {
-            if (string.IsNullOrEmpty(pin) || pin.Length < 4 || pin.Length > 8)
-                return false;
-            foreach (char c in pin)
-                if (c < '0' || c > '9') return false;
-
+            if (!IsValidPin(pin)) return false;
+            string filePath = FilePath;
+            string temporary = filePath + ".tmp";
+            string backup = filePath + ".bak";
             try
             {
                 byte[] salt = new byte[16];
@@ -42,34 +44,45 @@ namespace EmirAli.Kesif
                     salt = Convert.ToBase64String(salt),
                     hash = Hash(salt, pin)
                 };
-                string filePath = FilePath;
                 string directory = Path.GetDirectoryName(filePath);
                 if (!Directory.Exists(directory)) Directory.CreateDirectory(directory);
-                string temp = filePath + ".tmp";
-                File.WriteAllText(temp, JsonUtility.ToJson(record, true), Encoding.UTF8);
-                if (File.Exists(filePath)) File.Delete(filePath);
-                File.Move(temp, filePath);
+                if (File.Exists(temporary)) File.Delete(temporary);
+                File.WriteAllText(temporary, JsonUtility.ToJson(record, true), Encoding.UTF8);
+
+                if (File.Exists(backup)) File.Delete(backup);
+                if (File.Exists(filePath)) File.Move(filePath, backup);
+                File.Move(temporary, filePath);
+                if (File.Exists(backup)) File.Delete(backup);
                 return true;
             }
             catch (Exception e)
             {
                 Debug.LogError("Parent PIN could not be saved: " + e.Message);
+                try
+                {
+                    if (!File.Exists(filePath) && File.Exists(backup)) File.Move(backup, filePath);
+                    if (File.Exists(temporary)) File.Delete(temporary);
+                }
+                catch { }
                 return false;
             }
         }
 
         public bool Verify(string pin)
         {
+            if (!IsValidPin(pin)) return false;
             try
             {
                 string filePath = FilePath;
                 if (!File.Exists(filePath)) return false;
                 var record = JsonUtility.FromJson<PinRecord>(File.ReadAllText(filePath, Encoding.UTF8));
                 if (record == null || record.schemaVersion != 1 ||
-                    string.IsNullOrEmpty(record.salt) || string.IsNullOrEmpty(record.hash))
+                    string.IsNullOrEmpty(record.salt) || string.IsNullOrEmpty(record.hash) ||
+                    record.iterations < 50000 || record.iterations > 500000)
                     return false;
+
                 byte[] salt = Convert.FromBase64String(record.salt);
-                byte[] actual = Convert.FromBase64String(Hash(salt, pin ?? ""));
+                byte[] actual = Convert.FromBase64String(Hash(salt, pin, record.iterations));
                 byte[] expected = Convert.FromBase64String(record.hash);
                 if (actual.Length != expected.Length) return false;
                 int diff = 0;
@@ -83,9 +96,17 @@ namespace EmirAli.Kesif
             }
         }
 
-        private static string Hash(byte[] salt, string pin)
+        private static bool IsValidPin(string pin)
         {
-            using (var derive = new Rfc2898DeriveBytes(pin ?? "", salt, 12000))
+            if (string.IsNullOrEmpty(pin) || pin.Length < 4 || pin.Length > 8) return false;
+            foreach (char c in pin) if (c < '0' || c > '9') return false;
+            return true;
+        }
+
+        private static string Hash(byte[] salt, string pin, int iterations = Iterations)
+        {
+            using (var derive = new Rfc2898DeriveBytes(
+                pin ?? "", salt, iterations, HashAlgorithmName.SHA256))
                 return Convert.ToBase64String(derive.GetBytes(32));
         }
     }
