@@ -1,19 +1,28 @@
 # Çevrimdışı öncelikli mimari
 
-## Uygulama ilkesi
-Açılış, profil seçimi, harita, etkinlik oynatma, ses, ödül ve raporlama için ağ isteği yapılmaz. Ağ bağlantısı yokluğu hata değildir.
+## Çalışma ilkesi
+
+Uygulama açılışı, ada seçimi, 20 örnek mini oyun, ebeveyn paneli, çocuk profilleri ve ilerleme için ağ bağlantısı istemez. 20 modülün 1.000 metin taslağı APK içindeki Resources kataloglarına derleme sırasında kopyalanır.
 
 ## Yerel veri
-Başlangıç iskeleti JSON tabanlı yerel kayıt kullanır. Üretim sürümünde SQLite katmanına geçiş ve sürümlü migration uygulanmalıdır. Profil ve ilerleme profiller arasında ayrılmalıdır. Yazma işlemleri atomik olmalı; önce geçici dosyaya yazılıp doğrulandıktan sonra ana kayıtla değiştirilmelidir.
 
-## Varlıklar
-Zorunlu ses, metin, model, animasyon ve görseller uygulama paketinde yer alır. Uygulama ilk açılışta zorunlu varlık indirmez. İsteğe bağlı güncellemeler imzalı manifest ve sürüm kontrolü kullanır; indirme tamamlanmadan etkin içerik değiştirilmez.
+- Çocuk profili indeksi: `Application.persistentDataPath/profiles/index.json`.
+- Etkinlik ilerlemesi: profile özel JSON dosyası.
+- Yazma: geçici dosyaya yazma, önceki dosyayı yedekleme, geri yükleme.
+- Aktif profil kimliği PlayerPrefs'te tutulur.
+- En fazla 8 profil desteklenir; 3–7 yaş aralığı kontrol edilir.
+- Yıldızlar aynı etkinlik için ikinci kez artırılmaz.
+
+Bu sürümde SQLite yerine sürümlü JSON kayıt sistemi kullanılır. Üretim öncesi veri göçü ve daha kapsamlı bozulma testleri gerekir.
 
 ## Ses
-Önceden kaydedilmiş Türkçe/İngilizce sesler birincil çevrimdışı kaynaktır. Android yerel TTS ikincil seçenektir; cihazda uygun dil paketi yoksa kayıtlı ses veya ekrandaki metin yönergesi kullanılır.
 
-## Veri koruma
-Mikrofon kapalı başlar. Ses kaydı varsayılan olarak tutulmaz. Bulut senkronizasyonu ancak ebeveyn izniyle yapılır. Çocuk modunda serbest web erişimi bulunmaz.
+Android cihazda kurulu sistem TextToSpeech motoru üzerinden Türkçe seslendirme denenir. Türkçe ses paketi yoksa yönerge metni görünür kalır. Profesyonel, önceden kaydedilmiş ses varlıkları henüz pakete eklenmemiştir.
 
-## Kurtarma
-Otomatik kayıt, kayıt dosyası bütünlük kontrolü, önceki sağlam kayda geri dönüş ve uygulama güncellemesinden sonra veri migration testleri yapılmalıdır.
+## Ebeveyn güvenliği
+
+PIN düz metin saklanmaz; rastgele salt ile hash saklanır. PIN 4–8 rakamdır. Beş hatalı denemeden sonra oturum içinde 30 saniye bekleme uygulanır. PIN kurtarma/değiştirme ve gelişmiş ebeveyn raporları sonraki sürüm gereksinimidir.
+
+## İçerik
+
+20 modüldeki 1.000 metin taslağı çevrimdışı katalogda bulunur. Cevap anahtarı ve varlık bağları olmayan taslaklar oynanabilir etkinlik olarak gösterilmez. İlk oynanabilir kapsam 20 el yazımı mini oyundur.
