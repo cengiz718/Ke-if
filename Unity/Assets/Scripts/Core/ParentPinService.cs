@@ -77,17 +77,24 @@ namespace EmirAli.Kesif
                 if (!File.Exists(filePath)) return false;
                 var record = JsonUtility.FromJson<PinRecord>(File.ReadAllText(filePath, Encoding.UTF8));
                 if (record == null || record.schemaVersion != 1 ||
-                    string.IsNullOrEmpty(record.salt) || string.IsNullOrEmpty(record.hash) ||
-                    record.iterations < 50000 || record.iterations > 500000)
+                    string.IsNullOrEmpty(record.salt) || string.IsNullOrEmpty(record.hash))
                     return false;
 
                 byte[] salt = Convert.FromBase64String(record.salt);
-                byte[] actual = Convert.FromBase64String(Hash(salt, pin, record.iterations));
+                // Older prototype PIN records used PBKDF2-HMAC-SHA1 with 12,000 iterations.
+                bool legacy = record.iterations == 0;
+                if (!legacy && (record.iterations < 50000 || record.iterations > 500000))
+                    return false;
+                byte[] actual = Convert.FromBase64String(legacy
+                    ? HashLegacy(salt, pin)
+                    : Hash(salt, pin, record.iterations));
                 byte[] expected = Convert.FromBase64String(record.hash);
                 if (actual.Length != expected.Length) return false;
                 int diff = 0;
                 for (int i = 0; i < actual.Length; i++) diff |= actual[i] ^ expected[i];
-                return diff == 0;
+                bool valid = diff == 0;
+                if (valid && legacy) SetPin(pin); // Upgrade legacy records after successful authentication.
+                return valid;
             }
             catch (Exception e)
             {
@@ -101,6 +108,12 @@ namespace EmirAli.Kesif
             if (string.IsNullOrEmpty(pin) || pin.Length < 4 || pin.Length > 8) return false;
             foreach (char c in pin) if (c < '0' || c > '9') return false;
             return true;
+        }
+
+        private static string HashLegacy(byte[] salt, string pin)
+        {
+            using (var derive = new Rfc2898DeriveBytes(pin ?? "", salt, 12000))
+                return Convert.ToBase64String(derive.GetBytes(32));
         }
 
         private static string Hash(byte[] salt, string pin, int iterations = Iterations)
