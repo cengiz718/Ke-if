@@ -2,6 +2,7 @@ using System;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.EventSystems;
+using System.Collections;
 
 namespace EmirAli.Kesif
 {
@@ -15,6 +16,9 @@ namespace EmirAli.Kesif
         [SerializeField] private string[] choices = { "A", "B", "C" };
         [SerializeField] private int correctChoiceIndex;
         [SerializeField] private int rewardStars = 1;
+        [SerializeField] private string gameType = "multiple-choice";
+        [SerializeField] private float memoryPreviewSeconds = 3f;
+        private bool memoryCovered;
 
         [Header("UI")]
         [SerializeField] private Text titleLabel;
@@ -57,6 +61,7 @@ namespace EmirAli.Kesif
         {
             if (data == null || !data.IsPlayableOffline()) return;
             activityId = data.id;
+            gameType = string.IsNullOrWhiteSpace(data.gameType) ? "multiple-choice" : data.gameType;
             activityTitle = data.title;
             instruction = data.prompt;
             hint = data.hint;
@@ -64,6 +69,7 @@ namespace EmirAli.Kesif
             correctChoiceIndex = data.correctChoiceIndex;
             rewardStars = Mathf.Clamp(data.difficulty, 1, 3);
             completed = false;
+            memoryCovered = false;
             Render();
         }
 
@@ -71,6 +77,7 @@ namespace EmirAli.Kesif
         {
             if (data == null) return;
             activityId = data.id;
+            gameType = "multiple-choice";
             activityTitle = data.title;
             instruction = data.instruction;
             hint = data.hint;
@@ -78,6 +85,7 @@ namespace EmirAli.Kesif
             correctChoiceIndex = Mathf.Clamp(data.correctIndex, 0, Mathf.Max(0, choices.Length - 1));
             rewardStars = Mathf.Clamp(data.stars, 1, 3);
             completed = false;
+            memoryCovered = false;
             Render();
         }
 
@@ -88,6 +96,7 @@ namespace EmirAli.Kesif
             Render();
             FocusFirstChoice();
             ReplayInstruction();
+            if (gameType == "memory") StartCoroutine(MemoryPreview());
         }
 
         private void FocusFirstChoice()
@@ -115,10 +124,47 @@ namespace EmirAli.Kesif
                     choiceLabels[i].text = i < choices.Length ? choices[i] : "";
                 if (choiceButtons[i] == null) continue;
                 choiceButtons[i].onClick.RemoveAllListeners();
-                choiceButtons[i].interactable = i < choices.Length;
+                choiceButtons[i].interactable = i < choices.Length && gameType != "memory";
                 choiceButtons[i].onClick.AddListener(() => Choose(index));
             }
             if (nextButton != null) nextButton.interactable = false;
+        }
+
+
+        private IEnumerator MemoryPreview()
+        {
+            memoryCovered = false;
+            if (feedbackLabel != null)
+                feedbackLabel.text = "Kartlara dikkatlice bak! Birazdan üzerleri kapanacak.";
+            if (narrator != null) narrator.Speak("Kartlara dikkatlice bak. Yerlerini aklında tut.");
+            if (choiceButtons != null)
+                foreach (Button button in choiceButtons)
+                    if (button != null) button.interactable = false;
+
+            yield return new WaitForSeconds(Mathf.Clamp(memoryPreviewSeconds, 1.5f, 8f));
+
+            if (completed) yield break;
+            memoryCovered = true;
+            if (choiceLabels != null)
+                for (int i = 0; i < choiceLabels.Length; i++)
+                    if (choiceLabels[i] != null && choiceButtons != null &&
+                        i < choiceButtons.Length && choiceButtons[i] != null &&
+                        i < choices.Length)
+                        choiceLabels[i].text = "❔";
+            if (choiceButtons != null)
+                for (int i = 0; i < choiceButtons.Length; i++)
+                    if (choiceButtons[i] != null)
+                        choiceButtons[i].interactable = i < choices.Length;
+            if (feedbackLabel != null) feedbackLabel.text = "Şimdi hatırladığın doğru kartı seç!";
+            FocusFirstChoice();
+        }
+
+        private void RevealMemoryCards()
+        {
+            if (gameType != "memory" || !memoryCovered || choiceLabels == null) return;
+            for (int i = 0; i < choiceLabels.Length && i < choices.Length; i++)
+                if (choiceLabels[i] != null) choiceLabels[i].text = choices[i];
+            memoryCovered = false;
         }
 
         public void ReplayInstruction()
@@ -146,6 +192,7 @@ namespace EmirAli.Kesif
             if (completed || index < 0 || choices == null || index >= choices.Length) return;
             if (index == correctChoiceIndex)
             {
+                RevealMemoryCards();
                 completed = true;
                 if (activeProfile == null) activeProfile = profileService.GetActiveOrCreate();
                 bool alreadyCompleted = activeProfile.completedActivityIds != null &&
@@ -171,6 +218,7 @@ namespace EmirAli.Kesif
             }
             else
             {
+                if (gameType == "memory") RevealMemoryCards();
                 if (feedbackLabel != null) feedbackLabel.text = "Güzel deneme. İpucunu kullanıp tekrar deneyebilirsin.";
                 if (narrator != null) narrator.Speak("Güzel deneme. Tekrar deneyebilirsin.");
             }
