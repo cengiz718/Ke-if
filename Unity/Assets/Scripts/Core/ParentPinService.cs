@@ -14,7 +14,7 @@ namespace EmirAli.Kesif
         [Serializable]
         private sealed class PinRecord
         {
-            public int schemaVersion = 1;
+            public int schemaVersion = 2;
             public string salt;
             public string hash;
             public int iterations = Iterations;
@@ -76,13 +76,13 @@ namespace EmirAli.Kesif
                 string filePath = FilePath;
                 if (!File.Exists(filePath)) return false;
                 var record = JsonUtility.FromJson<PinRecord>(File.ReadAllText(filePath, Encoding.UTF8));
-                if (record == null || record.schemaVersion != 1 ||
+                if (record == null || (record.schemaVersion != 1 && record.schemaVersion != 2) ||
                     string.IsNullOrEmpty(record.salt) || string.IsNullOrEmpty(record.hash))
                     return false;
 
                 byte[] salt = Convert.FromBase64String(record.salt);
-                // Older prototype PIN records used PBKDF2-HMAC-SHA1 with 12,000 iterations.
-                bool legacy = record.iterations == 0;
+                // Version 1 used PBKDF2-HMAC-SHA1 with 12,000 iterations.
+                bool legacy = record.schemaVersion == 1;
                 if (!legacy && (record.iterations < 50000 || record.iterations > 500000))
                     return false;
                 byte[] actual = Convert.FromBase64String(legacy
