@@ -16,7 +16,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Parmaklarımızla yaptığımız hareketi düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -25,7 +25,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Küçük boncuğu dikkatle tutmak hangi beceriyi çalıştırır?",
+      "choices": [
+        "Koşma",
+        "Şarkı söyleme",
+        "Parmak kontrolü"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-01-sort",
@@ -40,7 +48,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Parmaklarımızla yaptığımız hareketi düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -49,7 +57,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Küçük boncuğu dikkatle tutmak hangi beceriyi çalıştırır?",
+      "choices": [
+        "Şarkı söyleme",
+        "Parmak kontrolü",
+        "Koşma"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-01-memory",
@@ -64,7 +80,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Parmaklarımızla yaptığımız hareketi düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -73,7 +89,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Küçük boncuğu dikkatle tutmak hangi beceriyi çalıştırır?",
+      "choices": [
+        "Parmak kontrolü",
+        "Koşma",
+        "Şarkı söyleme"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-01-puzzle",
@@ -88,7 +112,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Parmaklarımızla yaptığımız hareketi düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -97,7 +121,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Küçük boncuğu dikkatle tutmak hangi beceriyi çalıştırır?",
+      "choices": [
+        "Koşma",
+        "Şarkı söyleme",
+        "Parmak kontrolü"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-01-story",
@@ -112,7 +144,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Parmaklarımızla yaptığımız hareketi düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -121,7 +153,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Küçük boncuğu dikkatle tutmak hangi beceriyi çalıştırır?",
+      "choices": [
+        "Şarkı söyleme",
+        "Parmak kontrolü",
+        "Koşma"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-02-match",
@@ -136,7 +176,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kalemi yolda tutmayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -145,7 +185,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kalemi bir çizgi üzerinde ilerletmek neyi geliştirir?",
+      "choices": [
+        "Tat alma",
+        "Çizgi takibi",
+        "Uyku düzeni"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-02-sort",
@@ -160,7 +208,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kalemi yolda tutmayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -169,7 +217,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kalemi bir çizgi üzerinde ilerletmek neyi geliştirir?",
+      "choices": [
+        "Çizgi takibi",
+        "Uyku düzeni",
+        "Tat alma"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-02-memory",
@@ -184,7 +240,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kalemi yolda tutmayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -193,7 +249,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kalemi bir çizgi üzerinde ilerletmek neyi geliştirir?",
+      "choices": [
+        "Uyku düzeni",
+        "Tat alma",
+        "Çizgi takibi"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-02-puzzle",
@@ -208,7 +272,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kalemi yolda tutmayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -217,7 +281,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kalemi bir çizgi üzerinde ilerletmek neyi geliştirir?",
+      "choices": [
+        "Tat alma",
+        "Çizgi takibi",
+        "Uyku düzeni"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-02-story",
@@ -232,7 +304,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kalemi yolda tutmayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -241,7 +313,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kalemi bir çizgi üzerinde ilerletmek neyi geliştirir?",
+      "choices": [
+        "Çizgi takibi",
+        "Uyku düzeni",
+        "Tat alma"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-03-match",
@@ -256,7 +336,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Noktaların birleşmesini düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -265,7 +345,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Noktaları sırayla birleştirince ne oluşabilir?",
+      "choices": [
+        "Bir şekil",
+        "Bir ses",
+        "Bir koku"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-03-sort",
@@ -280,7 +368,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Noktaların birleşmesini düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -289,7 +377,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Noktaları sırayla birleştirince ne oluşabilir?",
+      "choices": [
+        "Bir ses",
+        "Bir koku",
+        "Bir şekil"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-03-memory",
@@ -304,7 +400,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Noktaların birleşmesini düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -313,7 +409,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Noktaları sırayla birleştirince ne oluşabilir?",
+      "choices": [
+        "Bir koku",
+        "Bir şekil",
+        "Bir ses"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-03-puzzle",
@@ -328,7 +432,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Noktaların birleşmesini düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -337,7 +441,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Noktaları sırayla birleştirince ne oluşabilir?",
+      "choices": [
+        "Bir şekil",
+        "Bir ses",
+        "Bir koku"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-03-story",
@@ -352,7 +464,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Noktaların birleşmesini düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -361,7 +473,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Noktaları sırayla birleştirince ne oluşabilir?",
+      "choices": [
+        "Bir ses",
+        "Bir koku",
+        "Bir şekil"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-04-match",
@@ -376,7 +496,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Parmağınla taşıyıp bırak.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -385,7 +505,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Ekrandaki şekli doğru yere taşımak hangi harekettir?",
+      "choices": [
+        "Zıplama",
+        "Dinlenme",
+        "Sürükle ve bırak"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-04-sort",
@@ -400,7 +528,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Parmağınla taşıyıp bırak.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -409,7 +537,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Ekrandaki şekli doğru yere taşımak hangi harekettir?",
+      "choices": [
+        "Dinlenme",
+        "Sürükle ve bırak",
+        "Zıplama"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-04-memory",
@@ -424,7 +560,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Parmağınla taşıyıp bırak.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -433,7 +569,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Ekrandaki şekli doğru yere taşımak hangi harekettir?",
+      "choices": [
+        "Sürükle ve bırak",
+        "Zıplama",
+        "Dinlenme"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-04-puzzle",
@@ -448,7 +592,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Parmağınla taşıyıp bırak.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -457,7 +601,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Ekrandaki şekli doğru yere taşımak hangi harekettir?",
+      "choices": [
+        "Zıplama",
+        "Dinlenme",
+        "Sürükle ve bırak"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-04-story",
@@ -472,7 +624,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Parmağınla taşıyıp bırak.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -481,7 +633,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Ekrandaki şekli doğru yere taşımak hangi harekettir?",
+      "choices": [
+        "Dinlenme",
+        "Sürükle ve bırak",
+        "Zıplama"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-05-match",
@@ -496,7 +656,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Vücudunu dengede tutmayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -505,7 +665,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Tek ayak üzerinde kısa süre durmak neyi geliştirir?",
+      "choices": [
+        "Okuma",
+        "Denge",
+        "Tat alma"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-05-sort",
@@ -520,7 +688,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Vücudunu dengede tutmayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -529,7 +697,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Tek ayak üzerinde kısa süre durmak neyi geliştirir?",
+      "choices": [
+        "Denge",
+        "Tat alma",
+        "Okuma"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-05-memory",
@@ -544,7 +720,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Vücudunu dengede tutmayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -553,7 +729,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Tek ayak üzerinde kısa süre durmak neyi geliştirir?",
+      "choices": [
+        "Tat alma",
+        "Okuma",
+        "Denge"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-05-puzzle",
@@ -568,7 +752,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Vücudunu dengede tutmayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -577,7 +761,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Tek ayak üzerinde kısa süre durmak neyi geliştirir?",
+      "choices": [
+        "Okuma",
+        "Denge",
+        "Tat alma"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-05-story",
@@ -592,7 +784,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Vücudunu dengede tutmayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -601,7 +793,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Tek ayak üzerinde kısa süre durmak neyi geliştirir?",
+      "choices": [
+        "Denge",
+        "Tat alma",
+        "Okuma"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-06-match",
@@ -616,7 +816,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Göz ve elin birlikte çalışmasını düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -625,7 +825,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Topu sepete atarken hangi beceri kullanılır?",
+      "choices": [
+        "El-göz koordinasyonu",
+        "Koku alma",
+        "Uyuma"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-06-sort",
@@ -640,7 +848,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Göz ve elin birlikte çalışmasını düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -649,7 +857,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Topu sepete atarken hangi beceri kullanılır?",
+      "choices": [
+        "Koku alma",
+        "Uyuma",
+        "El-göz koordinasyonu"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-06-memory",
@@ -664,7 +880,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Göz ve elin birlikte çalışmasını düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -673,7 +889,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Topu sepete atarken hangi beceri kullanılır?",
+      "choices": [
+        "Uyuma",
+        "El-göz koordinasyonu",
+        "Koku alma"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-06-puzzle",
@@ -688,7 +912,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Göz ve elin birlikte çalışmasını düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -697,7 +921,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Topu sepete atarken hangi beceri kullanılır?",
+      "choices": [
+        "El-göz koordinasyonu",
+        "Koku alma",
+        "Uyuma"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-06-story",
@@ -712,7 +944,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Göz ve elin birlikte çalışmasını düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -721,7 +953,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Topu sepete atarken hangi beceri kullanılır?",
+      "choices": [
+        "Koku alma",
+        "Uyuma",
+        "El-göz koordinasyonu"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-07-match",
@@ -736,7 +976,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kenarı takip et.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -745,7 +985,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Bir şeklin üzerinden kalemle geçmek ne yapmaktır?",
+      "choices": [
+        "Şekli yemek",
+        "Şekli dinlemek",
+        "Şekli izlemek"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-07-sort",
@@ -760,7 +1008,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kenarı takip et.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -769,7 +1017,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Bir şeklin üzerinden kalemle geçmek ne yapmaktır?",
+      "choices": [
+        "Şekli dinlemek",
+        "Şekli izlemek",
+        "Şekli yemek"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-07-memory",
@@ -784,7 +1040,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kenarı takip et.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -793,7 +1049,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Bir şeklin üzerinden kalemle geçmek ne yapmaktır?",
+      "choices": [
+        "Şekli izlemek",
+        "Şekli yemek",
+        "Şekli dinlemek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-07-puzzle",
@@ -808,7 +1072,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kenarı takip et.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -817,7 +1081,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Bir şeklin üzerinden kalemle geçmek ne yapmaktır?",
+      "choices": [
+        "Şekli yemek",
+        "Şekli dinlemek",
+        "Şekli izlemek"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-07-story",
@@ -832,7 +1104,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kenarı takip et.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -841,7 +1113,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Bir şeklin üzerinden kalemle geçmek ne yapmaktır?",
+      "choices": [
+        "Şekli dinlemek",
+        "Şekli izlemek",
+        "Şekli yemek"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-08-match",
@@ -856,7 +1136,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Parçayı dikkatle yerleştir.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -865,7 +1145,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Küçük bir parçayı uygun deliğe yerleştirmek ne gerektirir?",
+      "choices": [
+        "Hızlı koşma",
+        "Dikkat ve hassas hareket",
+        "Yüksek ses"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-08-sort",
@@ -880,7 +1168,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Parçayı dikkatle yerleştir.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -889,7 +1177,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Küçük bir parçayı uygun deliğe yerleştirmek ne gerektirir?",
+      "choices": [
+        "Dikkat ve hassas hareket",
+        "Yüksek ses",
+        "Hızlı koşma"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-08-memory",
@@ -904,7 +1200,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Parçayı dikkatle yerleştir.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -913,7 +1209,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Küçük bir parçayı uygun deliğe yerleştirmek ne gerektirir?",
+      "choices": [
+        "Yüksek ses",
+        "Hızlı koşma",
+        "Dikkat ve hassas hareket"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-08-puzzle",
@@ -928,7 +1232,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Parçayı dikkatle yerleştir.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -937,7 +1241,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Küçük bir parçayı uygun deliğe yerleştirmek ne gerektirir?",
+      "choices": [
+        "Hızlı koşma",
+        "Dikkat ve hassas hareket",
+        "Yüksek ses"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-08-story",
@@ -952,7 +1264,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Parçayı dikkatle yerleştir.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -961,7 +1273,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Küçük bir parçayı uygun deliğe yerleştirmek ne gerektirir?",
+      "choices": [
+        "Dikkat ve hassas hareket",
+        "Yüksek ses",
+        "Hızlı koşma"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-09-match",
@@ -976,7 +1296,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yön işaretlerine bak.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -985,7 +1305,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Sağ ve sol yönlerini öğrenirken ne yaparız?",
+      "choices": [
+        "Yönleri takip ederiz",
+        "Renkleri koklarız",
+        "Sayıları dinleriz"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-09-sort",
@@ -1000,7 +1328,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yön işaretlerine bak.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1009,7 +1337,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Sağ ve sol yönlerini öğrenirken ne yaparız?",
+      "choices": [
+        "Renkleri koklarız",
+        "Sayıları dinleriz",
+        "Yönleri takip ederiz"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-09-memory",
@@ -1024,7 +1360,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yön işaretlerine bak.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1033,7 +1369,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Sağ ve sol yönlerini öğrenirken ne yaparız?",
+      "choices": [
+        "Sayıları dinleriz",
+        "Yönleri takip ederiz",
+        "Renkleri koklarız"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-09-puzzle",
@@ -1048,7 +1392,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yön işaretlerine bak.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1057,7 +1401,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Sağ ve sol yönlerini öğrenirken ne yaparız?",
+      "choices": [
+        "Yönleri takip ederiz",
+        "Renkleri koklarız",
+        "Sayıları dinleriz"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-09-story",
@@ -1072,7 +1424,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yön işaretlerine bak.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1081,7 +1433,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Sağ ve sol yönlerini öğrenirken ne yaparız?",
+      "choices": [
+        "Renkleri koklarız",
+        "Sayıları dinleriz",
+        "Yönleri takip ederiz"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-10-match",
@@ -1096,7 +1456,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Müzik temposunu izle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1105,7 +1465,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Müzik eşliğinde düzenli hareket etmek neyi çalıştırır?",
+      "choices": [
+        "Tat alma",
+        "Yazı yazma",
+        "Ritmik hareket"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-10-sort",
@@ -1120,7 +1488,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Müzik temposunu izle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1129,7 +1497,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Müzik eşliğinde düzenli hareket etmek neyi çalıştırır?",
+      "choices": [
+        "Yazı yazma",
+        "Ritmik hareket",
+        "Tat alma"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-10-memory",
@@ -1144,7 +1520,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Müzik temposunu izle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1153,7 +1529,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Müzik eşliğinde düzenli hareket etmek neyi çalıştırır?",
+      "choices": [
+        "Ritmik hareket",
+        "Tat alma",
+        "Yazı yazma"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-10-puzzle",
@@ -1168,7 +1552,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Müzik temposunu izle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1177,7 +1561,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Müzik eşliğinde düzenli hareket etmek neyi çalıştırır?",
+      "choices": [
+        "Tat alma",
+        "Yazı yazma",
+        "Ritmik hareket"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "motor-skills-10-story",
@@ -1192,7 +1584,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Müzik temposunu izle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1201,7 +1593,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Müzik eşliğinde düzenli hareket etmek neyi çalıştırır?",
+      "choices": [
+        "Yazı yazma",
+        "Ritmik hareket",
+        "Tat alma"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     }
   ]
 }
