@@ -236,8 +236,8 @@ namespace EmirAli.Kesif.Editor
             SetRect(parentContentRect, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
                 new Vector2(0f, -30f), new Vector2(730f, 360f));
             var profileList = CreateText(parentContent.transform, "Profile List",
-                "ÇOCUK PROFİLLERİ", 22, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f),
-                new Vector2(0f, -62f), new Vector2(680f, 125f));
+                "ÇOCUK PROFİLLERİ", 18, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f),
+                new Vector2(0f, -80f), new Vector2(680f, 170f));
             profileList.color = new Color(0.08f, 0.16f, 0.22f);
             var childNameInput = CreateInputField(parentContent.transform);
             childNameInput.contentType = InputField.ContentType.Standard;
