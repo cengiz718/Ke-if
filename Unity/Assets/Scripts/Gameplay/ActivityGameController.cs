@@ -86,7 +86,19 @@ namespace EmirAli.Kesif
             completed = false;
             activeProfile = profileService.GetActiveOrCreate();
             Render();
+            FocusFirstChoice();
             ReplayInstruction();
+        }
+
+        private void FocusFirstChoice()
+        {
+            if (choiceButtons == null) return;
+            foreach (Button button in choiceButtons)
+            {
+                if (button == null || !button.interactable) continue;
+                EventSystem.current?.SetSelectedGameObject(button.gameObject);
+                return;
+            }
         }
 
         private void Render()
