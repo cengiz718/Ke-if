@@ -51,6 +51,7 @@ namespace EmirAli.Kesif
             if (statusLabel != null)
                 statusLabel.text = moduleCount + " eğitim dünyası ve " + playableCount +
                     " çevrimdışı mini etkinlik hazır. Haydi keşfedelim!";
+            if (narrator != null) narrator.Speak("Merhaba kaşif! Emir Ali ile keşif dünyasına hoş geldin.");
         }
 
         private void OnDestroy()
