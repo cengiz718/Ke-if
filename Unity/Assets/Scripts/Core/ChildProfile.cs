@@ -16,6 +16,7 @@ namespace EmirAli.Kesif
         public void RecordCompletion(string activityId, int stars)
         {
             if (string.IsNullOrWhiteSpace(activityId)) return;
+            if (completedActivityIds == null) completedActivityIds = new List<string>();
             // Award stars only once per activity, even if the child replays it.
             if (completedActivityIds.Contains(activityId))
             {
