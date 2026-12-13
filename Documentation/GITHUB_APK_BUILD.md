@@ -27,6 +27,7 @@ Secret içerikleri herkese açık dosyaya veya sohbete yazılmamalıdır. Bu dep
 ## Sınırlamalar
 - Önceki başarısız APK denemesi, eski sahne oluşturucu kodundaki EventSystem odağı hatasından kaynaklanıyordu; güncel ana dalda başlangıç odağı EventSystem bileşenine güvenli şekilde atanır.
 - Başarılı derleme yalnızca APK'nın üretildiğini doğrular.
+- Android'in mevcut uygulamanın üzerine kurulum yapabilmesi için yeni APK'nın imza sertifikası önceki APK ile aynı olmalıdır. Kalıcı Android keystore secret'ları eklenmeden sürümler arası imza sürekliliği garanti edilmez; imza uyuşmazlığında eski uygulamayı kaldırmak gerekir. Ticari dağıtım öncesi kalıcı keystore yapılandırılmalıdır.
 - İlk APK gerçek Android telefon/tablet/TV cihazlarında açılış, yönlendirme, ses, çevrimdışı çalışma ve kumanda testlerinden geçirilmelidir.
 - Emir Ali avatarı şu anda prosedürel geometridir; profesyonel model/rig/animasyon değildir.
 - 1.000 kayıt ortak çoktan seçmeli motorla oynatılır. Katalogdaki tüm oyun türleri için ayrı mekanikler henüz tamamlanmamıştır.
