@@ -105,11 +105,16 @@ namespace EmirAli.Kesif
             {
                 completed = true;
                 if (activeProfile == null) activeProfile = profileService.GetActiveOrCreate();
+                bool alreadyCompleted = activeProfile.completedActivityIds != null &&
+                    activeProfile.completedActivityIds.Contains(activityId);
                 activeProfile.RecordCompletion(activityId, rewardStars);
                 if (!profileService.Save(activeProfile))
                     Debug.LogWarning("İlerleme kaydedilemedi; etkinlik tamamlandı ancak yerel kayıt başarısız.");
-                if (feedbackLabel != null) feedbackLabel.text = "Harika! Doğru cevabı buldun. Bir yıldız kazandın!";
-                if (narrator != null) narrator.Speak("Harika! Doğru cevabı buldun.");
+                string successMessage = alreadyCompleted
+                    ? "Harika tekrar! Bu etkinliği daha önce tamamlamıştın."
+                    : "Harika! Doğru cevabı buldun. Bir yıldız kazandın!";
+                if (feedbackLabel != null) feedbackLabel.text = successMessage;
+                if (narrator != null) narrator.Speak(successMessage);
                 if (audioSource != null && positiveFeedback != null)
                     audioSource.PlayOneShot(positiveFeedback);
                 if (choiceButtons != null)
