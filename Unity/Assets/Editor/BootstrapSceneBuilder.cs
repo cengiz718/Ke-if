@@ -224,7 +224,7 @@ namespace EmirAli.Kesif.Editor
                 new Vector2(0.5f, 1f), new Vector2(0.5f, 1f), new Vector2(0f, -70f), new Vector2(700f, 70f));
             parentTitle.color = new Color(0.08f, 0.16f, 0.22f);
             var parentStatus = CreateText(parentPanel.transform, "Parent Status", "İlk kullanımda PIN oluştur.", 23,
-                new Vector2(0.5f, 0.08f), new Vector2(0.5f, 0.08f), Vector2.zero, new Vector2(700f, 55f));
+                new Vector2(0.5f, 0.04f), new Vector2(0.5f, 0.04f), Vector2.zero, new Vector2(700f, 42f));
             parentStatus.color = new Color(0.08f, 0.16f, 0.22f);
             var pinInput = CreateInputField(parentPanel.transform);
             SetRect(pinInput.GetComponent<RectTransform>(),
@@ -270,8 +270,8 @@ namespace EmirAli.Kesif.Editor
                 Vector2.zero, new Vector2(340f, 70f));
             var parentClose = CreateButton(parentPanel.transform, "Parent Close", "KAPAT", 21);
             SetRect(parentClose.GetComponent<RectTransform>(),
-                new Vector2(0.72f, 0.15f), new Vector2(0.72f, 0.15f),
-                Vector2.zero, new Vector2(220f, 70f));
+                new Vector2(1f, 1f), new Vector2(1f, 1f),
+                new Vector2(-105f, -48f), new Vector2(190f, 62f));
 
             var parentController = parentPanel.AddComponent<ParentAreaController>();
             var parentSerialized = new SerializedObject(parentController);
