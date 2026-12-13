@@ -13,7 +13,13 @@
     "gameType",
     "difficulty",
     "offline",
-    "estimatedSeconds"
+    "estimatedSeconds",
+    "prompt",
+    "choices",
+    "correctChoiceIndex",
+    "hint",
+    "interactionMode",
+    "contentStatus"
   ],
   "properties": {
     "id": {
@@ -130,10 +136,7 @@
       "const": "multiple-choice"
     },
     "contentStatus": {
-      "enum": [
-        "playable-quiz",
-        "text-draft"
-      ]
+      "const": "playable-quiz"
     }
   },
   "additionalProperties": false
