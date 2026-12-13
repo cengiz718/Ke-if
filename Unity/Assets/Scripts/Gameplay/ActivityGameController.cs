@@ -62,7 +62,7 @@ namespace EmirAli.Kesif
             hint = data.hint;
             choices = (string[])data.choices.Clone();
             correctChoiceIndex = data.correctChoiceIndex;
-            rewardStars = 1;
+            rewardStars = Mathf.Clamp(data.difficulty, 1, 3);
             completed = false;
             Render();
         }
@@ -156,7 +156,7 @@ namespace EmirAli.Kesif
                     ? "Doğru cevap! Ancak ilerleme kaydedilemedi. Bir yetişkine haber ver."
                     : alreadyCompleted
                         ? "Harika tekrar! Bu etkinliği daha önce tamamlamıştın."
-                        : "Harika! Doğru cevabı buldun. Bir yıldız kazandın!";
+                        : "Harika! Doğru cevabı buldun. " + rewardStars + " yıldız kazandın!";
                 if (feedbackLabel != null) feedbackLabel.text = successMessage;
                 if (narrator != null) narrator.Speak(successMessage);
                 if (audioSource != null && positiveFeedback != null) audioSource.PlayOneShot(positiveFeedback);
