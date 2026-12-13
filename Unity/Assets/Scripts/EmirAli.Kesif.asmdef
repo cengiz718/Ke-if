@@ -3,7 +3,8 @@
   "rootNamespace": "EmirAli.Kesif",
   "references": [
     "Unity.TextMeshPro",
-    "UnityEngine.UI"
+    "UnityEngine.UI",
+    "UnityEngine.AndroidJNIModule"
   ],
   "includePlatforms": [],
   "excludePlatforms": [],
