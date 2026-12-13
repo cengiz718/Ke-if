@@ -28,7 +28,7 @@ PlayerSettings:
     Android: 1
   apiCompatibilityLevelPerPlatform:
     Android: 6
-  activeInputHandler: 0
+  activeInputHandler: 1
   graphicsJobs: 0
   colorSpace: 0
   activeColorSpace: 0
