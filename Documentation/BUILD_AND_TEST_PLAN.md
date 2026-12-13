@@ -1,36 +1,30 @@
 # Android derleme ve test planı
 
-## Mevcut kaynak durumu
-
-- Unity 2022.3.62f1 proje yapılandırması ve Android ARM64/IL2CPP ayarları.
-- Otomatik üretilen 20 adalı sahne; örnek etkinlik paneli; ebeveyn PIN paneli.
-- 20 modüle dağıtılmış 1.000 metin taslağı, ayrıca 20 cevap anahtarlı örnek mini oyun.
-- Profil bazlı yerel kayıt ve Android sistem TTS entegrasyonu.
-- Android TV için D-pad gezinmesi ve odak çerçevesi.
+## Kaynak kapsamı
+- Unity 2022.3.62f1, Android ARM64/IL2CPP.
+- Otomatik oluşturulan 20 adalı sahne ve prosedürel Emir Ali avatarı.
+- 20 modülde 1.000 cevap anahtarlı çevrimdışı çoktan seçmeli etkinlik.
+- 200 ayrı konu sorusu; her soru beş etkinlik varyantında kullanılır.
+- Profil bazlı yerel kayıt, ebeveyn PIN'i ve sistem TTS.
 
 ## GitHub Actions APK derlemesi
-
-1. GitHub deposunu aç: Actions → **Build Android APK**.
+1. GitHub deposunda Actions → **Build Android APK**.
 2. **Run workflow** seç.
-3. Unity lisans secret'ları mevcut olmalıdır: `UNITY_LICENSE`, `UNITY_EMAIL`, `UNITY_PASSWORD`.
-4. Derleme öncesinde `AndroidBuildCommand` Content klasörünü Unity Resources'a kopyalar.
-5. Her modül dosyasının 50 kayıt içerdiği, toplam 1.000 benzersiz kayıt bulunduğu, tüm kayıtların çevrimdışı işaretli ve yaş aralığının geçerli olduğu doğrulanır.
-6. Unity sahneyi üretir, Android ARM64 APK oluşturur ve artifact yükler.
+3. Önceden yapılandırılmış Unity secret'ları kullanılmalıdır.
+4. Derleme öncesi 20 modül, 1.000 etkinlik, 200 ayrı soru, üç seçenek ve geçerli cevap anahtarını doğrular.
+5. Unity sahneyi üretir, Android ARM64 APK oluşturur ve artifact yükler.
 
-Kaynak kod commit'leri artık otomatik APK derlemesi başlatmaz; son derleme yalnızca açıkça istendiğinde çalıştırılır.
+Kaynak commit'leri APK derlemesi başlatmaz; son derleme açıkça istenince çalıştırılır.
 
 ## Gerçek cihaz kabul testleri
-
-- Uçak modunda açılış, 20 ada ve 20 örnek mini oyunun çalışması.
-- Doğru/yanlış cevap, ipucu, yönerge tekrarı ve yıldız davranışı.
+- Uçak modunda açılış, 20 ada ve etkinlik kataloğu.
+- Her adada tüm yaşa uygun etkinlikler, doğru/yanlış cevap, ipucu ve sonraki etkinlik.
 - Uygulama kapatılıp açıldığında profil ve ilerlemenin korunması.
-- En fazla 8 çocuk profili oluşturma ve profil değiştirme.
-- Ebeveyn PIN'i oluşturma, doğrulama ve hatalı deneme kilidi.
-- Android cihazında Türkçe sistem TTS varsa sesli yönerge; yoksa ekranda metin.
+- 8'e kadar çocuk profili, profil değiştirme ve PIN.
+- Eski PIN kaydından yeni PIN hash biçimine geçiş.
+- Türkçe sistem TTS varsa sesli yönerge; yoksa ekranda metin.
 - Android TV D-pad, OK, odak görünürlüğü ve Back.
-- Küçük ekran, yatay yön, güvenli alan ve dokunma hedefleri.
-- En az bir telefon, tablet ve Android TV cihazında test.
+- Telefon, tablet ve Android TV'de çözünürlük, performans ve erişilebilirlik.
 
-## Teslim şartı
-
-GitHub Actions'ın başarılı olması yalnızca APK'nın derlendiğini doğrular. Uygulamanın kullanıcı cihazında sorunsuz çalıştığı, gerçek cihaz testleri yapılmadan iddia edilmez.
+## Teslim sınırı
+GitHub Actions'ın başarılı olması yalnızca APK'nın derlendiğini doğrular. Cihaz üzerinde gerçek testler yapılmadan kullanıcı cihazlarında sorunsuz çalıştığı iddia edilmez. Ayrı eşleştirme, hafıza, yapboz, labirent, çizim, ritim ve sürükle-bırak mekanikleri sonraki sürüm geliştirmesidir.
