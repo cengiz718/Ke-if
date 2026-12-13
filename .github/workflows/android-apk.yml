@@ -1,6 +1,9 @@
 name: Build Android APK
 on:
-  # APK build is deliberately manual. Source commits must not trigger builds.
+  # A one-time release marker can trigger the final APK; ordinary source commits do not.
+  push:
+    paths:
+      - 'RELEASE_BUILD_TRIGGER.txt'
   workflow_dispatch:
 concurrency:
   group: emir-ali-android-apk
