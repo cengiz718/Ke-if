@@ -10,7 +10,8 @@
 - 20 eğitim adası: dil, özbakım, hayvanlar, meslekler, renkler/şekiller, matematik, mantık, sanat, müzik, İngilizce, bilim/uzay, sağlık, sosyal-duygusal gelişim, okul hazırlığı, masallar/değerler, trafik, çevre, motor beceriler, aile ve okuma.
 - 1.000 çevrimdışı etkinlik kaydı: her kayıtta soru, üç cevap seçeneği, doğru cevap anahtarı, ipucu ve yaş/zorluk bilgisi.
 - 200 konu sorusu; her konu beş etkinlik varyantıyla sunulur.
-- Ortak çoktan seçmeli oyun motoru; doğru/yanlış geri bildirimi, ipucu, yönerge tekrarı, sonraki etkinlik ve profil bazlı yıldız/ilerleme kaydı.
+- Çoktan seçmeli etkinlik motoru; doğru/yanlış geri bildirimi, ipucu, yönerge tekrarı, sonraki etkinlik ve profil bazlı yıldız/ilerleme kaydı.
+- `memory` etiketli etkinliklerde çevrimdışı yazı-kartı hafıza modu: seçenekler kısa süre gösterilir, kapatılır ve çocuk hatırladığı doğru kartı seçer.
 - Yaş profiline göre zorluk kapısı: kolay etkinlikler daha küçük yaşta, daha zor etkinlikler daha büyük yaşta açılır.
 - En fazla 8 çocuk profili; ebeveyn PIN'i ve yerel profil yönetimi.
 - PIN saklama PBKDF2-SHA256; eski prototip PIN kayıtları başarılı girişte otomatik yükseltilir.
@@ -20,7 +21,7 @@
 
 ## Oyun türleri hakkında doğru kapsam
 
-Şu an 1.000 kaydın tamamı gerçek cevap anahtarlı, çevrimdışı çoktan seçmeli etkinlik olarak oynatılır. Katalogda eşleştirme, hafıza, yapboz, labirent, çizim, ritim ve benzeri 11 tür etiketi bulunur; ancak bu etiketlerin her biri için ayrı sürükle-bırak, çizim tuvali, hafıza kartı veya ritim mekaniği henüz ayrı ayrı geliştirilmiş değildir. Şu an hepsi ortak çoktan seçmeli oyun motorunu kullanır. Bu ayrım uygulama içinde ve dokümantasyonda saklanmaz.
+Katalogdaki 1.000 kayıt ortak soru/cevap veri modelini kullanır. `memory` etiketli kayıtlar artık seçenekleri gösterip kapatan kısa süreli yazı-kartı hatırlama akışını çalıştırır. `matching`, `sorting`, `puzzle`, `maze`, `drawing`, `rhythm` ve diğer etiketlerin ayrı etkileşim mekaniği henüz tamamlanmamıştır; bu etiketler tek başına gerçek sürükle-bırak, çizim tuvali, yapboz veya ritim oyunu anlamına gelmez. Bu kapsam farkı açıkça belgelenir.
 
 ## Depo yapısı
 
