@@ -77,6 +77,9 @@ namespace EmirAli.Kesif.Editor
                 throw new InvalidOperationException("Expected 20 activity modules; found " + files.Length);
 
             var ids = new HashSet<string>();
+            var topicCounts = new Dictionary<string, int>();
+            var topicPrompts = new Dictionary<string, string>();
+            var distinctPrompts = new HashSet<string>();
             var supportedGameTypes = new HashSet<string>(new[] {
                 "matching", "puzzle", "memory", "maze", "drag-drop", "drawing",
                 "rhythm", "story-choice", "sorting", "find-difference", "simulation"
@@ -115,6 +118,19 @@ namespace EmirAli.Kesif.Editor
                         string.IsNullOrWhiteSpace(activity.hint) ||
                         !supportedGameTypes.Contains(activity.gameType))
                         throw new InvalidOperationException("Invalid or duplicate activity record in " + file);
+
+                    int separator = activity.id.LastIndexOf('-');
+                    if (separator <= 0)
+                        throw new InvalidOperationException("Activity id has no topic/variant separator: " + activity.id);
+                    string topicId = activity.id.Substring(0, separator);
+                    int topicCount;
+                    topicCounts.TryGetValue(topicId, out topicCount);
+                    topicCounts[topicId] = topicCount + 1;
+                    string priorPrompt;
+                    if (topicPrompts.TryGetValue(topicId, out priorPrompt) && priorPrompt != activity.prompt)
+                        throw new InvalidOperationException("Activity variants must share one topic prompt: " + topicId);
+                    topicPrompts[topicId] = activity.prompt;
+                    distinctPrompts.Add(activity.prompt);
                 }
 
                 totalActivities += activityFile.activities.Count;
@@ -123,11 +139,16 @@ namespace EmirAli.Kesif.Editor
             }
 
             if (totalActivities != 1000)
-                throw new InvalidOperationException("Expected 1,000 activity drafts; found " + totalActivities);
+                throw new InvalidOperationException("Expected 1,000 playable activities; found " + totalActivities);
+            if (topicCounts.Count != 200 || distinctPrompts.Count != 200)
+                throw new InvalidOperationException("Expected 200 distinct topic questions; found " + distinctPrompts.Count);
+            foreach (var topic in topicCounts)
+                if (topic.Value != 5)
+                    throw new InvalidOperationException("Each topic must have exactly five variants: " + topic.Key);
 
             AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
             Debug.Log("Bundled and validated offline content: 20 modules, " +
-                totalActivities + " text-draft records, plus 20 authored starter games.");
+                totalActivities + " playable quiz records, 200 topic questions and five variants per topic.");
         }
     }
 }
