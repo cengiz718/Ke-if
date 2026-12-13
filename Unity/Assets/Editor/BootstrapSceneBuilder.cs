@@ -330,17 +330,17 @@ namespace EmirAli.Kesif.Editor
             CreateHeroPart(root.transform, PrimitiveType.Sphere, "Hair",
                 new Vector3(0f, 2.48f, -0.01f), new Vector3(0.75f, 0.38f, 0.70f), "Hero Hair");
             CreateHeroPart(root.transform, PrimitiveType.Sphere, "Left Eye",
-                new Vector3(-0.19f, 2.23f, 0.305f), new Vector3(0.14f, 0.16f, 0.08f), "Hero White");
+                new Vector3(-0.19f, 2.23f, -0.305f), new Vector3(0.14f, 0.16f, 0.08f), "Hero White");
             CreateHeroPart(root.transform, PrimitiveType.Sphere, "Right Eye",
-                new Vector3(0.19f, 2.23f, 0.305f), new Vector3(0.14f, 0.16f, 0.08f), "Hero White");
+                new Vector3(0.19f, 2.23f, -0.305f), new Vector3(0.14f, 0.16f, 0.08f), "Hero White");
             CreateHeroPart(root.transform, PrimitiveType.Sphere, "Left Pupil",
-                new Vector3(-0.19f, 2.22f, 0.36f), new Vector3(0.065f, 0.085f, 0.045f), "Hero Pupil");
+                new Vector3(-0.19f, 2.22f, -0.36f), new Vector3(0.065f, 0.085f, 0.045f), "Hero Pupil");
             CreateHeroPart(root.transform, PrimitiveType.Sphere, "Right Pupil",
-                new Vector3(0.19f, 2.22f, 0.36f), new Vector3(0.065f, 0.085f, 0.045f), "Hero Pupil");
+                new Vector3(0.19f, 2.22f, -0.36f), new Vector3(0.065f, 0.085f, 0.045f), "Hero Pupil");
             CreateHeroPart(root.transform, PrimitiveType.Sphere, "Nose",
-                new Vector3(0f, 2.08f, 0.36f), new Vector3(0.09f, 0.09f, 0.07f), "Hero Skin");
+                new Vector3(0f, 2.08f, -0.36f), new Vector3(0.09f, 0.09f, 0.07f), "Hero Skin");
             CreateHeroPart(root.transform, PrimitiveType.Sphere, "Smile",
-                new Vector3(0f, 1.98f, 0.345f), new Vector3(0.13f, 0.035f, 0.025f), "Hero Hair");
+                new Vector3(0f, 1.98f, -0.345f), new Vector3(0.13f, 0.035f, 0.025f), "Hero Hair");
 
             var leftArm = CreateHeroPart(root.transform, PrimitiveType.Capsule, "Left Arm",
                 new Vector3(-0.52f, 1.20f, 0f), new Vector3(0.22f, 0.58f, 0.22f), "Hero Skin");
@@ -362,7 +362,7 @@ namespace EmirAli.Kesif.Editor
             CreateHeroPart(root.transform, PrimitiveType.Sphere, "Right Shoe",
                 new Vector3(0.20f, 0.09f, 0.10f), new Vector3(0.30f, 0.16f, 0.42f), "Hero Shoes");
             CreateHeroPart(root.transform, PrimitiveType.Cube, "Backpack",
-                new Vector3(0f, 1.25f, -0.32f), new Vector3(0.48f, 0.58f, 0.20f), "Hero Backpack");
+                new Vector3(0f, 1.25f, 0.32f), new Vector3(0.48f, 0.58f, 0.20f), "Hero Backpack");
         }
 
         private static Transform CreateHeroPart(Transform parent, PrimitiveType type,
