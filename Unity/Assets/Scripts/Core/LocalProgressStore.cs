@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace EmirAli.Kesif
 {
-    // Starter local JSON persistence. Replace with SQLite repository for production.
+    // Versioned, per-child local progress with an atomic temp-file replacement.
     public sealed class LocalProgressStore
     {
         [Serializable]
@@ -16,51 +16,72 @@ namespace EmirAli.Kesif
 
         private string PathFor(string profileId)
         {
-            return Path.Combine(Application.persistentDataPath,
-                "profiles", profileId + ".json");
+            string safeId = string.IsNullOrWhiteSpace(profileId) ? "default" : profileId;
+            foreach (char c in safeId)
+                if (!(char.IsLetterOrDigit(c) || c == '-' || c == '_'))
+                    throw new ArgumentException("Invalid profile id.");
+            return Path.Combine(Application.persistentDataPath, "profiles", safeId + ".json");
         }
 
         public bool Save(ChildProfile profile)
         {
-            if (profile == null || string.IsNullOrWhiteSpace(profile.profileId))
-                return false;
-
+            if (profile == null || string.IsNullOrWhiteSpace(profile.profileId)) return false;
+            string path = null;
             try
             {
-                string path = PathFor(profile.profileId);
+                path = PathFor(profile.profileId);
                 string directory = Path.GetDirectoryName(path);
                 if (!Directory.Exists(directory)) Directory.CreateDirectory(directory);
                 string temporary = path + ".tmp";
                 string json = JsonUtility.ToJson(new ProfileEnvelope { profile = profile }, true);
                 File.WriteAllText(temporary, json);
-                if (File.Exists(path)) File.Delete(path);
-                File.Move(temporary, path);
+                if (File.Exists(path))
+                {
+                    string backup = path + ".bak";
+                    if (File.Exists(backup)) File.Delete(backup);
+                    File.Replace(temporary, path, backup);
+                }
+                else File.Move(temporary, path);
                 return true;
             }
             catch (Exception exception)
             {
                 Debug.LogError("Offline progress save failed: " + exception.Message);
+                try { if (path != null && File.Exists(path + ".tmp")) File.Delete(path + ".tmp"); }
+                catch { }
                 return false;
             }
         }
 
         public ChildProfile Load(string profileId)
         {
-            if (string.IsNullOrWhiteSpace(profileId)) return null;
             try
             {
                 string path = PathFor(profileId);
-                if (!File.Exists(path)) return null;
-                ProfileEnvelope envelope = JsonUtility.FromJson<ProfileEnvelope>(
-                    File.ReadAllText(path));
-                return envelope != null && envelope.schemaVersion == 1
-                    ? envelope.profile : null;
+                ChildProfile profile = Read(path);
+                if (profile != null) return profile;
+                return Read(path + ".bak");
             }
             catch (Exception exception)
             {
                 Debug.LogError("Offline progress load failed: " + exception.Message);
                 return null;
             }
+        }
+
+        private static ChildProfile Read(string path)
+        {
+            try
+            {
+                if (!File.Exists(path)) return null;
+                ProfileEnvelope envelope = JsonUtility.FromJson<ProfileEnvelope>(File.ReadAllText(path));
+                if (envelope == null || envelope.schemaVersion != 1 || envelope.profile == null)
+                    return null;
+                if (envelope.profile.completedActivityIds == null)
+                    envelope.profile.completedActivityIds = new System.Collections.Generic.List<string>();
+                return envelope.profile;
+            }
+            catch { return null; }
         }
     }
 }
