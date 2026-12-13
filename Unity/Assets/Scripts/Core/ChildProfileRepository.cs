@@ -23,7 +23,7 @@ namespace EmirAli.Kesif
             try
             {
                 ProfileIndex index = Read(IndexPath);
-                if (index == null) index = Read(indexPath + ".bak");
+                if (index == null) index = Read(IndexPath + ".bak");
                 return index != null && index.schemaVersion == 1 && index.profiles != null
                     ? index.profiles : new List<ChildProfile>();
             }
