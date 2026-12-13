@@ -15,7 +15,20 @@ namespace EmirAli.Kesif
         {
             var source = repository.LoadAll();
             var result = new List<ChildProfile>();
-            foreach (var profile in source) if (profile != null) result.Add(profile);
+            foreach (var profile in source)
+            {
+                if (profile == null) continue;
+                ChildProfile progress = progressStore.Load(profile.profileId);
+                if (progress != null)
+                {
+                    profile.totalStars = progress.totalStars;
+                    profile.completedActivityIds = progress.completedActivityIds;
+                    profile.lastActivityId = progress.lastActivityId;
+                }
+                if (profile.completedActivityIds == null)
+                    profile.completedActivityIds = new List<string>();
+                result.Add(profile);
+            }
             return result;
         }
 
@@ -80,9 +93,9 @@ namespace EmirAli.Kesif
             int index = profiles.FindIndex(x => x.profileId == profile.profileId);
             if (index < 0) profiles.Add(profile);
             else profiles[index] = profile;
-            bool metadataSaved = repository.SaveAll(profiles);
-            bool progressSaved = progressStore.Save(profile);
-            return metadataSaved && progressSaved;
+            // Per-profile progress is the source of truth; write it before the summary index.
+            if (!progressStore.Save(profile)) return false;
+            return repository.SaveAll(profiles);
         }
     }
 }
