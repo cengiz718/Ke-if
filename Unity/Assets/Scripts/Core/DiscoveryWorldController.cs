@@ -21,11 +21,27 @@ namespace EmirAli.Kesif
         };
 
         private string selectedModuleId = "animals";
-        private string selectedName = "Hayvanlar";
+
+        private void Start()
+        {
+            var loader = new ContentCatalogLoader();
+            var modules = loader.LoadModules();
+            int drafts = 0;
+            if (modules != null && modules.modules != null)
+            {
+                foreach (var module in modules.modules)
+                {
+                    ActivityFile file = loader.LoadModule(module.id);
+                    if (file != null && file.activities != null) drafts += file.activities.Count;
+                }
+            }
+            if (statusLabel != null)
+                statusLabel.text = modules.modules.Count + " eğitim dünyası hazır. " + drafts +
+                    " içerik taslağı ve 20 oynanabilir örnek mini etkinlik bulunuyor.";
+        }
 
         public void SelectIsland(string islandId, string displayName)
         {
-            selectedName = displayName;
             int index;
             if (int.TryParse(islandId.Replace("world-", ""), out index) &&
                 index >= 1 && index <= ModuleIds.Length)
@@ -65,7 +81,7 @@ namespace EmirAli.Kesif
         private void Update()
         {
             if (activityPanel != null && activityPanel.activeSelf &&
-                (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.JoystickButton1)))
+                (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.Backspace) || Input.GetKeyDown(KeyCode.JoystickButton1)))
                 CloseActivity();
         }
     }
