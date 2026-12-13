@@ -95,7 +95,9 @@ namespace EmirAli.Kesif
             else profiles[index] = profile;
             // Per-profile progress is the source of truth; write it before the summary index.
             if (!progressStore.Save(profile)) return false;
-            return repository.SaveAll(profiles);
+            if (!repository.SaveAll(profiles))
+                Debug.LogWarning("Profile summary index could not be updated; per-child progress was saved.");
+            return true;
         }
     }
 }
