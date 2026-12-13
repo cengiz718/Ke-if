@@ -1,6 +1,11 @@
 name: Build Android APK
 on:
-  # APK builds remain manual after the Android JNI dependency fix.
+  push:
+    branches: [main]
+    paths:
+      - 'Unity/**'
+      - 'Content/**'
+      - '.github/workflows/android-apk.yml'
   workflow_dispatch:
 concurrency:
   group: emir-ali-android-apk
