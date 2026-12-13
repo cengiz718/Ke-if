@@ -21,7 +21,7 @@ Android cihazda kurulu sistem TextToSpeech motoru üzerinden Türkçe seslendirm
 
 ## Ebeveyn güvenliği
 
-PIN düz metin saklanmaz; rastgele salt ile hash saklanır. PIN 4–8 rakamdır. Beş hatalı denemeden sonra oturum içinde 30 saniye bekleme uygulanır. PIN kurtarma/değiştirme ve gelişmiş ebeveyn raporları sonraki sürüm gereksinimidir.
+PIN düz metin saklanmaz; rastgele salt ve PBKDF2 türetilmiş hash saklanır. PIN 4–8 rakamdır. Beş hatalı denemeden sonra oturum içinde 30 saniye bekleme uygulanır. PIN kurtarma/değiştirme ve gelişmiş ebeveyn raporları sonraki sürüm gereksinimidir.
 
 ## İçerik
 
