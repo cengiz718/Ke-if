@@ -13,6 +13,9 @@ namespace EmirAli.Kesif.Editor
     {
         public static void BuildAndroidApk()
         {
+            string starterError;
+            if (!StarterActivityCatalog.Validate(out starterError))
+                throw new InvalidOperationException("Starter mini-game validation failed: " + starterError);
             SyncBundledContent();
             BootstrapSceneBuilder.Build();
 
