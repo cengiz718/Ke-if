@@ -15,14 +15,14 @@ namespace EmirAli.Kesif
     // Local-first profile metadata repository. The active profile is stored separately.
     public sealed class ChildProfileRepository
     {
-        private readonly string indexPath =
+        private string IndexPath =>
             Path.Combine(Application.persistentDataPath, "profiles", "index.json");
 
         public IReadOnlyList<ChildProfile> LoadAll()
         {
             try
             {
-                ProfileIndex index = Read(indexPath);
+                ProfileIndex index = Read(IndexPath);
                 if (index == null) index = Read(indexPath + ".bak");
                 return index != null && index.schemaVersion == 1 && index.profiles != null
                     ? index.profiles : new List<ChildProfile>();
@@ -37,6 +37,7 @@ namespace EmirAli.Kesif
         public bool SaveAll(List<ChildProfile> profiles)
         {
             if (profiles == null) return false;
+            string indexPath = IndexPath;
             string temporary = indexPath + ".tmp";
             string backup = indexPath + ".bak";
             try
