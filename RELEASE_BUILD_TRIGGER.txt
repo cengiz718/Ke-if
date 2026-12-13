@@ -1,1 +1,0 @@
-Retry final Android release candidate after adding Android JNI assembly reference.
