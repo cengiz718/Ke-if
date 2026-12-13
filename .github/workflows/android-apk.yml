@@ -1,6 +1,9 @@
 name: Build Android APK
 on:
-  # APK builds are manual after the one-time release candidate run.
+  # One-time marker trigger for the corrected release candidate build.
+  push:
+    paths:
+      - 'RELEASE_BUILD_TRIGGER.txt'
   workflow_dispatch:
 concurrency:
   group: emir-ali-android-apk
