@@ -1,7 +1,6 @@
 using System;
 using System.IO;
 using System.Security.Cryptography;
-using System.Text;
 using UnityEngine;
 
 namespace EmirAli.Kesif
@@ -83,11 +82,8 @@ namespace EmirAli.Kesif
 
         private static string Hash(byte[] salt, string pin)
         {
-            byte[] input = new byte[salt.Length + Encoding.UTF8.GetByteCount(pin)];
-            Buffer.BlockCopy(salt, 0, input, 0, salt.Length);
-            Buffer.BlockCopy(Encoding.UTF8.GetBytes(pin), 0, input, salt.Length, input.Length - salt.Length);
-            using (var sha = SHA256.Create())
-                return Convert.ToBase64String(sha.ComputeHash(input));
+            using (var derive = new Rfc2898DeriveBytes(pin ?? "", salt, 12000))
+                return Convert.ToBase64String(derive.GetBytes(32));
         }
     }
 }
