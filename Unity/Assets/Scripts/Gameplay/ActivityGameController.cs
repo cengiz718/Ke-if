@@ -24,10 +24,18 @@ namespace EmirAli.Kesif
         [SerializeField] private AudioClip recordedInstruction;
         [SerializeField] private AudioClip positiveFeedback;
 
+        [Header("Local progress")]
+        [SerializeField] private string activityId = "sample-activity";
+        [SerializeField] private string profileId = "default";
         private bool completed;
+        private ChildProfile activeProfile;
+        private readonly LocalProgressStore progressStore = new LocalProgressStore();
 
         private void Start()
         {
+            activeProfile = progressStore.Load(profileId);
+            if (activeProfile == null)
+                activeProfile = new ChildProfile { profileId = profileId, displayName = "Kaşif" };
             if (choices == null) choices = new string[0];
             if (choiceButtons == null) choiceButtons = new Button[0];
             if (titleLabel != null) titleLabel.text = activityTitle;
@@ -67,6 +75,9 @@ namespace EmirAli.Kesif
             if (index == correctChoiceIndex)
             {
                 completed = true;
+                activeProfile.RecordCompletion(activityId, rewardStars);
+                if (!progressStore.Save(activeProfile))
+                    Debug.LogWarning("İlerleme kaydedilemedi; etkinlik tamamlandı ancak yerel kayıt başarısız.");
                 if (feedbackLabel != null) feedbackLabel.text = "Harika! Doğru cevabı buldun!";
                 if (audioSource != null && positiveFeedback != null)
                     audioSource.PlayOneShot(positiveFeedback);
