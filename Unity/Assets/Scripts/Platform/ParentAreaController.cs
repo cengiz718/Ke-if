@@ -21,9 +21,12 @@ namespace EmirAli.Kesif
         private int failedAttempts;
         private float lockedUntil;
         private int selectedProfileIndex;
+        private GameObject returnFocus;
 
         public void Open()
         {
+            returnFocus = UnityEngine.EventSystems.EventSystem.current == null ? null :
+                UnityEngine.EventSystems.EventSystem.current.currentSelectedGameObject;
             if (panel != null) panel.SetActive(true);
             if (parentContent != null) parentContent.SetActive(false);
             if (pinInput != null) { pinInput.text = ""; pinInput.gameObject.SetActive(true); }
@@ -139,6 +142,8 @@ namespace EmirAli.Kesif
         {
             if (panel != null) panel.SetActive(false);
             if (parentContent != null) parentContent.SetActive(false);
+            if (returnFocus != null)
+                UnityEngine.EventSystems.EventSystem.current?.SetSelectedGameObject(returnFocus);
         }
 
         private void Update()
