@@ -73,6 +73,10 @@ namespace EmirAli.Kesif.Editor
                 throw new InvalidOperationException("Expected 20 activity modules; found " + files.Length);
 
             var ids = new HashSet<string>();
+            var supportedGameTypes = new HashSet<string>(new[] {
+                "matching", "puzzle", "memory", "maze", "drag-drop", "drawing",
+                "rhythm", "story-choice", "sorting", "find-difference", "simulation"
+            });
             int totalActivities = 0;
             foreach (string file in files)
             {
@@ -89,7 +93,11 @@ namespace EmirAli.Kesif.Editor
                     if (activity == null || string.IsNullOrWhiteSpace(activity.id) ||
                         !ids.Add(activity.id) || activity.moduleId != expectedModuleId ||
                         !activity.offline || activity.ageMin < 3 || activity.ageMax > 7 ||
-                        activity.ageMin > activity.ageMax)
+                        activity.ageMin > activity.ageMax || activity.difficulty < 1 ||
+                        activity.difficulty > 5 || string.IsNullOrWhiteSpace(activity.title) ||
+                        string.IsNullOrWhiteSpace(activity.instruction) ||
+                        string.IsNullOrWhiteSpace(activity.learningObjective) ||
+                        !supportedGameTypes.Contains(activity.gameType))
                         throw new InvalidOperationException("Invalid or duplicate activity record in " + file);
                 }
 
