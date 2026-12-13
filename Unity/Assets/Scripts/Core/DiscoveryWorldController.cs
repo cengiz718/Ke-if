@@ -35,8 +35,9 @@ namespace EmirAli.Kesif
                     if (file != null && file.activities != null) drafts += file.activities.Count;
                 }
             }
+            int moduleCount = modules != null && modules.modules != null ? modules.modules.Count : 0;
             if (statusLabel != null)
-                statusLabel.text = modules.modules.Count + " eğitim dünyası hazır. " + drafts +
+                statusLabel.text = moduleCount + " eğitim dünyası hazır. " + drafts +
                     " içerik taslağı ve 20 oynanabilir örnek mini etkinlik bulunuyor.";
         }
 
