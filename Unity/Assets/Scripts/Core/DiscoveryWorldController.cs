@@ -92,6 +92,12 @@ namespace EmirAli.Kesif
 
             usingStarterFallback = currentActivities.Count == 0;
             currentActivityIndex = 0;
+            if (!usingStarterFallback && !string.IsNullOrWhiteSpace(profile.lastActivityId))
+            {
+                int lastCompleted = currentActivities.FindIndex(x => x.id == profile.lastActivityId);
+                if (lastCompleted >= 0 && lastCompleted + 1 < currentActivities.Count)
+                    currentActivityIndex = lastCompleted + 1;
+            }
             returnFocus = EventSystem.current == null ? null : EventSystem.current.currentSelectedGameObject;
             activityPanel.SetActive(true);
 
