@@ -79,12 +79,21 @@ namespace EmirAli.Kesif
             try
             {
                 if (!File.Exists(path)) return null;
-                ProfileEnvelope envelope = JsonUtility.FromJson<ProfileEnvelope>(File.ReadAllText(path));
-                if (envelope == null || envelope.schemaVersion != 1 || envelope.profile == null)
-                    return null;
-                if (envelope.profile.completedActivityIds == null)
-                    envelope.profile.completedActivityIds = new System.Collections.Generic.List<string>();
-                return envelope.profile;
+                string json = File.ReadAllText(path);
+                ProfileEnvelope envelope = JsonUtility.FromJson<ProfileEnvelope>(json);
+                if (envelope != null && envelope.schemaVersion == 1 && envelope.profile != null)
+                {
+                    if (envelope.profile.completedActivityIds == null)
+                        envelope.profile.completedActivityIds = new System.Collections.Generic.List<string>();
+                    return envelope.profile;
+                }
+
+                // Migrate the earliest prototype format, which stored ChildProfile directly.
+                ChildProfile legacy = JsonUtility.FromJson<ChildProfile>(json);
+                if (legacy == null || string.IsNullOrWhiteSpace(legacy.profileId)) return null;
+                if (legacy.completedActivityIds == null)
+                    legacy.completedActivityIds = new System.Collections.Generic.List<string>();
+                return legacy;
             }
             catch { return null; }
         }
