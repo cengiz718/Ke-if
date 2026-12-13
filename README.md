@@ -5,42 +5,43 @@
 **Platform:** Android telefon, tablet ve Android TV  
 **Motor:** Unity 2022.3 LTS, C#
 
-## Uygulamanın mevcut kapsamı
+## Uygulama kapsamı
 
-Bu depo artık Unity ile Android APK üretebilen, çevrimdışı çalışan bir eğitim prototipi içerir.
+- 20 eğitim adası: dil, özbakım, hayvanlar, meslekler, renkler/şekiller, matematik, mantık, sanat, müzik, İngilizce, bilim/uzay, sağlık, sosyal-duygusal gelişim, okul hazırlığı, masallar/değerler, trafik, çevre, motor beceriler, aile ve okuma.
+- 1.000 çevrimdışı etkinlik kaydı: her kayıtta soru, üç cevap seçeneği, doğru cevap anahtarı, ipucu ve yaş/zorluk bilgisi.
+- 200 konu sorusu; her konu beş etkinlik varyantıyla sunulur.
+- Ortak çoktan seçmeli oyun motoru; doğru/yanlış geri bildirimi, ipucu, yönerge tekrarı, sonraki etkinlik ve profil bazlı yıldız/ilerleme kaydı.
+- Yaş profiline göre zorluk kapısı: kolay etkinlikler daha küçük yaşta, daha zor etkinlikler daha büyük yaşta açılır.
+- En fazla 8 çocuk profili; ebeveyn PIN'i ve yerel profil yönetimi.
+- PIN saklama PBKDF2-SHA256; eski prototip PIN kayıtları başarılı girişte otomatik yükseltilir.
+- Android sistem Türkçe TTS denenir; ses paketi yoksa soru ve yönerge ekranda kalır.
+- Android TV D-pad/OK gezinmesi ve görünür odak çerçevesi.
+- Açılış ve temel oyun akışı internet istemez; içerik JSON dosyaları APK içine alınır.
 
-- 20 eğitim adası ve büyük dokunma alanlı seçim arayüzü.
-- Her eğitim dünyası için birer özgün, cevap anahtarlı ve oynanabilir örnek mini etkinlik (toplam 20).
-- Yanlış cevapta ceza vermeyen tekrar deneme ve ipucu akışı.
-- Doğru cevapta yıldız kazanımı ve cihazda profil bazlı ilerleme kaydı.
-- En fazla 8 çocuk profili; yaş 3–7, profil değiştirme.
-- Ebeveyn alanında ilk kullanım PIN oluşturma, sonraki girişlerde PIN doğrulama ve 5 hatalı denemede geçici kilit.
-- Android TV D-pad/OK gezinmesi, görünür odak çerçevesi ve Back/Escape desteği.
-- Android sistem Türkçe metin okuma (TTS) denenir; ses yoksa yönerge ekranda kalır.
-- 20 modüldeki 1.000 içerik kaydı APK'ya çevrimdışı JSON olarak eklenir ve derleme öncesinde doğrulanır.
+## Oyun türleri hakkında doğru kapsam
 
-## İçerik hakkında doğru durum
-
-20 modülde 1.000 metin tabanlı etkinlik taslağı bulunur. Bu kayıtlar henüz ayrı cevap anahtarlarına, görsel/ses varlıklarına ve kendilerine özgü oyun akışlarına sahip değildir. Bu nedenle 1.000 tam oynanabilir etkinlik olarak sunulmaz. Şu an her modül için 1 gerçek mini oyun örneği olmak üzere 20 oynanabilir örnek vardır.
+Şu an 1.000 kaydın tamamı gerçek cevap anahtarlı, çevrimdışı çoktan seçmeli etkinlik olarak oynatılır. Katalogda eşleştirme, hafıza, yapboz, labirent, çizim, ritim ve benzeri 11 tür etiketi bulunur; ancak bu etiketlerin her biri için ayrı sürükle-bırak, çizim tuvali, hafıza kartı veya ritim mekaniği henüz ayrı ayrı geliştirilmiş değildir. Şu an hepsi ortak çoktan seçmeli oyun motorunu kullanır. Bu ayrım uygulama içinde ve dokümantasyonda saklanmaz.
 
 ## Depo yapısı
 
+- `Content/`: 20 modül, 1.000 cevap anahtarlı etkinlik ve JSON şeması
 - `Documentation/`: ürün gereksinimleri, çevrimdışı mimari, kurulum ve test planı
-- `Content/`: 20 modül ve 1.000 etkinlik taslağı
 - `Unity/Assets/Scripts/`: profiller, ilerleme, ebeveyn PIN'i, seslendirme, katalog ve oyun mantığı
 - `Unity/Assets/Editor/`: sahne üretimi ve Android derleme öncesi içerik doğrulama
-- `.github/workflows/android-apk.yml`: yalnızca elle başlatılan Android APK derlemesi
+- `.github/workflows/android-apk.yml`: elle başlatılan Android APK derlemesi
+- `.github/workflows/content-validation.yml`: içerik doğrulama
 
 ## APK derleme
 
-GitHub deposunda Actions → **Build Android APK** → **Run workflow** ile son kaynak kodu derlenir. Gerekli Unity lisans secret'ları daha önce yapılandırılmıştır. Derleme, `Content/` altındaki 20 dosyanın her birinde 50 kayıt ve toplam 1.000 benzersiz çevrimdışı kaydı doğrulamadan başlamaz. Başarılı derlemede `Emir-Ali-Kesif-Dunyasi-APK` artifact'i yayımlanır.
+GitHub deposunda Actions → **Build Android APK** → **Run workflow** ile son kaynak kodu derlenir. Gerekli Unity lisans secret'ları önceden yapılandırılmıştır. Derleme, 20 modülün her birinde 50 kayıt; toplam 1.000 benzersiz kayıt; 200 farklı konu sorusu; üç farklı seçenek ve geçerli cevap anahtarı olduğunu doğrulamadan başlamaz.
 
-## Bilinen eksikler / yayın öncesi işler
+Başarılı derlemede `Emir-Ali-Kesif-Dunyasi-APK` artifact'i yayımlanır.
 
-- Nihai Emir Ali 3D karakteri, profesyonel modelleme, animasyonlar ve ada dekorları.
-- Profesyonel Türkçe ses kayıtları ve lisanslı ses varlıkları. Sistem TTS cihazın Türkçe ses paketine bağlıdır.
-- 1.000 taslağın pedagojik gözden geçirilmesi, gerçek cevap anahtarları ve oyun türüne özgü oynanabilir uygulamaları.
-- Ebeveyn alanında gelişmiş kullanım süresi/rapor ekranları ve PIN değiştirme/kurtarma akışı.
-- Telefon, tablet ve Android TV üzerinde gerçek cihaz testleri, performans ve erişilebilirlik doğrulaması.
+## Yayın öncesi tamamlanacak
 
-Bu nedenle mevcut APK bir işlevsel prototiptir; tamamlanmış ticari ürün veya 1.000 oyunluk nihai sürüm değildir.
+- Ayrı oyun mekaniği uygulamaları: gerçek eşleştirme, hafıza kartları, yapboz, labirent, çizim, sürükle-bırak, ritim ve simülasyon.
+- Nihai profesyonel Emir Ali 3D karakter modeli, iskelet/animasyon, ada çevreleri ve lisanslı görsel/ses varlıkları. Mevcut avatar prosedürel geometridir.
+- Profesyonel Türkçe ses kayıtları; mevcut seslendirme cihazın sistem TTS özelliğine bağlıdır.
+- Pedagojik uzman incelemesi, gerçek cihaz testleri ve performans/erişilebilirlik kabul testleri.
+
+GitHub Actions'ın başarılı olması APK'nın derlendiğini doğrular; telefon, tablet ve Android TV üzerinde sorunsuz çalıştığını tek başına kanıtlamaz.
