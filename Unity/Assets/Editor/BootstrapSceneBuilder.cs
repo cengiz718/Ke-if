@@ -230,11 +230,40 @@ namespace EmirAli.Kesif.Editor
             SetRect(pinInput.GetComponent<RectTransform>(),
                 new Vector2(0.5f, 0.52f), new Vector2(0.5f, 0.52f),
                 Vector2.zero, new Vector2(450f, 78f));
-            var parentContent = CreateText(parentPanel.transform, "Parent Content",
-                "Ebeveyn alanı açıldı. Çocuk profili ve kullanım ayarları burada yönetilir.\nBu prototipte içerik raporu ve ayar kayıt ekranları sonraki sürümde genişletilecektir.",
-                21, new Vector2(0.5f, 0.35f), new Vector2(0.5f, 0.35f), Vector2.zero, new Vector2(700f, 130f));
-            parentContent.color = new Color(0.12f, 0.25f, 0.18f);
-            parentContent.gameObject.SetActive(false);
+            var parentContent = new GameObject("Parent Content");
+            parentContent.transform.SetParent(parentPanel.transform, false);
+            var parentContentRect = parentContent.AddComponent<RectTransform>();
+            SetRect(parentContentRect, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
+                new Vector2(0f, -30f), new Vector2(730f, 360f));
+            var profileList = CreateText(parentContent.transform, "Profile List",
+                "ÇOCUK PROFİLLERİ", 22, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f),
+                new Vector2(0f, -62f), new Vector2(680f, 125f));
+            profileList.color = new Color(0.08f, 0.16f, 0.22f);
+            var childNameInput = CreateInputField(parentContent.transform);
+            childNameInput.contentType = InputField.ContentType.Standard;
+            childNameInput.characterLimit = 24;
+            childNameInput.keyboardType = TouchScreenKeyboardType.Default;
+            ((Text)childNameInput.placeholder).text = "Çocuğun adı";
+            SetRect(childNameInput.GetComponent<RectTransform>(),
+                new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
+                new Vector2(-160f, -65f), new Vector2(360f, 65f));
+            var childAgeInput = CreateInputField(parentContent.transform);
+            childAgeInput.contentType = InputField.ContentType.IntegerNumber;
+            childAgeInput.characterLimit = 1;
+            childAgeInput.keyboardType = TouchScreenKeyboardType.NumberPad;
+            ((Text)childAgeInput.placeholder).text = "Yaş 3-7";
+            SetRect(childAgeInput.GetComponent<RectTransform>(),
+                new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
+                new Vector2(230f, -65f), new Vector2(150f, 65f));
+            var createProfileButton = CreateButton(parentContent.transform, "Create Child Profile", "PROFİL OLUŞTUR", 18);
+            SetRect(createProfileButton.GetComponent<RectTransform>(),
+                new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
+                new Vector2(-160f, -155f), new Vector2(360f, 64f));
+            var switchProfileButton = CreateButton(parentContent.transform, "Switch Child Profile", "SONRAKİ PROFİLİ SEÇ", 18);
+            SetRect(switchProfileButton.GetComponent<RectTransform>(),
+                new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f),
+                new Vector2(230f, -155f), new Vector2(300f, 64f));
+            parentContent.SetActive(false);
             var pinSubmit = CreateButton(parentPanel.transform, "PIN Submit", "GİRİŞ / PIN OLUŞTUR", 21);
             SetRect(pinSubmit.GetComponent<RectTransform>(),
                 new Vector2(0.38f, 0.15f), new Vector2(0.38f, 0.15f),
@@ -249,9 +278,14 @@ namespace EmirAli.Kesif.Editor
             parentSerialized.FindProperty("panel").objectReferenceValue = parentPanel;
             parentSerialized.FindProperty("pinInput").objectReferenceValue = pinInput;
             parentSerialized.FindProperty("statusLabel").objectReferenceValue = parentStatus;
-            parentSerialized.FindProperty("parentContent").objectReferenceValue = parentContent.gameObject;
+            parentSerialized.FindProperty("parentContent").objectReferenceValue = parentContent;
+            parentSerialized.FindProperty("childNameInput").objectReferenceValue = childNameInput;
+            parentSerialized.FindProperty("childAgeInput").objectReferenceValue = childAgeInput;
+            parentSerialized.FindProperty("profileListLabel").objectReferenceValue = profileList;
             parentSerialized.ApplyModifiedPropertiesWithoutUndo();
             pinSubmit.onClick.AddListener(parentController.Submit);
+            createProfileButton.onClick.AddListener(parentController.CreateChildProfile);
+            switchProfileButton.onClick.AddListener(parentController.SwitchProfile);
             parentClose.onClick.AddListener(parentController.Close);
             parentPanel.SetActive(false);
 
