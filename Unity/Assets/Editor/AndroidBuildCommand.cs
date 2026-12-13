@@ -56,6 +56,13 @@ namespace EmirAli.Kesif.Editor
             Directory.CreateDirectory(destinationRoot);
             Directory.CreateDirectory(activitiesDestination);
             File.Copy(modulesFile, Path.Combine(destinationRoot, "modules.json"), true);
+            ContentModuleList moduleList = JsonUtility.FromJson<ContentModuleList>(File.ReadAllText(modulesFile));
+            if (moduleList == null || moduleList.modules == null || moduleList.modules.Count != 20)
+                throw new InvalidOperationException("Module catalogue must contain exactly 20 worlds.");
+            var moduleIds = new HashSet<string>();
+            foreach (ContentModule module in moduleList.modules)
+                if (module == null || string.IsNullOrWhiteSpace(module.id) || !moduleIds.Add(module.id))
+                    throw new InvalidOperationException("Module catalogue contains a missing or duplicate id.");
 
             string sourceActivities = Path.Combine(sourceRoot, "activities");
             if (!Directory.Exists(sourceActivities))
@@ -72,7 +79,8 @@ namespace EmirAli.Kesif.Editor
                 string json = File.ReadAllText(file);
                 ActivityFile activityFile = JsonUtility.FromJson<ActivityFile>(json);
                 string expectedModuleId = Path.GetFileNameWithoutExtension(file);
-                if (activityFile == null || activityFile.moduleId != expectedModuleId ||
+                if (!moduleIds.Contains(expectedModuleId) || activityFile == null ||
+                    activityFile.moduleId != expectedModuleId ||
                     activityFile.activities == null || activityFile.activities.Count != 50)
                     throw new InvalidOperationException("Invalid 50-activity module file: " + file);
 
