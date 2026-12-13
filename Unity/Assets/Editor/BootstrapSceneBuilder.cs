@@ -224,7 +224,7 @@ namespace EmirAli.Kesif.Editor
                 new Vector2(0.5f, 1f), new Vector2(0.5f, 1f), new Vector2(0f, -70f), new Vector2(700f, 70f));
             parentTitle.color = new Color(0.08f, 0.16f, 0.22f);
             var parentStatus = CreateText(parentPanel.transform, "Parent Status", "İlk kullanımda PIN oluştur.", 23,
-                new Vector2(0.5f, 0.72f), new Vector2(0.5f, 0.72f), Vector2.zero, new Vector2(700f, 90f));
+                new Vector2(0.5f, 0.08f), new Vector2(0.5f, 0.08f), Vector2.zero, new Vector2(700f, 55f));
             parentStatus.color = new Color(0.08f, 0.16f, 0.22f);
             var pinInput = CreateInputField(parentPanel.transform);
             SetRect(pinInput.GetComponent<RectTransform>(),
@@ -277,6 +277,7 @@ namespace EmirAli.Kesif.Editor
             var parentSerialized = new SerializedObject(parentController);
             parentSerialized.FindProperty("panel").objectReferenceValue = parentPanel;
             parentSerialized.FindProperty("pinInput").objectReferenceValue = pinInput;
+            parentSerialized.FindProperty("pinSubmitButton").objectReferenceValue = pinSubmit;
             parentSerialized.FindProperty("statusLabel").objectReferenceValue = parentStatus;
             parentSerialized.FindProperty("parentContent").objectReferenceValue = parentContent;
             parentSerialized.FindProperty("childNameInput").objectReferenceValue = childNameInput;
