@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.EventSystems;
@@ -24,26 +25,37 @@ namespace EmirAli.Kesif
         private string selectedModuleId = "animals";
         private GameObject returnFocus;
         private string lastProfileId;
+        private int currentActivityIndex;
+        private bool usingStarterFallback;
+        private readonly List<ActivityDefinition> currentActivities = new List<ActivityDefinition>();
         private readonly ChildProfileService profileService = new ChildProfileService();
 
         private void Start()
         {
+            if (activityController != null) activityController.NextRequested += AdvanceActivity;
             var loader = new ContentCatalogLoader();
             var modules = loader.LoadModules();
-            int drafts = 0;
+            int playableCount = 0;
             if (modules != null && modules.modules != null)
             {
                 foreach (var module in modules.modules)
                 {
                     ActivityFile file = loader.LoadModule(module.id);
-                    if (file != null && file.activities != null) drafts += file.activities.Count;
+                    if (file == null || file.activities == null) continue;
+                    foreach (var activity in file.activities)
+                        if (activity != null && activity.IsPlayableOffline()) playableCount++;
                 }
             }
             int moduleCount = modules != null && modules.modules != null ? modules.modules.Count : 0;
             RefreshProfileSummary();
             if (statusLabel != null)
-                statusLabel.text = moduleCount + " eğitim dünyası hazır. " + drafts +
-                    " içerik taslağı ve 20 oynanabilir örnek mini etkinlik bulunuyor.";
+                statusLabel.text = moduleCount + " eğitim dünyası ve " + playableCount +
+                    " çevrimdışı mini etkinlik hazır. Haydi keşfedelim!";
+        }
+
+        private void OnDestroy()
+        {
+            if (activityController != null) activityController.NextRequested -= AdvanceActivity;
         }
 
         public void SelectIsland(string islandId, string displayName)
@@ -66,11 +78,71 @@ namespace EmirAli.Kesif
                 SetStatus("Etkinlik ekranı hazırlanamadı. Lütfen uygulamayı yeniden başlat.");
                 return;
             }
+
+            ChildProfile profile = profileService.GetActiveOrCreate();
+            currentActivities.Clear();
+            ActivityFile file = new ContentCatalogLoader().LoadModule(selectedModuleId);
+            if (file != null && file.activities != null)
+            {
+                foreach (ActivityDefinition activity in file.activities)
+                    if (activity != null && activity.IsPlayableOffline() &&
+                        activity.IsSuitableForAge(profile.age))
+                        currentActivities.Add(activity);
+            }
+
+            usingStarterFallback = currentActivities.Count == 0;
+            currentActivityIndex = 0;
             returnFocus = EventSystem.current == null ? null : EventSystem.current.currentSelectedGameObject;
             activityPanel.SetActive(true);
-            activityController.Configure(StarterActivityCatalog.Get(selectedModuleId));
+
+            if (usingStarterFallback)
+            {
+                activityController.Configure(StarterActivityCatalog.Get(selectedModuleId));
+                activityController.SetNextButtonLabel("TAMAMLA");
+            }
+            else
+            {
+                ConfigureCurrentActivity();
+                SetStatus(selectedModuleId + " dünyası: " + currentActivities.Count + " etkinlik.");
+            }
+
             activityController.Begin();
             EventSystem.current?.SetSelectedGameObject(activityPanel.GetComponentInChildren<Selectable>()?.gameObject);
+        }
+
+        private void ConfigureCurrentActivity()
+        {
+            if (currentActivityIndex < 0 || currentActivityIndex >= currentActivities.Count) return;
+            activityController.Configure(currentActivities[currentActivityIndex]);
+            activityController.SetNextButtonLabel(
+                currentActivityIndex == currentActivities.Count - 1 ? "ADAYI TAMAMLA" : "SONRAKİ ETKİNLİK");
+        }
+
+        private void AdvanceActivity()
+        {
+            if (usingStarterFallback)
+            {
+                CloseActivity();
+                SetStatus("Örnek etkinliği tamamladın. Bu adada daha fazla içerik hazırlanıyor.");
+                return;
+            }
+
+            if (currentActivityIndex + 1 < currentActivities.Count)
+            {
+                currentActivityIndex++;
+                ConfigureCurrentActivity();
+                activityController.Begin();
+                if (statusLabel != null)
+                    statusLabel.text = "Etkinlik " + (currentActivityIndex + 1) +
+                        " / " + currentActivities.Count;
+            }
+            else
+            {
+                CloseActivity();
+                SetStatus("Tebrikler! Bu adadaki tüm " + currentActivities.Count +
+                    " etkinliği tamamladın. Başka bir ada keşfedebilirsin.");
+                if (narrator != null) narrator.Speak("Tebrikler! Bu adadaki bütün etkinlikleri tamamladın.");
+            }
         }
 
         public void CloseActivity()
@@ -102,7 +174,8 @@ namespace EmirAli.Kesif
             string activeId = PlayerPrefs.GetString("emir-ali-active-profile", "");
             if (activeId != lastProfileId) RefreshProfileSummary();
             if (activityPanel != null && activityPanel.activeSelf &&
-                (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.Backspace) || Input.GetKeyDown(KeyCode.JoystickButton1)))
+                (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.Backspace) ||
+                 Input.GetKeyDown(KeyCode.JoystickButton1)))
                 CloseActivity();
         }
     }
