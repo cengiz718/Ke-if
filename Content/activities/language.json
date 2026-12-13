@@ -16,7 +16,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kelimenin ilk sesini dinle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -25,7 +25,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Hangi kelime 'a' sesiyle başlar?",
+      "choices": [
+        "Masa",
+        "Kedi",
+        "Arı"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-01-sort",
@@ -40,7 +48,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kelimenin ilk sesini dinle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -49,7 +57,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Hangi kelime 'a' sesiyle başlar?",
+      "choices": [
+        "Kedi",
+        "Arı",
+        "Masa"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-01-memory",
@@ -64,7 +80,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kelimenin ilk sesini dinle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -73,7 +89,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Hangi kelime 'a' sesiyle başlar?",
+      "choices": [
+        "Arı",
+        "Masa",
+        "Kedi"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-01-puzzle",
@@ -88,7 +112,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kelimenin ilk sesini dinle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -97,7 +121,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Hangi kelime 'a' sesiyle başlar?",
+      "choices": [
+        "Masa",
+        "Kedi",
+        "Arı"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-01-story",
@@ -112,7 +144,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kelimenin ilk sesini dinle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -121,7 +153,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Hangi kelime 'a' sesiyle başlar?",
+      "choices": [
+        "Kedi",
+        "Arı",
+        "Masa"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-02-match",
@@ -136,7 +176,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "El-ma diye iki parçaya ayır.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -145,7 +185,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Elma kelimesi kaç heceden oluşur?",
+      "choices": [
+        "3",
+        "2",
+        "1"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-02-sort",
@@ -160,7 +208,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "El-ma diye iki parçaya ayır.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -169,7 +217,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Elma kelimesi kaç heceden oluşur?",
+      "choices": [
+        "2",
+        "1",
+        "3"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-02-memory",
@@ -184,7 +240,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "El-ma diye iki parçaya ayır.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -193,7 +249,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Elma kelimesi kaç heceden oluşur?",
+      "choices": [
+        "1",
+        "3",
+        "2"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-02-puzzle",
@@ -208,7 +272,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "El-ma diye iki parçaya ayır.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -217,7 +281,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Elma kelimesi kaç heceden oluşur?",
+      "choices": [
+        "3",
+        "2",
+        "1"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-02-story",
@@ -232,7 +304,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "El-ma diye iki parçaya ayır.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -241,7 +313,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Elma kelimesi kaç heceden oluşur?",
+      "choices": [
+        "2",
+        "1",
+        "3"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-03-match",
@@ -256,7 +336,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kedi kelimesini yavaşça söyle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -265,7 +345,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kedi kelimesinde eksik harf hangisidir: K_di?",
+      "choices": [
+        "e",
+        "a",
+        "o"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-03-sort",
@@ -280,7 +368,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kedi kelimesini yavaşça söyle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -289,7 +377,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kedi kelimesinde eksik harf hangisidir: K_di?",
+      "choices": [
+        "a",
+        "o",
+        "e"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-03-memory",
@@ -304,7 +400,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kedi kelimesini yavaşça söyle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -313,7 +409,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kedi kelimesinde eksik harf hangisidir: K_di?",
+      "choices": [
+        "o",
+        "e",
+        "a"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-03-puzzle",
@@ -328,7 +432,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kedi kelimesini yavaşça söyle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -337,7 +441,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kedi kelimesinde eksik harf hangisidir: K_di?",
+      "choices": [
+        "e",
+        "a",
+        "o"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-03-story",
@@ -352,7 +464,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Kedi kelimesini yavaşça söyle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -361,7 +473,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Kedi kelimesinde eksik harf hangisidir: K_di?",
+      "choices": [
+        "a",
+        "o",
+        "e"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-04-match",
@@ -376,7 +496,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "İlk harfi bul.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -385,7 +505,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Arı kelimesi hangi sesle başlar?",
+      "choices": [
+        "M",
+        "S",
+        "A"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-04-sort",
@@ -400,7 +528,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "İlk harfi bul.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -409,7 +537,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Arı kelimesi hangi sesle başlar?",
+      "choices": [
+        "S",
+        "A",
+        "M"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-04-memory",
@@ -424,7 +560,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "İlk harfi bul.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -433,7 +569,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Arı kelimesi hangi sesle başlar?",
+      "choices": [
+        "A",
+        "M",
+        "S"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-04-puzzle",
@@ -448,7 +592,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "İlk harfi bul.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -457,7 +601,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Arı kelimesi hangi sesle başlar?",
+      "choices": [
+        "M",
+        "S",
+        "A"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-04-story",
@@ -472,7 +624,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "İlk harfi bul.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -481,7 +633,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Arı kelimesi hangi sesle başlar?",
+      "choices": [
+        "S",
+        "A",
+        "M"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-05-match",
@@ -496,7 +656,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Son sesi dinle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -505,7 +665,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Balık kelimesi hangi sesle biter?",
+      "choices": [
+        "B",
+        "K",
+        "A"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-05-sort",
@@ -520,7 +688,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Son sesi dinle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -529,7 +697,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Balık kelimesi hangi sesle biter?",
+      "choices": [
+        "K",
+        "A",
+        "B"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-05-memory",
@@ -544,7 +720,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Son sesi dinle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -553,7 +729,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Balık kelimesi hangi sesle biter?",
+      "choices": [
+        "A",
+        "B",
+        "K"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-05-puzzle",
@@ -568,7 +752,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Son sesi dinle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -577,7 +761,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Balık kelimesi hangi sesle biter?",
+      "choices": [
+        "B",
+        "K",
+        "A"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-05-story",
@@ -592,7 +784,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Son sesi dinle.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -601,7 +793,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Balık kelimesi hangi sesle biter?",
+      "choices": [
+        "K",
+        "A",
+        "B"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-06-match",
@@ -616,7 +816,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Gündüz ortalığı aydınlatanı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -625,7 +825,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Gündüz gökyüzünde ışık veren hangisidir?",
+      "choices": [
+        "Güneş",
+        "Ay",
+        "Yıldız"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-06-sort",
@@ -640,7 +848,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Gündüz ortalığı aydınlatanı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -649,7 +857,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Gündüz gökyüzünde ışık veren hangisidir?",
+      "choices": [
+        "Ay",
+        "Yıldız",
+        "Güneş"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-06-memory",
@@ -664,7 +880,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Gündüz ortalığı aydınlatanı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -673,7 +889,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Gündüz gökyüzünde ışık veren hangisidir?",
+      "choices": [
+        "Yıldız",
+        "Güneş",
+        "Ay"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-06-puzzle",
@@ -688,7 +912,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Gündüz ortalığı aydınlatanı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -697,7 +921,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Gündüz gökyüzünde ışık veren hangisidir?",
+      "choices": [
+        "Güneş",
+        "Ay",
+        "Yıldız"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-06-story",
@@ -712,7 +944,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Gündüz ortalığı aydınlatanı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -721,7 +953,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Gündüz gökyüzünde ışık veren hangisidir?",
+      "choices": [
+        "Ay",
+        "Yıldız",
+        "Güneş"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-07-match",
@@ -736,7 +976,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Günlük sırayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -745,7 +985,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Önce ellerimizi yıkarız, sonra ne yapabiliriz?",
+      "choices": [
+        "Uyuruz",
+        "Ayakkabı bağlarız",
+        "Yemek yeriz"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-07-sort",
@@ -760,7 +1008,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Günlük sırayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -769,7 +1017,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Önce ellerimizi yıkarız, sonra ne yapabiliriz?",
+      "choices": [
+        "Ayakkabı bağlarız",
+        "Yemek yeriz",
+        "Uyuruz"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-07-memory",
@@ -784,7 +1040,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Günlük sırayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -793,7 +1049,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Önce ellerimizi yıkarız, sonra ne yapabiliriz?",
+      "choices": [
+        "Yemek yeriz",
+        "Uyuruz",
+        "Ayakkabı bağlarız"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-07-puzzle",
@@ -808,7 +1072,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Günlük sırayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -817,7 +1081,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Önce ellerimizi yıkarız, sonra ne yapabiliriz?",
+      "choices": [
+        "Uyuruz",
+        "Ayakkabı bağlarız",
+        "Yemek yeriz"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-07-story",
@@ -832,7 +1104,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Günlük sırayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -841,7 +1113,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Önce ellerimizi yıkarız, sonra ne yapabiliriz?",
+      "choices": [
+        "Ayakkabı bağlarız",
+        "Yemek yeriz",
+        "Uyuruz"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-08-match",
@@ -856,7 +1136,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Son sesleri karşılaştır.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -865,7 +1145,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Bal kelimesiyle kafiyeli olan hangisidir?",
+      "choices": [
+        "Masa",
+        "Dal",
+        "Kedi"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-08-sort",
@@ -880,7 +1168,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Son sesleri karşılaştır.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -889,7 +1177,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Bal kelimesiyle kafiyeli olan hangisidir?",
+      "choices": [
+        "Dal",
+        "Kedi",
+        "Masa"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-08-memory",
@@ -904,7 +1200,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Son sesleri karşılaştır.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -913,7 +1209,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Bal kelimesiyle kafiyeli olan hangisidir?",
+      "choices": [
+        "Kedi",
+        "Masa",
+        "Dal"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-08-puzzle",
@@ -928,7 +1232,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Son sesleri karşılaştır.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -937,7 +1241,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Bal kelimesiyle kafiyeli olan hangisidir?",
+      "choices": [
+        "Masa",
+        "Dal",
+        "Kedi"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-08-story",
@@ -952,7 +1264,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Son sesleri karşılaştır.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -961,7 +1273,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Bal kelimesiyle kafiyeli olan hangisidir?",
+      "choices": [
+        "Dal",
+        "Kedi",
+        "Masa"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-09-match",
@@ -976,7 +1296,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Anlamca tersini bul.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -985,7 +1305,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Büyük kelimesinin zıttı hangisidir?",
+      "choices": [
+        "Küçük",
+        "Uzun",
+        "Hızlı"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-09-sort",
@@ -1000,7 +1328,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Anlamca tersini bul.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1009,7 +1337,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Büyük kelimesinin zıttı hangisidir?",
+      "choices": [
+        "Uzun",
+        "Hızlı",
+        "Küçük"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-09-memory",
@@ -1024,7 +1360,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Anlamca tersini bul.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1033,7 +1369,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Büyük kelimesinin zıttı hangisidir?",
+      "choices": [
+        "Hızlı",
+        "Küçük",
+        "Uzun"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-09-puzzle",
@@ -1048,7 +1392,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Anlamca tersini bul.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1057,7 +1401,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Büyük kelimesinin zıttı hangisidir?",
+      "choices": [
+        "Küçük",
+        "Uzun",
+        "Hızlı"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-09-story",
@@ -1072,7 +1424,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Anlamca tersini bul.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1081,7 +1433,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Büyük kelimesinin zıttı hangisidir?",
+      "choices": [
+        "Uzun",
+        "Hızlı",
+        "Küçük"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-10-match",
@@ -1096,7 +1456,7 @@
       "difficulty": 1,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yağmurdan korunmayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1105,7 +1465,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Yağmur yağarken dışarı çıkmak için ne alırız?",
+      "choices": [
+        "Güneş gözlüğü",
+        "Yastık",
+        "Şemsiye"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-10-sort",
@@ -1120,7 +1488,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yağmurdan korunmayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1129,7 +1497,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Yağmur yağarken dışarı çıkmak için ne alırız?",
+      "choices": [
+        "Yastık",
+        "Şemsiye",
+        "Güneş gözlüğü"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-10-memory",
@@ -1144,7 +1520,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yağmurdan korunmayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1153,7 +1529,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Yağmur yağarken dışarı çıkmak için ne alırız?",
+      "choices": [
+        "Şemsiye",
+        "Güneş gözlüğü",
+        "Yastık"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-10-puzzle",
@@ -1168,7 +1552,7 @@
       "difficulty": 3,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yağmurdan korunmayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1177,7 +1561,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Yağmur yağarken dışarı çıkmak için ne alırız?",
+      "choices": [
+        "Güneş gözlüğü",
+        "Yastık",
+        "Şemsiye"
+      ],
+      "correctChoiceIndex": 2,
+      "interactionMode": "multiple-choice"
     },
     {
       "id": "language-10-story",
@@ -1192,7 +1584,7 @@
       "difficulty": 2,
       "offline": true,
       "assetIds": [],
-      "hint": "İstersen yönergeyi tekrar dinle ve bir ipucu daha dene.",
+      "hint": "Yağmurdan korunmayı düşün.",
       "positiveFeedback": "Çok güzel denedin! Öğrenmeye devam ediyoruz.",
       "estimatedSeconds": 60,
       "version": 1,
@@ -1201,7 +1593,15 @@
         "captions",
         "large-targets"
       ],
-      "contentStatus": "text-draft"
+      "contentStatus": "playable-quiz",
+      "prompt": "Yağmur yağarken dışarı çıkmak için ne alırız?",
+      "choices": [
+        "Yastık",
+        "Şemsiye",
+        "Güneş gözlüğü"
+      ],
+      "correctChoiceIndex": 1,
+      "interactionMode": "multiple-choice"
     }
   ]
 }
