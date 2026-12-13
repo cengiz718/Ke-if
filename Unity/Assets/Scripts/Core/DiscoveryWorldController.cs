@@ -21,6 +21,7 @@ namespace EmirAli.Kesif
         };
 
         private string selectedModuleId = "animals";
+        private GameObject returnFocus;
 
         private void Start()
         {
@@ -61,6 +62,7 @@ namespace EmirAli.Kesif
                 SetStatus("Etkinlik ekranı hazırlanamadı. Lütfen uygulamayı yeniden başlat.");
                 return;
             }
+            returnFocus = EventSystem.current == null ? null : EventSystem.current.currentSelectedGameObject;
             activityPanel.SetActive(true);
             activityController.Configure(StarterActivityCatalog.Get(selectedModuleId));
             activityController.Begin();
@@ -70,6 +72,7 @@ namespace EmirAli.Kesif
         public void CloseActivity()
         {
             if (activityPanel != null) activityPanel.SetActive(false);
+            if (returnFocus != null) EventSystem.current?.SetSelectedGameObject(returnFocus);
             if (statusLabel != null)
                 statusLabel.text = "Başka bir ada seçebilir veya yeniden keşfedebilirsin.";
         }
