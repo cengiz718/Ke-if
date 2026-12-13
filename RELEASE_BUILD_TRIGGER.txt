@@ -1,1 +1,0 @@
-Final release candidate build trigger — version 0.2.0 / Android version code 2.
