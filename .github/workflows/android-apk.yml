@@ -1,6 +1,9 @@
 name: Build Android APK
 on:
-  # APK builds remain manual after the corrected release candidate run.
+  # One-time release marker for the Android JNI package dependency fix.
+  push:
+    paths:
+      - 'RELEASE_BUILD_TRIGGER.txt'
   workflow_dispatch:
 concurrency:
   group: emir-ali-android-apk
