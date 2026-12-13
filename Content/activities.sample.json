@@ -22,7 +22,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "Resimdeki kelimenin ilk sesini dinle ve aynı sesle başlayan resmi seç.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     },
     {
       "id": "self-wash-hands",
@@ -45,7 +54,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "Ellerini yıkamak için resimleri doğru sıraya diz.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     },
     {
       "id": "animal-homes",
@@ -68,7 +86,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "Hayvanı yaşadığı yere sürükle.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     },
     {
       "id": "job-tools",
@@ -91,7 +118,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "Aracı doğru meslekle eşleştir.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     },
     {
       "id": "color-shapes",
@@ -114,7 +150,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "İstenen renkteki şekli bul.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     },
     {
       "id": "count-fruits",
@@ -137,7 +182,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "Sepette kaç meyve olduğunu say ve doğru sayıyı seç.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     },
     {
       "id": "logic-puzzle",
@@ -160,7 +214,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "Resmi tamamlayan parçayı bul.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     },
     {
       "id": "art-pattern",
@@ -183,7 +246,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "Deseni tamamlamak için sıradaki rengi seç.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     },
     {
       "id": "music-rhythm",
@@ -206,7 +278,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "Dinlediğin kısa ritmi aynı sırayla tekrar et.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     },
     {
       "id": "english-colors",
@@ -229,7 +310,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "Duyduğun İngilizce renk kelimesine uygun rengi seç.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     },
     {
       "id": "space-planets",
@@ -252,7 +342,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "Gösterilen gezegeni benzer görselle eşleştir.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     },
     {
       "id": "healthy-plate",
@@ -275,7 +374,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "Tabaktaki boş bölüme uygun yiyeceği yerleştir.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     },
     {
       "id": "feelings-faces",
@@ -298,7 +406,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "Karakterin yüz ifadesine uygun duygu kartını seç.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     },
     {
       "id": "school-pencil-path",
@@ -321,7 +438,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "Yolu taşmadan parmağınla takip et.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     },
     {
       "id": "story-kindness",
@@ -344,7 +470,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "Hikâyede karaktere yardımcı olacak seçimi yap.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     },
     {
       "id": "traffic-light",
@@ -367,7 +502,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "Yayaların ne zaman beklemesi gerektiğini seç.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     },
     {
       "id": "recycling-sort",
@@ -390,7 +534,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "Atığı uygun geri dönüşüm kutusuna bırak.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     },
     {
       "id": "fine-motor-trace",
@@ -413,7 +566,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "Şeklin çevresini parmağınla takip et.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     },
     {
       "id": "daily-routine",
@@ -436,7 +598,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "Güne başlarken yaptıklarını sıraya koy.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     },
     {
       "id": "picture-story",
@@ -459,7 +630,16 @@
         "voice-repeat",
         "captions",
         "large-targets"
-      ]
+      ],
+      "prompt": "Resimleri hikâyenin doğru sırasına yerleştir.",
+      "choices": [
+        "Doğru örnek",
+        "Başka bir konu",
+        "İlgisiz seçenek"
+      ],
+      "correctChoiceIndex": 0,
+      "interactionMode": "multiple-choice",
+      "contentStatus": "playable-quiz"
     }
   ]
 }
