@@ -115,10 +115,10 @@ namespace EmirAli.Kesif.Editor
             profileSummary.color = new Color(0.12f, 0.24f, 0.30f);
 
             var selected = CreateText(safeRoot, "Selected World", "Bir keşif adası seç!", 28,
-                new Vector2(0.27f, 0f), new Vector2(0.27f, 0f), new Vector2(0f, 140f), new Vector2(650f, 58f));
+                new Vector2(0.27f, 0f), new Vector2(0.27f, 0f), new Vector2(0f, 180f), new Vector2(650f, 58f));
             selected.color = new Color(0.08f, 0.16f, 0.22f);
             var status = CreateText(safeRoot, "Status", "Merhaba kaşif! Hangi adayı keşfetmek istersin?", 22,
-                new Vector2(0.27f, 0f), new Vector2(0.27f, 0f), new Vector2(0f, 88f), new Vector2(720f, 60f));
+                new Vector2(0.27f, 0f), new Vector2(0.27f, 0f), new Vector2(0f, 115f), new Vector2(720f, 60f));
             status.color = new Color(0.08f, 0.16f, 0.22f);
 
             var gridObject = new GameObject("Island Selection Grid");
