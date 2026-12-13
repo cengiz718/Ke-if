@@ -17,12 +17,12 @@ namespace EmirAli.Kesif
             public string hash;
         }
 
-        private readonly string filePath = Path.Combine(
+        private string FilePath => Path.Combine(
             Application.persistentDataPath, "parent", "pin.json");
 
         public bool IsConfigured()
         {
-            try { return File.Exists(filePath); }
+            try { return File.Exists(FilePath); }
             catch { return false; }
         }
 
@@ -42,6 +42,7 @@ namespace EmirAli.Kesif
                     salt = Convert.ToBase64String(salt),
                     hash = Hash(salt, pin)
                 };
+                string filePath = FilePath;
                 string directory = Path.GetDirectoryName(filePath);
                 if (!Directory.Exists(directory)) Directory.CreateDirectory(directory);
                 string temp = filePath + ".tmp";
@@ -61,6 +62,7 @@ namespace EmirAli.Kesif
         {
             try
             {
+                string filePath = FilePath;
                 if (!File.Exists(filePath)) return false;
                 var record = JsonUtility.FromJson<PinRecord>(File.ReadAllText(filePath, Encoding.UTF8));
                 if (record == null || record.schemaVersion != 1 ||
