@@ -98,7 +98,7 @@ namespace EmirAli.Kesif.Editor
                         !ids.Add(activity.id) || activity.moduleId != expectedModuleId ||
                         !activity.offline || activity.ageMin < 3 || activity.ageMax > 7 ||
                         activity.ageMin > activity.ageMax || activity.difficulty < 1 ||
-                        activity.difficulty > 5 || string.IsNullOrWhiteSpace(activity.title) ||
+                        activity.difficulty > 5 || activity.ageMin != Math.Max(3, activity.difficulty + 2) || string.IsNullOrWhiteSpace(activity.title) ||
                         string.IsNullOrWhiteSpace(activity.instruction) ||
                         string.IsNullOrWhiteSpace(activity.learningObjective) ||
                         string.IsNullOrWhiteSpace(activity.prompt) ||
