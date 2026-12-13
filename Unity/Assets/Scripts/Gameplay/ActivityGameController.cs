@@ -30,13 +30,11 @@ namespace EmirAli.Kesif
 
         private bool completed;
         private ChildProfile activeProfile;
-        private readonly LocalProgressStore progressStore = new LocalProgressStore();
+        private readonly ChildProfileService profileService = new ChildProfileService();
 
         private void Start()
         {
-            activeProfile = progressStore.Load("default");
-            if (activeProfile == null)
-                activeProfile = new ChildProfile { profileId = "default", displayName = "Kaşif" };
+            activeProfile = profileService.GetActiveOrCreate();
 
             if (hintButton != null) hintButton.onClick.AddListener(ShowHint);
             if (repeatButton != null) repeatButton.onClick.AddListener(ReplayInstruction);
@@ -60,12 +58,7 @@ namespace EmirAli.Kesif
         public void Begin()
         {
             completed = false;
-            if (activeProfile == null)
-            {
-                activeProfile = progressStore.Load("default");
-                if (activeProfile == null)
-                    activeProfile = new ChildProfile { profileId = "default", displayName = "Kaşif" };
-            }
+            activeProfile = profileService.GetActiveOrCreate();
             Render();
             ReplayInstruction();
         }
@@ -111,10 +104,9 @@ namespace EmirAli.Kesif
             if (index == correctChoiceIndex)
             {
                 completed = true;
-                if (activeProfile == null)
-                    activeProfile = new ChildProfile { profileId = "default", displayName = "Kaşif" };
+                if (activeProfile == null) activeProfile = profileService.GetActiveOrCreate();
                 activeProfile.RecordCompletion(activityId, rewardStars);
-                if (!progressStore.Save(activeProfile))
+                if (!profileService.Save(activeProfile))
                     Debug.LogWarning("İlerleme kaydedilemedi; etkinlik tamamlandı ancak yerel kayıt başarısız.");
                 if (feedbackLabel != null) feedbackLabel.text = "Harika! Doğru cevabı buldun. Bir yıldız kazandın!";
                 if (narrator != null) narrator.Speak("Harika! Doğru cevabı buldun.");
