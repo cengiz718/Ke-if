@@ -136,6 +136,8 @@ namespace EmirAli.Kesif
             if (pinInput != null) pinInput.gameObject.SetActive(false);
             if (pinSubmitButton != null) pinSubmitButton.gameObject.SetActive(false);
             RefreshProfiles();
+            UnityEngine.EventSystems.EventSystem.current?.SetSelectedGameObject(
+                childNameInput == null ? null : childNameInput.gameObject);
         }
 
         public void Close()
